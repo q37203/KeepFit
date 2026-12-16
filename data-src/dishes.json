@@ -1,0 +1,994 @@
+[
+  {
+    "id": "dish_yue_001", "name": "白切鸡", "alias": ["白斩鸡", "清远白切鸡"], "category": "粤菜茶点",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_008", "grams": 200}, {"foodId": "cfct_no_032", "grams": 12}, {"foodId": "cfct_veg_076", "grams": 10}, {"foodId": "cfct_veg_074", "grams": 10}],
+    "units": [["份(150g)", 150], ["例牌(220g)", 220], ["克", 1]], "tags": ["粤菜", "高蛋白", "熟食"]
+  },
+  {
+    "id": "dish_yue_002", "name": "蜜汁叉烧", "alias": ["广式叉烧", "叉烧肉"], "category": "粤菜茶点",
+    "yieldFactor": 0.78,
+    "ingredients": [{"foodId": "cfct_meat_029", "grams": 180}, {"foodId": "cfct_cs_011", "grams": 28}, {"foodId": "cfct_cs_020", "grams": 12}],
+    "units": [["份(150g)", 150], ["例牌(200g)", 200], ["克", 1]], "tags": ["粤菜", "高蛋白", "熟食"]
+  },
+  {
+    "id": "dish_yue_003", "name": "深井烧鹅", "alias": ["广式烧鹅", "脆皮烧鹅"], "category": "粤菜茶点",
+    "yieldFactor": 0.78,
+    "ingredients": [{"foodId": "cfct_meat_022", "grams": 200}, {"foodId": "cfct_cs_011", "grams": 15}, {"foodId": "cfct_cs_017", "grams": 6}],
+    "units": [["份(150g)", 150], ["例牌(220g)", 220], ["克", 1]], "tags": ["粤菜", "熟食"]
+  },
+  {
+    "id": "dish_yue_004", "name": "脆皮烧鸭", "alias": ["广式烧鸭"], "category": "粤菜茶点",
+    "yieldFactor": 0.80,
+    "ingredients": [{"foodId": "cfct_meat_015", "grams": 200}, {"foodId": "cfct_cs_011", "grams": 15}],
+    "units": [["份(150g)", 150], ["例牌(220g)", 220], ["克", 1]], "tags": ["粤菜", "熟食"]
+  },
+  {
+    "id": "dish_yue_005", "name": "清蒸鲈鱼", "alias": ["葱油清蒸鲈鱼", "广式清蒸鱼"], "category": "粤菜茶点",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_sea_001", "grams": 220}, {"foodId": "cfct_cs_003", "grams": 20}, {"foodId": "cfct_no_032", "grams": 8}, {"foodId": "cfct_veg_074", "grams": 10}],
+    "units": [["份(150g鱼肉)", 150], ["半条(200g)", 200], ["克", 1]], "tags": ["粤菜", "高蛋白", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_006", "name": "干炒牛河", "alias": ["广式干炒牛河"], "category": "粤菜茶点",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 240}, {"foodId": "cfct_meat_063", "grams": 70}, {"foodId": "cfct_veg_081", "grams": 50}, {"foodId": "cfct_veg_040", "grams": 25}, {"foodId": "cfct_no_032", "grams": 22}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_002", "grams": 8}],
+    "units": [["盘(380g)", 380], ["半盘(190g)", 190], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_007", "name": "湿炒牛河", "alias": ["菜心湿炒牛河"], "category": "粤菜茶点",
+    "yieldFactor": 1.05,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 220}, {"foodId": "cfct_meat_063", "grams": 70}, {"foodId": "cfct_veg_001", "grams": 80}, {"foodId": "cfct_no_032", "grams": 16}, {"foodId": "cfct_cs_004", "grams": 15}, {"foodId": "cfct_grain_075", "grams": 10}],
+    "units": [["盘(420g)", 420], ["半盘(210g)", 210], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_008", "name": "艇仔粥", "alias": ["荔湾艇仔粥"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_012", "grams": 260}, {"foodId": "cfct_sea_025", "grams": 30}, {"foodId": "cfct_meat_028", "grams": 25}, {"foodId": "cfct_meat_086", "grams": 15}, {"foodId": "cfct_no_011", "grams": 12}, {"foodId": "cfct_sea_074", "grams": 15}],
+    "units": [["碗(350g)", 350], ["小碗(220g)", 220], ["克", 1]], "tags": ["粤菜", "早餐", "低卡"]
+  },
+  {
+    "id": "dish_yue_009", "name": "皮蛋瘦肉粥", "alias": ["广式皮蛋瘦肉粥"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_012", "grams": 280}, {"foodId": "cfct_meat_028", "grams": 40}, {"foodId": "cfct_meat_096", "grams": 30}],
+    "units": [["碗(350g)", 350], ["小碗(220g)", 220], ["克", 1]], "tags": ["粤菜", "早餐", "低卡"]
+  },
+  {
+    "id": "dish_yue_010", "name": "状元及第粥", "alias": ["及第粥", "猪杂粥"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_012", "grams": 260}, {"foodId": "cfct_meat_028", "grams": 35}, {"foodId": "cfct_meat_040", "grams": 25}, {"foodId": "cfct_meat_044", "grams": 20}],
+    "units": [["碗(350g)", 350], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_011", "name": "广式瘦肉肠粉", "alias": ["猪肉肠粉", "布拉肠粉"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 160}, {"foodId": "cfct_meat_028", "grams": 35}, {"foodId": "cfct_veg_003", "grams": 25}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 5}],
+    "units": [["份(240g)", 240], ["条(80g)", 80], ["克", 1]], "tags": ["粤菜", "早餐", "低脂"]
+  },
+  {
+    "id": "dish_yue_012", "name": "鲜虾肠粉", "alias": ["虾仁布拉肠"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 150}, {"foodId": "cfct_sea_047", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 5}],
+    "units": [["份(220g)", 220], ["条(75g)", 75], ["克", 1]], "tags": ["粤菜", "早餐", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_013", "name": "鸡蛋肠粉", "alias": ["蛋肠"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 150}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_003", "grams": 25}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["份(240g)", 240], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_014", "name": "牛肉肠粉", "alias": ["滑牛肠粉"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 160}, {"foodId": "cfct_meat_063", "grams": 45}, {"foodId": "cfct_veg_003", "grams": 25}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 5}],
+    "units": [["份(250g)", 250], ["克", 1]], "tags": ["粤菜", "早餐", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_015", "name": "蒜蓉菜心", "alias": ["清炒菜心"], "category": "粤菜茶点",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_veg_001", "grams": 220}, {"foodId": "cfct_no_032", "grams": 10}, {"foodId": "cfct_veg_075", "grams": 10}],
+    "units": [["盘(200g)", 200], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_yue_016", "name": "白灼菜心", "alias": ["灼菜心"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_veg_001", "grams": 220}, {"foodId": "cfct_cs_003", "grams": 15}, {"foodId": "cfct_no_032", "grams": 5}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_yue_017", "name": "白灼芥兰", "alias": ["蚝油芥兰"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_veg_002", "grams": 220}, {"foodId": "cfct_cs_004", "grams": 15}, {"foodId": "cfct_no_032", "grams": 5}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_018", "name": "白灼基围虾", "alias": ["白灼虾", "白灼大虾"], "category": "粤菜茶点",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_sea_047", "grams": 180}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_no_032", "grams": 3}],
+    "units": [["份(150g虾肉)", 150], ["只(12g肉)", 12], ["克", 1]], "tags": ["粤菜", "高蛋白", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_019", "name": "鲜虾云吞面", "alias": ["广式云吞面", "竹升云吞面"], "category": "粤菜茶点",
+    "yieldFactor": 1.85,
+    "ingredients": [{"foodId": "cfct_grain_035", "grams": 70}, {"foodId": "cfct_grain_062", "grams": 36}, {"foodId": "cfct_sea_047", "grams": 45}, {"foodId": "cfct_meat_028", "grams": 30}, {"foodId": "cfct_veg_001", "grams": 40}, {"foodId": "cfct_no_032", "grams": 4}],
+    "units": [["碗(含汤400g)", 400], ["半碗(200g)", 200], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_020", "name": "广式牛腩河粉", "alias": ["牛腩粉", "清汤牛腩粉"], "category": "粤菜茶点",
+    "yieldFactor": 1.35,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 180}, {"foodId": "cfct_meat_066", "grams": 85}, {"foodId": "cfct_veg_001", "grams": 40}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["碗(含汤420g)", 420], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_021", "name": "柱侯萝卜焖牛腩", "alias": ["萝卜牛腩煲"], "category": "粤菜茶点",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_meat_066", "grams": 160}, {"foodId": "cfct_veg_068", "grams": 160}, {"foodId": "cfct_cs_011", "grams": 20}, {"foodId": "cfct_no_032", "grams": 8}],
+    "units": [["份(250g)", 250], ["煲(320g)", 320], ["克", 1]], "tags": ["粤菜", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_022", "name": "豉汁蒸排骨", "alias": ["广式蒸排骨"], "category": "粤菜茶点",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_meat_033", "grams": 140}, {"foodId": "cfct_sd_089", "grams": 10}, {"foodId": "cfct_grain_075", "grams": 8}, {"foodId": "cfct_no_032", "grams": 6}, {"foodId": "cfct_cs_001", "grams": 8}],
+    "units": [["笼(可食130g)", 130], ["块(25g)", 25], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_023", "name": "豉汁蒸凤爪", "alias": ["百合酱蒸凤爪", "虎皮凤爪"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_meat_007", "grams": 130}, {"foodId": "cfct_sd_089", "grams": 10}, {"foodId": "cfct_cs_004", "grams": 12}, {"foodId": "cfct_no_032", "grams": 10}, {"foodId": "cfct_cs_017", "grams": 6}],
+    "units": [["笼(可食120g)", 120], ["只(30g)", 30], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_024", "name": "水晶虾饺", "alias": ["虾饺皇"], "category": "粤菜茶点",
+    "yieldFactor": 1.15,
+    "ingredients": [{"foodId": "cfct_grain_104", "grams": 32}, {"foodId": "cfct_sea_047", "grams": 70}, {"foodId": "cfct_meat_030", "grams": 10}, {"foodId": "cfct_no_032", "grams": 4}],
+    "units": [["颗(32g)", 32], ["笼(4颗128g)", 128], ["克", 1]], "tags": ["粤菜", "早餐", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_025", "name": "干蒸烧卖", "alias": ["蟹籽烧卖", "广式烧麦"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_grain_062", "grams": 28}, {"foodId": "cfct_meat_038", "grams": 65}, {"foodId": "cfct_sea_047", "grams": 35}, {"foodId": "cfct_veg_083", "grams": 15}],
+    "units": [["颗(32g)", 32], ["笼(4颗128g)", 128], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_026", "name": "叉烧包", "alias": ["蚝皇叉烧包"], "category": "粤菜茶点",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 60}, {"foodId": "cfct_meat_029", "grams": 35}, {"foodId": "cfct_cs_011", "grams": 15}, {"foodId": "cfct_cs_017", "grams": 10}],
+    "units": [["个(65g)", 65], ["笼(3个195g)", 195], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_027", "name": "奶黄流沙包", "alias": ["流沙包", "奶黄包"], "category": "粤菜茶点",
+    "yieldFactor": 1.20,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 55}, {"foodId": "cfct_meat_086", "grams": 22}, {"foodId": "cfct_no_048", "grams": 14}, {"foodId": "cfct_cs_017", "grams": 16}, {"foodId": "cfct_sd_038", "grams": 25}],
+    "units": [["个(50g)", 50], ["笼(3个150g)", 150], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_028", "name": "荷叶糯米鸡", "alias": ["广式糯米鸡"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_010", "grams": 140}, {"foodId": "cfct_meat_003", "grams": 45}, {"foodId": "cfct_meat_050", "grams": 15}, {"foodId": "cfct_veg_083", "grams": 20}, {"foodId": "cfct_cs_004", "grams": 10}],
+    "units": [["个(200g)", 200], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+  {
+    "id": "dish_yue_029", "name": "豉油鸡", "alias": ["广式酱油鸡"], "category": "粤菜茶点",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_008", "grams": 200}, {"foodId": "cfct_cs_001", "grams": 20}, {"foodId": "cfct_cs_002", "grams": 8}, {"foodId": "cfct_cs_018", "grams": 8}],
+    "units": [["份(150g)", 150], ["例牌(220g)", 220], ["克", 1]], "tags": ["粤菜", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_030", "name": "客家盐焗鸡", "alias": ["手撕盐焗鸡"], "category": "粤菜茶点",
+    "yieldFactor": 0.82,
+    "ingredients": [{"foodId": "cfct_meat_008", "grams": 200}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["份(150g)", 150], ["只鸡腿(130g)", 130], ["克", 1]], "tags": ["粤菜", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_031", "name": "脆皮烧肉", "alias": ["化皮烧肉", "广式烧腩仔"], "category": "粤菜茶点",
+    "yieldFactor": 0.72,
+    "ingredients": [{"foodId": "cfct_meat_030", "grams": 200}, {"foodId": "cfct_cs_017", "grams": 4}],
+    "units": [["份(120g)", 120], ["块(25g)", 25], ["克", 1]], "tags": ["粤菜", "熟食"]
+  },
+  {
+    "id": "dish_yue_032", "name": "蜜汁叉烧饭", "alias": ["黯然销魂饭", "叉烧单拼饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_029", "grams": 100}, {"foodId": "cfct_cs_011", "grams": 20}, {"foodId": "cfct_veg_001", "grams": 60}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["份(450g)", 450], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_033", "name": "广式烧鸭饭", "alias": ["烧鸭腿饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_015", "grams": 120}, {"foodId": "cfct_veg_001", "grams": 60}, {"foodId": "cfct_cs_011", "grams": 12}],
+    "units": [["份(420g)", 420], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_034", "name": "烧味双拼饭（叉烧拼白切鸡）", "alias": ["烧腊双拼饭", "双拼饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 250}, {"foodId": "cfct_meat_029", "grams": 65}, {"foodId": "cfct_meat_008", "grams": 70}, {"foodId": "cfct_veg_001", "grams": 60}, {"foodId": "cfct_cs_011", "grams": 15}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["份(450g)", 450], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_035", "name": "腊味煲仔饭", "alias": ["广式腊肠煲仔饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.95,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 260}, {"foodId": "cfct_meat_050", "grams": 45}, {"foodId": "cfct_meat_051", "grams": 30}, {"foodId": "cfct_veg_001", "grams": 60}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["煲(400g)", 400], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_036", "name": "香菇滑鸡煲仔饭", "alias": ["北菇滑鸡煲仔饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 250}, {"foodId": "cfct_meat_003", "grams": 110}, {"foodId": "cfct_veg_083", "grams": 40}, {"foodId": "cfct_veg_001", "grams": 60}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["煲(450g)", 450], ["克", 1]], "tags": ["粤菜", "主食", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_037", "name": "窝蛋牛肉煲仔饭", "alias": ["牛肉窝蛋煲仔饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 250}, {"foodId": "cfct_meat_063", "grams": 90}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_001", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 15}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["煲(450g)", 450], ["克", 1]], "tags": ["粤菜", "主食", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_038", "name": "客家梅菜扣肉", "alias": ["梅干菜烧肉"], "category": "粤菜茶点",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_meat_030", "grams": 160}, {"foodId": "cfct_veg_110", "grams": 40}, {"foodId": "cfct_cs_002", "grams": 10}, {"foodId": "cfct_cs_017", "grams": 10}, {"foodId": "cfct_no_032", "grams": 8}],
+    "units": [["份(200g)", 200], ["片(35g)", 35], ["克", 1]], "tags": ["粤菜", "家常菜"]
+  },
+  {
+    "id": "dish_yue_039", "name": "咸鱼鸡粒炒饭", "alias": ["广式咸鱼鸡粒炒饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.93,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_001", "grams": 60}, {"foodId": "cfct_sea_095", "grams": 18}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_003", "grams": 40}, {"foodId": "cfct_no_032", "grams": 16}],
+    "units": [["盘(380g)", 380], ["碗(240g)", 240], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_040", "name": "扬州炒饭", "alias": ["虾仁叉烧蛋炒饭"], "category": "粤菜茶点",
+    "yieldFactor": 0.93,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_086", "grams": 55}, {"foodId": "cfct_sea_047", "grams": 35}, {"foodId": "cfct_meat_053", "grams": 30}, {"foodId": "cfct_veg_067", "grams": 25}, {"foodId": "cfct_no_032", "grams": 16}],
+    "units": [["盘(360g)", 360], ["碗(240g)", 240], ["克", 1]], "tags": ["粤菜", "主食"]
+  },
+  {
+    "id": "dish_yue_041", "name": "椒盐九肚鱼", "alias": ["酥炸龙头鱼"], "category": "粤菜茶点",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_sea_040", "grams": 180}, {"foodId": "cfct_grain_075", "grams": 28}, {"foodId": "cfct_no_032", "grams": 22}],
+    "units": [["份(180g)", 180], ["克", 1]], "tags": ["粤菜"]
+  },
+  {
+    "id": "dish_yue_042", "name": "姜葱炒青蟹", "alias": ["姜葱炒蟹"], "category": "粤菜茶点",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_sea_060", "grams": 180}, {"foodId": "cfct_no_032", "grams": 14}, {"foodId": "cfct_veg_076", "grams": 15}, {"foodId": "cfct_veg_073", "grams": 25}, {"foodId": "cfct_cs_004", "grams": 10}],
+    "units": [["份(可食180g)", 180], ["克", 1]], "tags": ["粤菜", "高蛋白"]
+  },
+  {
+    "id": "dish_yue_043", "name": "凉瓜炒牛肉", "alias": ["苦瓜炒牛肉"], "category": "粤菜茶点",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_veg_047", "grams": 180}, {"foodId": "cfct_meat_063", "grams": 110}, {"foodId": "cfct_sd_089", "grams": 6}, {"foodId": "cfct_no_032", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_044", "name": "滑蛋虾仁", "alias": ["虾仁炒滑蛋"], "category": "粤菜茶点",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_meat_086", "grams": 150}, {"foodId": "cfct_sea_047", "grams": 100}, {"foodId": "cfct_no_032", "grams": 12}, {"foodId": "cfct_sd_038", "grams": 15}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_yue_045", "name": "滑蛋牛肉", "alias": ["滑蛋炒牛肉"], "category": "粤菜茶点",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_meat_086", "grams": 150}, {"foodId": "cfct_meat_063", "grams": 100}, {"foodId": "cfct_no_032", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 8}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["粤菜", "高蛋白", "增肌推荐"]
+  },
+  {
+    "id": "dish_yue_046", "name": "老火玉米胡萝卜排骨汤", "alias": ["青红萝卜排骨汤"], "category": "粤菜茶点",
+    "yieldFactor": 2.40,
+    "ingredients": [{"foodId": "cfct_meat_033", "grams": 90}, {"foodId": "cfct_grain_071", "grams": 80}, {"foodId": "cfct_veg_067", "grams": 70}],
+    "units": [["碗(300g)", 300], ["小碗(200g)", 200], ["克", 1]], "tags": ["粤菜", "低卡"]
+  },
+  {
+    "id": "dish_yue_047", "name": "莲藕花生排骨汤", "alias": ["广式老火藕汤"], "category": "粤菜茶点",
+    "yieldFactor": 2.30,
+    "ingredients": [{"foodId": "cfct_meat_033", "grams": 90}, {"foodId": "cfct_grain_088", "grams": 110}, {"foodId": "cfct_no_009", "grams": 20}],
+    "units": [["碗(300g)", 300], ["克", 1]], "tags": ["粤菜"]
+  },
+  {
+    "id": "dish_yue_048", "name": "海南椰子鸡（连汤带肉）", "alias": ["椰子鸡火锅"], "category": "粤菜茶点",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_meat_008", "grams": 160}, {"foodId": "cfct_fru_039", "grams": 220}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["碗(350g)", 350], ["份(200g)", 200], ["克", 1]], "tags": ["粤菜", "高蛋白", "低卡"]
+  },
+  {
+    "id": "dish_yue_049", "name": "顺德双皮奶", "alias": ["原味双皮奶"], "category": "粤菜茶点",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_sd_041", "grams": 180}, {"foodId": "cfct_meat_087", "grams": 33}, {"foodId": "cfct_cs_017", "grams": 18}],
+    "units": [["碗(200g)", 200], ["克", 1]], "tags": ["粤菜", "零食"]
+  },
+  {
+    "id": "dish_yue_050", "name": "姜撞奶", "alias": ["沙湾姜埋奶"], "category": "粤菜茶点",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_sd_041", "grams": 190}, {"foodId": "cfct_veg_076", "grams": 15}, {"foodId": "cfct_cs_017", "grams": 16}],
+    "units": [["碗(200g)", 200], ["克", 1]], "tags": ["粤菜", "零食"]
+  },
+  {
+    "id": "dish_yue_051", "name": "杨枝甘露", "alias": ["港式杨枝甘露"], "category": "粤菜茶点",
+    "yieldFactor": 1.30,
+    "ingredients": [{"foodId": "cfct_fru_031", "grams": 90}, {"foodId": "cfct_fru_006", "grams": 35}, {"foodId": "cfct_grain_098", "grams": 15}, {"foodId": "cfct_sd_073", "grams": 30}, {"foodId": "cfct_sd_038", "grams": 50}, {"foodId": "cfct_cs_017", "grams": 12}],
+    "units": [["碗(280g)", 280], ["杯(350g)", 350], ["克", 1]], "tags": ["粤菜", "零食"]
+  },
+  {
+    "id": "dish_yue_052", "name": "陈皮红豆沙糖水", "alias": ["广式红豆沙"], "category": "粤菜茶点",
+    "yieldFactor": 3.0,
+    "ingredients": [{"foodId": "cfct_sd_026", "grams": 60}, {"foodId": "cfct_cs_018", "grams": 22}],
+    "units": [["碗(250g)", 250], ["克", 1]], "tags": ["粤菜", "素食"]
+  },
+  {
+    "id": "dish_yue_053", "name": "海带绿豆沙糖水", "alias": ["臭草绿豆沙"], "category": "粤菜茶点",
+    "yieldFactor": 3.2,
+    "ingredients": [{"foodId": "cfct_sd_025", "grams": 60}, {"foodId": "cfct_sea_103", "grams": 25}, {"foodId": "cfct_cs_018", "grams": 20}],
+    "units": [["碗(250g)", 250], ["克", 1]], "tags": ["粤菜", "低卡", "素食"]
+  },
+  {
+    "id": "dish_yue_054", "name": "猪脚姜（连醋蛋肉）", "alias": ["广式猪脚姜醋"], "category": "粤菜茶点",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_meat_035", "grams": 120}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_076", "grams": 30}, {"foodId": "cfct_cs_005", "grams": 60}, {"foodId": "cfct_cs_019", "grams": 18}],
+    "units": [["碗(280g)", 280], ["克", 1]], "tags": ["粤菜"]
+  },
+  {
+    "id": "dish_yue_055", "name": "腊味萝卜糕（煎）", "alias": ["广式煎萝卜糕"], "category": "粤菜茶点",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_veg_068", "grams": 120}, {"foodId": "cfct_grain_103", "grams": 45}, {"foodId": "cfct_meat_050", "grams": 15}, {"foodId": "cfct_sea_056", "grams": 6}, {"foodId": "cfct_no_032", "grams": 10}],
+    "units": [["块(65g)", 65], ["份(3块195g)", 195], ["克", 1]], "tags": ["粤菜", "早餐"]
+  },
+
+  {
+    "id": "dish_home_001", "name": "番茄炒蛋", "alias": ["西红柿炒鸡蛋"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_053", "grams": 220}, {"foodId": "cfct_meat_086", "grams": 110}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_017", "grams": 5}],
+    "units": [["盘(280g)", 280], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "快手"]
+  },
+  {
+    "id": "dish_home_002", "name": "青椒肉丝", "alias": ["青椒炒瘦肉丝"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_027", "grams": 130}, {"foodId": "cfct_veg_056", "grams": 150}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_001", "grams": 10}, {"foodId": "cfct_grain_075", "grams": 6}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_003", "name": "鱼香肉丝", "alias": ["川味鱼香肉丝"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_meat_027", "grams": 120}, {"foodId": "cfct_veg_067", "grams": 60}, {"foodId": "cfct_veg_101", "grams": 50}, {"foodId": "cfct_no_034", "grams": 18}, {"foodId": "cfct_cs_010", "grams": 15}, {"foodId": "cfct_cs_017", "grams": 14}, {"foodId": "cfct_cs_005", "grams": 12}],
+    "units": [["盘(260g)", 260], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_004", "name": "宫保鸡丁", "alias": ["川式宫保鸡丁"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_meat_003", "grams": 150}, {"foodId": "cfct_no_011", "grams": 30}, {"foodId": "cfct_veg_073", "grams": 40}, {"foodId": "cfct_veg_044", "grams": 40}, {"foodId": "cfct_no_034", "grams": 16}, {"foodId": "cfct_cs_017", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(260g)", 260], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_005", "name": "麻婆豆腐", "alias": ["川味麻婆豆腐"], "category": "家常菜",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_sd_002", "grams": 260}, {"foodId": "cfct_meat_070", "grams": 40}, {"foodId": "cfct_no_034", "grams": 16}, {"foodId": "cfct_cs_010", "grams": 18}, {"foodId": "cfct_grain_075", "grams": 6}],
+    "units": [["盘(300g)", 300], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_006", "name": "红烧肉", "alias": ["本帮红烧肉", "毛氏红烧肉"], "category": "家常菜",
+    "yieldFactor": 0.80,
+    "ingredients": [{"foodId": "cfct_meat_030", "grams": 200}, {"foodId": "cfct_cs_018", "grams": 15}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_002", "grams": 8}],
+    "units": [["块(30g)", 30], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_007", "name": "糖醋排骨", "alias": ["糖醋小排"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_033", "grams": 180}, {"foodId": "cfct_cs_017", "grams": 22}, {"foodId": "cfct_cs_005", "grams": 18}, {"foodId": "cfct_no_035", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["块(可食30g)", 30], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_008", "name": "四川回锅肉", "alias": ["蒜苗回锅肉"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_030", "grams": 150}, {"foodId": "cfct_veg_038", "grams": 80}, {"foodId": "cfct_veg_058", "grams": 40}, {"foodId": "cfct_cs_010", "grams": 15}, {"foodId": "cfct_no_034", "grams": 10}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_009", "name": "农家小炒黄牛肉", "alias": ["湘味小炒黄牛肉"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_063", "grams": 160}, {"foodId": "cfct_veg_058", "grams": 60}, {"foodId": "cfct_veg_031", "grams": 50}, {"foodId": "cfct_no_034", "grams": 15}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_010", "name": "辣椒炒肉", "alias": ["湖南农家小炒肉"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_031", "grams": 150}, {"foodId": "cfct_veg_058", "grams": 120}, {"foodId": "cfct_no_034", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_011", "name": "蒜苔炒肉丝", "alias": ["蒜薹炒肉"], "category": "家常菜",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_veg_037", "grams": 160}, {"foodId": "cfct_meat_027", "grams": 110}, {"foodId": "cfct_no_035", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_012", "name": "木须肉", "alias": ["苜蓿肉", "黄瓜木耳炒鸡蛋肉片"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_meat_027", "grams": 90}, {"foodId": "cfct_meat_086", "grams": 80}, {"foodId": "cfct_veg_044", "grams": 90}, {"foodId": "cfct_veg_101", "grams": 50}, {"foodId": "cfct_no_035", "grams": 16}],
+    "units": [["盘(280g)", 280], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_013", "name": "京酱肉丝", "alias": ["酱爆肉丝"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_meat_027", "grams": 150}, {"foodId": "cfct_cs_008", "grams": 30}, {"foodId": "cfct_veg_073", "grams": 50}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_017", "grams": 8}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_014", "name": "水煮肉片", "alias": ["川味水煮肉片"], "category": "家常菜",
+    "yieldFactor": 1.10,
+    "ingredients": [{"foodId": "cfct_meat_027", "grams": 140}, {"foodId": "cfct_veg_007", "grams": 120}, {"foodId": "cfct_veg_080", "grams": 80}, {"foodId": "cfct_no_034", "grams": 28}, {"foodId": "cfct_cs_010", "grams": 20}],
+    "units": [["份(300g)", 300], ["半份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_015", "name": "水煮鱼（去浮油估算）", "alias": ["水煮鱼片"], "category": "家常菜",
+    "yieldFactor": 1.05,
+    "ingredients": [{"foodId": "cfct_sea_026", "grams": 180}, {"foodId": "cfct_veg_080", "grams": 100}, {"foodId": "cfct_no_034", "grams": 26}, {"foodId": "cfct_cs_010", "grams": 18}],
+    "units": [["份(300g)", 300], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_016", "name": "老坛酸菜鱼", "alias": ["酸菜黑鱼片"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_sea_026", "grams": 180}, {"foodId": "cfct_veg_112", "grams": 120}, {"foodId": "cfct_no_034", "grams": 18}],
+    "units": [["份(300g)", 300], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_017", "name": "红烧带鱼", "alias": ["家常炖带鱼"], "category": "家常菜",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_sea_013", "grams": 180}, {"foodId": "cfct_no_035", "grams": 18}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_017", "grams": 8}, {"foodId": "cfct_grain_027", "grams": 10}],
+    "units": [["份(180g)", 180], ["段(60g)", 60], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_018", "name": "土豆炖牛腩", "alias": ["番茄土豆炖牛腩"], "category": "家常菜",
+    "yieldFactor": 1.15,
+    "ingredients": [{"foodId": "cfct_meat_066", "grams": 140}, {"foodId": "cfct_grain_081", "grams": 150}, {"foodId": "cfct_veg_053", "grams": 80}, {"foodId": "cfct_no_035", "grams": 10}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["碗(300g)", 300], ["份(200g)", 200], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_019", "name": "可乐鸡翅", "alias": ["家常可乐鸡中翅"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_meat_005", "grams": 180}, {"foodId": "cfct_cs_040", "grams": 150}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_no_035", "grams": 6}],
+    "units": [["个(可食40g)", 40], ["份(4个160g)", 160], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_020", "name": "新疆大盘鸡（不含面）", "alias": ["土豆大盘鸡"], "category": "家常菜",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_meat_004", "grams": 160}, {"foodId": "cfct_grain_081", "grams": 140}, {"foodId": "cfct_veg_056", "grams": 60}, {"foodId": "cfct_no_034", "grams": 18}, {"foodId": "cfct_cs_010", "grams": 15}],
+    "units": [["份(300g)", 300], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_021", "name": "四川口水鸡", "alias": ["红油口水鸡"], "category": "家常菜",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_meat_004", "grams": 180}, {"foodId": "cfct_no_056", "grams": 20}, {"foodId": "cfct_no_011", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["份(200g)", 200], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_022", "name": "歌乐山辣子鸡", "alias": ["干煸辣子鸡"], "category": "家常菜",
+    "yieldFactor": 0.72,
+    "ingredients": [{"foodId": "cfct_meat_003", "grams": 200}, {"foodId": "cfct_no_034", "grams": 25}, {"foodId": "cfct_grain_075", "grams": 12}, {"foodId": "cfct_cs_017", "grams": 5}],
+    "units": [["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_023", "name": "东北地三鲜", "alias": ["茄子土豆青椒"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_veg_055", "grams": 130}, {"foodId": "cfct_grain_081", "grams": 130}, {"foodId": "cfct_veg_056", "grams": 60}, {"foodId": "cfct_no_035", "grams": 32}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["盘(280g)", 280], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "素食"]
+  },
+  {
+    "id": "dish_home_024", "name": "干煸四季豆", "alias": ["橄榄菜肉末四季豆"], "category": "家常菜",
+    "yieldFactor": 0.82,
+    "ingredients": [{"foodId": "cfct_veg_061", "grams": 220}, {"foodId": "cfct_meat_038", "grams": 35}, {"foodId": "cfct_no_034", "grams": 20}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_025", "name": "酸辣土豆丝", "alias": ["醋溜土豆丝", "清炒土豆丝"], "category": "家常菜",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_grain_081", "grams": 240}, {"foodId": "cfct_veg_056", "grams": 30}, {"foodId": "cfct_no_035", "grams": 15}, {"foodId": "cfct_cs_005", "grams": 12}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "素食"]
+  },
+  {
+    "id": "dish_home_026", "name": "手撕包菜", "alias": ["干锅包菜", "呛炒卷心菜"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_veg_025", "grams": 240}, {"foodId": "cfct_meat_030", "grams": 25}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_027", "name": "虎皮青椒", "alias": ["擂辣椒", "煎虎皮尖椒"], "category": "家常菜",
+    "yieldFactor": 0.82,
+    "ingredients": [{"foodId": "cfct_veg_058", "grams": 200}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_005", "grams": 10}],
+    "units": [["盘(180g)", 180], ["份(120g)", 120], ["克", 1]], "tags": ["家常菜", "素食"]
+  },
+  {
+    "id": "dish_home_028", "name": "蒜蓉西兰花", "alias": ["清炒西兰花"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_026", "grams": 240}, {"foodId": "cfct_no_033", "grams": 9}, {"foodId": "cfct_veg_075", "grams": 10}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_029", "name": "蒜蓉空心菜", "alias": ["腐乳空心菜"], "category": "家常菜",
+    "yieldFactor": 0.86,
+    "ingredients": [{"foodId": "cfct_veg_009", "grams": 240}, {"foodId": "cfct_no_032", "grams": 10}, {"foodId": "cfct_veg_075", "grams": 10}],
+    "units": [["盘(200g)", 200], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "粤菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_030", "name": "蒜蓉油麦菜", "alias": ["清炒油麦菜"], "category": "家常菜",
+    "yieldFactor": 0.86,
+    "ingredients": [{"foodId": "cfct_veg_004", "grams": 240}, {"foodId": "cfct_no_032", "grams": 10}, {"foodId": "cfct_veg_075", "grams": 10}],
+    "units": [["盘(200g)", 200], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_031", "name": "清炒菠菜", "alias": ["蒜蓉菠菜"], "category": "家常菜",
+    "yieldFactor": 0.84,
+    "ingredients": [{"foodId": "cfct_veg_005", "grams": 240}, {"foodId": "cfct_no_035", "grams": 10}, {"foodId": "cfct_veg_075", "grams": 8}],
+    "units": [["盘(200g)", 200], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_032", "name": "蚝油生菜", "alias": ["白灼生菜"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_003", "grams": 240}, {"foodId": "cfct_cs_004", "grams": 18}, {"foodId": "cfct_no_032", "grams": 8}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "粤菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_033", "name": "上汤娃娃菜", "alias": ["皮蛋上汤娃娃菜"], "category": "家常菜",
+    "yieldFactor": 1.20,
+    "ingredients": [{"foodId": "cfct_veg_008", "grams": 240}, {"foodId": "cfct_meat_096", "grams": 25}, {"foodId": "cfct_meat_053", "grams": 20}, {"foodId": "cfct_no_032", "grams": 6}],
+    "units": [["盘(300g)", 300], ["份(180g)", 180], ["克", 1]], "tags": ["家常菜", "粤菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_034", "name": "干锅有机花菜", "alias": ["干锅菜花"], "category": "家常菜",
+    "yieldFactor": 0.85,
+    "ingredients": [{"foodId": "cfct_veg_027", "grams": 240}, {"foodId": "cfct_meat_030", "grams": 40}, {"foodId": "cfct_no_034", "grams": 16}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_035", "name": "韭菜炒鸡蛋", "alias": ["家常韭菜炒蛋"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_039", "grams": 150}, {"foodId": "cfct_meat_086", "grams": 130}, {"foodId": "cfct_no_035", "grams": 14}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_036", "name": "西红柿鸡蛋汤", "alias": ["番茄蛋花汤"], "category": "家常菜",
+    "yieldFactor": 2.40,
+    "ingredients": [{"foodId": "cfct_veg_053", "grams": 110}, {"foodId": "cfct_meat_086", "grams": 55}, {"foodId": "cfct_no_040", "grams": 4}],
+    "units": [["碗(250g)", 250], ["大碗(350g)", 350], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_037", "name": "紫菜蛋花汤", "alias": ["紫菜鸡蛋汤"], "category": "家常菜",
+    "yieldFactor": 4.20,
+    "ingredients": [{"foodId": "cfct_sea_105", "grams": 8}, {"foodId": "cfct_meat_086", "grams": 55}, {"foodId": "cfct_no_040", "grams": 4}],
+    "units": [["碗(250g)", 250], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_038", "name": "冬瓜排骨汤", "alias": ["清炖冬瓜排骨汤"], "category": "家常菜",
+    "yieldFactor": 1.90,
+    "ingredients": [{"foodId": "cfct_veg_045", "grams": 180}, {"foodId": "cfct_meat_033", "grams": 90}],
+    "units": [["碗(300g)", 300], ["克", 1]], "tags": ["家常菜", "低卡"]
+  },
+  {
+    "id": "dish_home_039", "name": "菌菇豆腐汤", "alias": ["鲜菇嫩豆腐汤"], "category": "家常菜",
+    "yieldFactor": 2.10,
+    "ingredients": [{"foodId": "cfct_sd_002", "grams": 120}, {"foodId": "cfct_veg_083", "grams": 50}, {"foodId": "cfct_veg_085", "grams": 50}, {"foodId": "cfct_no_040", "grams": 3}],
+    "units": [["碗(280g)", 280], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_040", "name": "拍黄瓜", "alias": ["凉拌拍黄瓜"], "category": "家常菜",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_veg_044", "grams": 220}, {"foodId": "cfct_veg_075", "grams": 10}, {"foodId": "cfct_cs_005", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}, {"foodId": "cfct_no_040", "grams": 6}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_041", "name": "凉拌黑木耳", "alias": ["洋葱拌木耳"], "category": "家常菜",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_veg_101", "grams": 160}, {"foodId": "cfct_veg_072", "grams": 40}, {"foodId": "cfct_cs_005", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 10}, {"foodId": "cfct_no_040", "grams": 6}],
+    "units": [["盘(200g)", 200], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐", "素食"]
+  },
+  {
+    "id": "dish_home_042", "name": "皮蛋拌豆腐", "alias": ["皮蛋豆腐"], "category": "家常菜",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_sd_003", "grams": 220}, {"foodId": "cfct_meat_096", "grams": 60}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_no_040", "grams": 6}],
+    "units": [["盘(280g)", 280], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "高蛋白"]
+  },
+  {
+    "id": "dish_home_043", "name": "蒜泥白肉", "alias": ["川味蒜泥白肉"], "category": "家常菜",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_meat_030", "grams": 140}, {"foodId": "cfct_veg_044", "grams": 80}, {"foodId": "cfct_no_056", "grams": 15}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_044", "name": "蒜蓉粉丝蒸扇贝", "alias": ["蒜蓉蒸扇贝"], "category": "家常菜",
+    "yieldFactor": 1.20,
+    "ingredients": [{"foodId": "cfct_sea_063", "grams": 120}, {"foodId": "cfct_grain_045", "grams": 20}, {"foodId": "cfct_veg_075", "grams": 15}, {"foodId": "cfct_no_032", "grams": 10}, {"foodId": "cfct_cs_003", "grams": 12}],
+    "units": [["个(可食40g)", 40], ["份(4个160g)", 160], ["克", 1]], "tags": ["家常菜", "粤菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_045", "name": "葱油拌面", "alias": ["上海葱油拌面"], "category": "家常菜",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 240}, {"foodId": "cfct_no_058", "grams": 18}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_002", "grams": 6}, {"foodId": "cfct_cs_017", "grams": 6}],
+    "units": [["碗(280g)", 280], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_046", "name": "西红柿鸡蛋面", "alias": ["番茄鸡蛋打卤面"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 220}, {"foodId": "cfct_veg_053", "grams": 120}, {"foodId": "cfct_meat_086", "grams": 60}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["碗(450g)", 450], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_047", "name": "老北京炸酱面", "alias": ["肉丁炸酱面"], "category": "家常菜",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 240}, {"foodId": "cfct_meat_030", "grams": 45}, {"foodId": "cfct_cs_009", "grams": 30}, {"foodId": "cfct_veg_044", "grams": 50}, {"foodId": "cfct_veg_080", "grams": 40}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["碗(400g)", 400], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_048", "name": "红烧牛肉面（家常/台式）", "alias": ["台式红烧牛肉面"], "category": "家常菜",
+    "yieldFactor": 1.35,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 220}, {"foodId": "cfct_meat_066", "grams": 80}, {"foodId": "cfct_veg_006", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_no_035", "grams": 8}],
+    "units": [["碗(含汤480g)", 480], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_049", "name": "家常蛋炒饭", "alias": ["黄金蛋炒饭"], "category": "家常菜",
+    "yieldFactor": 0.94,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_086", "grams": 80}, {"foodId": "cfct_no_035", "grams": 16}, {"foodId": "cfct_veg_074", "grams": 15}],
+    "units": [["碗(300g)", 300], ["小碗(200g)", 200], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_050", "name": "猪肉白菜水饺（煮）", "alias": ["白菜猪肉饺子"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_061", "grams": 100}, {"foodId": "cfct_meat_038", "grams": 70}, {"foodId": "cfct_veg_007", "grams": 70}, {"foodId": "cfct_no_035", "grams": 6}],
+    "units": [["个(22g)", 22], ["份(12个264g)", 264], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_051", "name": "韭菜鸡蛋水饺（煮）", "alias": ["素三鲜饺子"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_061", "grams": 100}, {"foodId": "cfct_veg_039", "grams": 75}, {"foodId": "cfct_meat_086", "grams": 65}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["个(22g)", 22], ["份(12个264g)", 264], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_052", "name": "玉米鲜肉水饺（煮）", "alias": ["玉米猪肉饺"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_061", "grams": 100}, {"foodId": "cfct_meat_038", "grams": 75}, {"foodId": "cfct_veg_155", "grams": 60}, {"foodId": "cfct_no_035", "grams": 6}],
+    "units": [["个(22g)", 22], ["份(12个264g)", 264], ["克", 1]], "tags": ["家常菜", "主食"]
+  },
+  {
+    "id": "dish_home_053", "name": "鲜肉馄饨（连汤）", "alias": ["千里香馄饨", "小馄饨"], "category": "家常菜",
+    "yieldFactor": 1.90,
+    "ingredients": [{"foodId": "cfct_grain_062", "grams": 65}, {"foodId": "cfct_meat_038", "grams": 65}, {"foodId": "cfct_sea_105", "grams": 4}, {"foodId": "cfct_no_040", "grams": 4}],
+    "units": [["碗(含汤320g)", 320], ["颗(不含汤15g)", 15], ["克", 1]], "tags": ["家常菜", "早餐"]
+  },
+  {
+    "id": "dish_home_054", "name": "猪肉大葱包子", "alias": ["鲜肉大包", "早餐肉包"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 65}, {"foodId": "cfct_meat_038", "grams": 45}, {"foodId": "cfct_veg_073", "grams": 20}, {"foodId": "cfct_cs_001", "grams": 6}],
+    "units": [["个(85g)", 85], ["小个(55g)", 55], ["克", 1]], "tags": ["家常菜", "早餐"]
+  },
+  {
+    "id": "dish_home_055", "name": "香菇青菜包", "alias": ["素菜包子"], "category": "家常菜",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 65}, {"foodId": "cfct_veg_006", "grams": 55}, {"foodId": "cfct_veg_083", "grams": 25}, {"foodId": "cfct_no_035", "grams": 6}],
+    "units": [["个(85g)", 85], ["克", 1]], "tags": ["家常菜", "早餐", "素食"]
+  },
+  {
+    "id": "dish_home_056", "name": "韭菜鸡蛋盒子", "alias": ["韭菜盒子"], "category": "家常菜",
+    "yieldFactor": 1.05,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 55}, {"foodId": "cfct_veg_039", "grams": 50}, {"foodId": "cfct_meat_086", "grams": 45}, {"foodId": "cfct_no_035", "grams": 12}],
+    "units": [["个(120g)", 120], ["克", 1]], "tags": ["家常菜", "早餐"]
+  },
+  {
+    "id": "dish_home_057", "name": "芹菜炒香干", "alias": ["西芹炒豆干"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_030", "grams": 160}, {"foodId": "cfct_sd_007", "grams": 100}, {"foodId": "cfct_no_035", "grams": 10}, {"foodId": "cfct_cs_001", "grams": 8}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白", "素食", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_058", "name": "西兰花炒虾仁", "alias": ["减脂西兰花虾仁"], "category": "家常菜",
+    "yieldFactor": 0.90,
+    "ingredients": [{"foodId": "cfct_veg_026", "grams": 160}, {"foodId": "cfct_sea_047", "grams": 120}, {"foodId": "cfct_no_033", "grams": 8}, {"foodId": "cfct_veg_075", "grams": 8}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_059", "name": "黑椒芦笋炒牛肉粒", "alias": ["黑椒牛柳炒芦笋"], "category": "家常菜",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_meat_060", "grams": 130}, {"foodId": "cfct_veg_032", "grams": 140}, {"foodId": "cfct_no_033", "grams": 10}, {"foodId": "cfct_cs_013", "grams": 15}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_060", "name": "香菇炒青菜", "alias": ["香菇上海青"], "category": "家常菜",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_veg_006", "grams": 180}, {"foodId": "cfct_veg_083", "grams": 80}, {"foodId": "cfct_no_035", "grams": 10}, {"foodId": "cfct_cs_004", "grams": 10}],
+    "units": [["盘(240g)", 240], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_061", "name": "肉末蒸蛋", "alias": ["瘦肉末炖蛋"], "category": "家常菜",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_meat_086", "grams": 100}, {"foodId": "cfct_meat_039", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 10}, {"foodId": "cfct_no_040", "grams": 4}],
+    "units": [["碗(220g)", 220], ["克", 1]], "tags": ["家常菜", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_home_062", "name": "红烧茄子", "alias": ["鱼香茄子煲"], "category": "家常菜",
+    "yieldFactor": 0.86,
+    "ingredients": [{"foodId": "cfct_veg_055", "grams": 240}, {"foodId": "cfct_meat_038", "grams": 30}, {"foodId": "cfct_no_035", "grams": 28}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_017", "grams": 8}],
+    "units": [["盘(250g)", 250], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_063", "name": "葱爆羊肉", "alias": ["大葱爆羊肉"], "category": "家常菜",
+    "yieldFactor": 0.84,
+    "ingredients": [{"foodId": "cfct_meat_079", "grams": 160}, {"foodId": "cfct_veg_073", "grams": 90}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["盘(220g)", 220], ["份(150g)", 150], ["克", 1]], "tags": ["家常菜", "高蛋白"]
+  },
+  {
+    "id": "dish_home_064", "name": "毛血旺（适量油估算）", "alias": ["川味毛血旺"], "category": "家常菜",
+    "yieldFactor": 1.05,
+    "ingredients": [{"foodId": "cfct_meat_018", "grams": 100}, {"foodId": "cfct_meat_072", "grams": 60}, {"foodId": "cfct_meat_054", "grams": 50}, {"foodId": "cfct_veg_080", "grams": 80}, {"foodId": "cfct_no_034", "grams": 25}, {"foodId": "cfct_cs_010", "grams": 18}],
+    "units": [["份(300g)", 300], ["克", 1]], "tags": ["家常菜"]
+  },
+  {
+    "id": "dish_home_065", "name": "小米南瓜粥", "alias": ["养胃南瓜小米粥"], "category": "家常菜",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_014", "grams": 220}, {"foodId": "cfct_grain_087", "grams": 80}],
+    "units": [["碗(300g)", 300], ["克", 1]], "tags": ["家常菜", "早餐", "低卡", "素食"]
+  },
+
+  {
+    "id": "dish_fast_001", "name": "隆江猪脚饭", "alias": ["卤猪脚饭", "潮汕猪脚饭"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 260}, {"foodId": "cfct_meat_035", "grams": 130}, {"foodId": "cfct_meat_086", "grams": 25}, {"foodId": "cfct_veg_001", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 15}],
+    "units": [["份(460g)", 460], ["克", 1]], "tags": ["快餐", "粤菜", "主食"]
+  },
+  {
+    "id": "dish_fast_002", "name": "潮汕牛肉丸粿条汤", "alias": ["牛肉丸河粉汤"], "category": "快餐轻食",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_grain_040", "grams": 160}, {"foodId": "cfct_meat_077", "grams": 100}, {"foodId": "cfct_veg_003", "grams": 40}, {"foodId": "cfct_no_032", "grams": 4}],
+    "units": [["碗(含汤440g)", 440], ["克", 1]], "tags": ["快餐", "粤菜", "主食"]
+  },
+  {
+    "id": "dish_fast_003", "name": "沙县花生酱拌面", "alias": ["沙县飘香拌面"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 240}, {"foodId": "cfct_no_026", "grams": 24}, {"foodId": "cfct_no_035", "grams": 10}, {"foodId": "cfct_cs_001", "grams": 10}],
+    "units": [["碗(280g)", 280], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_004", "name": "沙县卤鸡腿饭", "alias": ["沙县鸡腿套餐饭"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 260}, {"foodId": "cfct_meat_004", "grams": 130}, {"foodId": "cfct_meat_086", "grams": 25}, {"foodId": "cfct_veg_006", "grams": 60}, {"foodId": "cfct_sd_007", "grams": 30}],
+    "units": [["份(480g)", 480], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_005", "name": "沙县柳叶蒸饺", "alias": ["沙县蒸饺"], "category": "快餐轻食",
+    "yieldFactor": 1.15,
+    "ingredients": [{"foodId": "cfct_grain_061", "grams": 85}, {"foodId": "cfct_meat_038", "grams": 65}, {"foodId": "cfct_veg_025", "grams": 40}],
+    "units": [["笼(8个200g)", 200], ["个(25g)", 25], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_006", "name": "兰州牛肉拉面", "alias": ["兰州拉面"], "category": "快餐轻食",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 260}, {"foodId": "cfct_meat_062", "grams": 35}, {"foodId": "cfct_veg_068", "grams": 40}, {"foodId": "cfct_no_056", "grams": 8}],
+    "units": [["碗(含汤500g)", 500], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_007", "name": "柳州螺蛳粉（连汤料）", "alias": ["螺蛳粉"], "category": "快餐轻食",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_grain_042", "grams": 240}, {"foodId": "cfct_sd_011", "grams": 35}, {"foodId": "cfct_no_011", "grams": 18}, {"foodId": "cfct_veg_036", "grams": 40}, {"foodId": "cfct_no_056", "grams": 22}],
+    "units": [["碗(含汤520g)", 520], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_008", "name": "云南过桥米线", "alias": ["原味过桥米线"], "category": "快餐轻食",
+    "yieldFactor": 1.45,
+    "ingredients": [{"foodId": "cfct_grain_042", "grams": 240}, {"foodId": "cfct_meat_027", "grams": 40}, {"foodId": "cfct_meat_053", "grams": 25}, {"foodId": "cfct_meat_086", "grams": 30}, {"foodId": "cfct_veg_003", "grams": 50}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["碗(含汤550g)", 550], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_009", "name": "重庆小面", "alias": ["麻辣小面"], "category": "快餐轻食",
+    "yieldFactor": 1.35,
+    "ingredients": [{"foodId": "cfct_grain_032", "grams": 250}, {"foodId": "cfct_veg_006", "grams": 50}, {"foodId": "cfct_no_056", "grams": 22}, {"foodId": "cfct_no_027", "grams": 10}, {"foodId": "cfct_no_011", "grams": 10}],
+    "units": [["碗(450g)", 450], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_010", "name": "重庆酸辣粉", "alias": ["红薯酸辣粉"], "category": "快餐轻食",
+    "yieldFactor": 1.55,
+    "ingredients": [{"foodId": "cfct_grain_046", "grams": 80}, {"foodId": "cfct_no_056", "grams": 20}, {"foodId": "cfct_no_011", "grams": 18}, {"foodId": "cfct_cs_005", "grams": 15}, {"foodId": "cfct_veg_006", "grams": 40}],
+    "units": [["碗(420g)", 420], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_011", "name": "黄焖鸡米饭", "alias": ["杨铭宇黄焖鸡米饭"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 250}, {"foodId": "cfct_meat_004", "grams": 150}, {"foodId": "cfct_veg_083", "grams": 45}, {"foodId": "cfct_grain_081", "grams": 70}, {"foodId": "cfct_veg_056", "grams": 40}, {"foodId": "cfct_no_035", "grams": 12}, {"foodId": "cfct_cs_001", "grams": 12}],
+    "units": [["份(550g)", 550], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_012", "name": "照烧鸡腿饭", "alias": ["日式照烧鸡排饭"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_004", "grams": 140}, {"foodId": "cfct_cs_012", "grams": 28}, {"foodId": "cfct_veg_026", "grams": 60}, {"foodId": "cfct_no_035", "grams": 8}],
+    "units": [["份(450g)", 450], ["克", 1]], "tags": ["快餐", "主食", "高蛋白"]
+  },
+  {
+    "id": "dish_fast_013", "name": "日式招牌肥牛饭", "alias": ["吉野家牛肉饭"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 250}, {"foodId": "cfct_meat_067", "grams": 100}, {"foodId": "cfct_veg_072", "grams": 50}, {"foodId": "cfct_cs_001", "grams": 12}, {"foodId": "cfct_cs_017", "grams": 6}],
+    "units": [["碗(410g)", 410], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_014", "name": "日式咖喱猪排饭", "alias": ["黄金猪排咖喱饭"], "category": "快餐轻食",
+    "yieldFactor": 1.05,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 240}, {"foodId": "cfct_meat_034", "grams": 120}, {"foodId": "cfct_grain_027", "grams": 20}, {"foodId": "cfct_no_035", "grams": 22}, {"foodId": "cfct_cs_023", "grams": 30}, {"foodId": "cfct_grain_081", "grams": 50}],
+    "units": [["份(480g)", 480], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_015", "name": "韩式石锅拌饭", "alias": ["韩式牛肉石锅拌饭"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 230}, {"foodId": "cfct_meat_063", "grams": 60}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_005", "grams": 40}, {"foodId": "cfct_veg_080", "grams": 40}, {"foodId": "cfct_veg_067", "grams": 30}, {"foodId": "cfct_cs_014", "grams": 25}, {"foodId": "cfct_no_040", "grams": 8}],
+    "units": [["份(460g)", 460], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_016", "name": "清汤麻辣烫（均衡荤素）", "alias": ["骨汤自选麻辣烫"], "category": "快餐轻食",
+    "yieldFactor": 1.25,
+    "ingredients": [{"foodId": "cfct_veg_006", "grams": 100}, {"foodId": "cfct_veg_085", "grams": 50}, {"foodId": "cfct_sd_004", "grams": 50}, {"foodId": "cfct_meat_068", "grams": 70}, {"foodId": "cfct_sea_080", "grams": 50}, {"foodId": "cfct_grain_042", "grams": 80}, {"foodId": "cfct_no_027", "grams": 18}],
+    "units": [["碗(500g)", 500], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_017", "name": "麻辣香锅（荤素搭配）", "alias": ["干锅麻辣香锅"], "category": "快餐轻食",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_meat_067", "grams": 70}, {"foodId": "cfct_sea_047", "grams": 60}, {"foodId": "cfct_grain_088", "grams": 70}, {"foodId": "cfct_veg_027", "grams": 70}, {"foodId": "cfct_sd_011", "grams": 40}, {"foodId": "cfct_no_034", "grams": 30}, {"foodId": "cfct_cs_010", "grams": 18}],
+    "units": [["份(320g)", 320], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_018", "name": "煎饼果子（加蛋薄脆）", "alias": ["天津杂粮煎饼果子"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_060", "grams": 75}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_grain_058", "grams": 30}, {"foodId": "cfct_veg_003", "grams": 25}, {"foodId": "cfct_cs_008", "grams": 15}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["套(200g)", 200], ["克", 1]], "tags": ["快餐", "早餐"]
+  },
+  {
+    "id": "dish_fast_019", "name": "西安腊汁肉夹馍", "alias": ["经典肥瘦肉夹馍"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_057", "grams": 95}, {"foodId": "cfct_meat_030", "grams": 65}],
+    "units": [["个(160g)", 160], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_020", "name": "便利店三角饭团（肉松/金枪鱼）", "alias": ["711三角饭团", "全家饭团"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 90}, {"foodId": "cfct_meat_058", "grams": 15}, {"foodId": "cfct_no_050", "grams": 8}, {"foodId": "cfct_sea_106", "grams": 2}],
+    "units": [["个(115g)", 115], ["克", 1]], "tags": ["快餐", "早餐", "快手"]
+  },
+  {
+    "id": "dish_fast_021", "name": "便利店烤三文鱼饭团", "alias": ["三文鱼三角饭团"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_001", "grams": 92}, {"foodId": "cfct_sea_002", "grams": 20}, {"foodId": "cfct_sea_106", "grams": 2}],
+    "units": [["个(114g)", 114], ["克", 1]], "tags": ["快餐", "早餐", "快手"]
+  },
+  {
+    "id": "dish_fast_022", "name": "全麦金枪鱼鸡蛋三明治", "alias": ["轻食全麦三明治"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_064", "grams": 70}, {"foodId": "cfct_sea_009", "grams": 55}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_veg_003", "grams": 30}, {"foodId": "cfct_veg_053", "grams": 30}, {"foodId": "cfct_no_051", "grams": 12}],
+    "units": [["份(245g)", 245], ["半份(122g)", 122], ["克", 1]], "tags": ["轻食", "早餐", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_023", "name": "鸡蛋火腿芝士三明治", "alias": ["便利店三明治"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_063", "grams": 70}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_meat_053", "grams": 30}, {"foodId": "cfct_sd_055", "grams": 18}, {"foodId": "cfct_veg_003", "grams": 20}, {"foodId": "cfct_no_050", "grams": 12}],
+    "units": [["份(200g)", 200], ["克", 1]], "tags": ["快餐", "早餐", "快手"]
+  },
+  {
+    "id": "dish_fast_024", "name": "香煎鸡胸肉藜麦沙拉（配油醋汁）", "alias": ["健身鸡胸沙拉", "Wagas式沙拉"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_meat_002", "grams": 120}, {"foodId": "cfct_grain_020", "grams": 80}, {"foodId": "cfct_veg_154", "grams": 100}, {"foodId": "cfct_veg_054", "grams": 50}, {"foodId": "cfct_veg_155", "grams": 35}, {"foodId": "cfct_no_053", "grams": 30}],
+    "units": [["份(415g)", 415], ["克", 1]], "tags": ["轻食", "高蛋白", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_025", "name": "三文鱼牛油果波奇饭", "alias": ["Poke Bowl", "三文鱼轻食饭"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_005", "grams": 160}, {"foodId": "cfct_sea_002", "grams": 90}, {"foodId": "cfct_fru_037", "grams": 50}, {"foodId": "cfct_sd_023", "grams": 40}, {"foodId": "cfct_veg_044", "grams": 40}, {"foodId": "cfct_veg_155", "grams": 30}, {"foodId": "cfct_no_052", "grams": 20}],
+    "units": [["碗(430g)", 430], ["克", 1]], "tags": ["轻食", "高蛋白", "优质脂肪", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_026", "name": "香煎牛排轻食能量碗", "alias": ["黑椒牛排轻食餐"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_meat_060", "grams": 130}, {"foodId": "cfct_grain_077", "grams": 120}, {"foodId": "cfct_veg_026", "grams": 80}, {"foodId": "cfct_veg_154", "grams": 60}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_no_033", "grams": 8}],
+    "units": [["份(430g)", 430], ["克", 1]], "tags": ["轻食", "高蛋白", "减脂推荐", "增肌推荐"]
+  },
+  {
+    "id": "dish_fast_027", "name": "照烧鸡腿荞麦面轻食", "alias": ["减脂鸡腿荞麦面"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_022", "grams": 180}, {"foodId": "cfct_meat_003", "grams": 120}, {"foodId": "cfct_cs_012", "grams": 20}, {"foodId": "cfct_veg_026", "grams": 80}, {"foodId": "cfct_veg_054", "grams": 40}],
+    "units": [["份(430g)", 430], ["克", 1]], "tags": ["轻食", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_028", "name": "鲜虾意面轻食沙拉", "alias": ["低脂大虾意面"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_037", "grams": 160}, {"foodId": "cfct_sea_047", "grams": 100}, {"foodId": "cfct_veg_154", "grams": 80}, {"foodId": "cfct_veg_054", "grams": 50}, {"foodId": "cfct_no_053", "grams": 30}],
+    "units": [["份(420g)", 420], ["克", 1]], "tags": ["轻食", "高蛋白", "低脂", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_029", "name": "经典芝士牛肉汉堡", "alias": ["麦当劳双吉", "牛肉汉堡"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_063", "grams": 65}, {"foodId": "cfct_meat_070", "grams": 90}, {"foodId": "cfct_sd_055", "grams": 20}, {"foodId": "cfct_veg_003", "grams": 15}, {"foodId": "cfct_cs_006", "grams": 12}, {"foodId": "cfct_no_050", "grams": 10}],
+    "units": [["个(200g)", 200], ["克", 1]], "tags": ["快餐", "高蛋白"]
+  },
+  {
+    "id": "dish_fast_030", "name": "香辣鸡腿汉堡", "alias": ["麦辣鸡腿堡", "肯德基香辣鸡腿堡"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_063", "grams": 65}, {"foodId": "cfct_meat_004", "grams": 95}, {"foodId": "cfct_grain_027", "grams": 20}, {"foodId": "cfct_no_035", "grams": 18}, {"foodId": "cfct_veg_003", "grams": 20}, {"foodId": "cfct_no_050", "grams": 14}],
+    "units": [["个(220g)", 220], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_031", "name": "板烧鸡腿堡", "alias": ["麦当劳板烧鸡腿堡"], "category": "快餐轻食",
+    "yieldFactor": 0.96,
+    "ingredients": [{"foodId": "cfct_grain_063", "grams": 65}, {"foodId": "cfct_meat_003", "grams": 105}, {"foodId": "cfct_no_035", "grams": 8}, {"foodId": "cfct_veg_003", "grams": 25}, {"foodId": "cfct_no_051", "grams": 14}],
+    "units": [["个(210g)", 210], ["克", 1]], "tags": ["快餐", "高蛋白", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_032", "name": "吮指原味炸鸡腿", "alias": ["肯德基原味鸡", "美式炸鸡"], "category": "快餐轻食",
+    "yieldFactor": 0.88,
+    "ingredients": [{"foodId": "cfct_meat_004", "grams": 120}, {"foodId": "cfct_grain_027", "grams": 22}, {"foodId": "cfct_no_035", "grams": 18}],
+    "units": [["块(140g)", 140], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_033", "name": "麦乐鸡块（炸鸡块）", "alias": ["上校鸡块"], "category": "快餐轻食",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_meat_001", "grams": 60}, {"foodId": "cfct_grain_027", "grams": 22}, {"foodId": "cfct_no_035", "grams": 16}],
+    "units": [["块(18g)", 18], ["份(5块90g)", 90], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_034", "name": "炸薯条（中薯）", "alias": ["麦当劳薯条", "肯德基薯条"], "category": "快餐轻食",
+    "yieldFactor": 0.58,
+    "ingredients": [{"foodId": "cfct_grain_081", "grams": 165}, {"foodId": "cfct_no_035", "grams": 18}],
+    "units": [["中份(105g)", 105], ["大份(145g)", 145], ["克", 1]], "tags": ["快餐", "零食"]
+  },
+  {
+    "id": "dish_fast_035", "name": "便利店关东煮（萝卜魔芋蛋丸组合）", "alias": ["全家关东煮", "罗森关东煮"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_veg_068", "grams": 80}, {"foodId": "cfct_grain_047", "grams": 60}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_sea_084", "grams": 40}, {"foodId": "cfct_sea_080", "grams": 40}, {"foodId": "cfct_sea_103", "grams": 30}],
+    "units": [["份(5串300g)", 300], ["克", 1]], "tags": ["快餐", "低卡", "减脂推荐"]
+  },
+  {
+    "id": "dish_fast_036", "name": "意式超级至尊披萨", "alias": ["必胜客披萨", "手拍披萨"], "category": "快餐轻食",
+    "yieldFactor": 0.92,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 55}, {"foodId": "cfct_sd_057", "grams": 30}, {"foodId": "cfct_meat_053", "grams": 20}, {"foodId": "cfct_meat_070", "grams": 18}, {"foodId": "cfct_cs_006", "grams": 15}, {"foodId": "cfct_veg_056", "grams": 12}, {"foodId": "cfct_no_033", "grams": 6}],
+    "units": [["角/片(105g)", 105], ["克", 1]], "tags": ["快餐"]
+  },
+  {
+    "id": "dish_fast_037", "name": "意式番茄肉酱面", "alias": ["波隆那肉酱意面"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_037", "grams": 220}, {"foodId": "cfct_meat_070", "grams": 70}, {"foodId": "cfct_veg_053", "grams": 80}, {"foodId": "cfct_cs_006", "grams": 25}, {"foodId": "cfct_no_033", "grams": 10}],
+    "units": [["盘(400g)", 400], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_038", "name": "奶油培根意面", "alias": ["白酱培根意面"], "category": "快餐轻食",
+    "yieldFactor": 0.98,
+    "ingredients": [{"foodId": "cfct_grain_037", "grams": 220}, {"foodId": "cfct_meat_052", "grams": 45}, {"foodId": "cfct_sd_066", "grams": 55}, {"foodId": "cfct_sd_038", "grams": 40}, {"foodId": "cfct_veg_083", "grams": 30}],
+    "units": [["盘(380g)", 380], ["克", 1]], "tags": ["快餐", "主食"]
+  },
+  {
+    "id": "dish_fast_039", "name": "上海鲜肉生煎包", "alias": ["小杨生煎", "生煎馒头"], "category": "快餐轻食",
+    "yieldFactor": 1.10,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 42}, {"foodId": "cfct_meat_038", "grams": 45}, {"foodId": "cfct_no_035", "grams": 10}],
+    "units": [["个(45g)", 45], ["两(4个180g)", 180], ["克", 1]], "tags": ["快餐", "早餐"]
+  },
+  {
+    "id": "dish_fast_040", "name": "鲜肉小笼包", "alias": ["灌汤小笼包"], "category": "快餐轻食",
+    "yieldFactor": 1.15,
+    "ingredients": [{"foodId": "cfct_grain_027", "grams": 38}, {"foodId": "cfct_meat_038", "grams": 55}, {"foodId": "cfct_cs_001", "grams": 5}],
+    "units": [["个(28g)", 28], ["笼(6个168g)", 168], ["克", 1]], "tags": ["快餐", "早餐"]
+  },
+  {
+    "id": "dish_fast_041", "name": "东北烤冷面（加蛋肠）", "alias": ["街边烤冷面"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_034", "grams": 100}, {"foodId": "cfct_meat_086", "grams": 50}, {"foodId": "cfct_meat_055", "grams": 40}, {"foodId": "cfct_no_035", "grams": 15}, {"foodId": "cfct_cs_006", "grams": 15}, {"foodId": "cfct_cs_017", "grams": 8}],
+    "units": [["份(230g)", 230], ["克", 1]], "tags": ["快餐", "零食"]
+  },
+  {
+    "id": "dish_fast_042", "name": "碳烤羊肉串", "alias": ["新疆烤羊肉串"], "category": "快餐轻食",
+    "yieldFactor": 0.72,
+    "ingredients": [{"foodId": "cfct_meat_079", "grams": 120}, {"foodId": "cfct_meat_080", "grams": 40}, {"foodId": "cfct_no_035", "grams": 6}],
+    "units": [["串(肉25g)", 25], ["份(5串125g)", 125], ["克", 1]], "tags": ["快餐", "高蛋白"]
+  },
+  {
+    "id": "dish_fast_043", "name": "奥尔良烤鸡翅中", "alias": ["新奥尔良烤翅"], "category": "快餐轻食",
+    "yieldFactor": 0.80,
+    "ingredients": [{"foodId": "cfct_meat_005", "grams": 150}, {"foodId": "cfct_cs_017", "grams": 10}, {"foodId": "cfct_no_035", "grams": 4}],
+    "units": [["个(可食35g)", 35], ["对(2个70g)", 70], ["克", 1]], "tags": ["快餐", "高蛋白"]
+  },
+  {
+    "id": "dish_fast_044", "name": "铁板烤鱿鱼", "alias": ["街头铁板鱿鱼"], "category": "快餐轻食",
+    "yieldFactor": 0.80,
+    "ingredients": [{"foodId": "cfct_sea_074", "grams": 160}, {"foodId": "cfct_no_035", "grams": 14}, {"foodId": "cfct_cs_008", "grams": 14}],
+    "units": [["串(80g)", 80], ["份(150g)", 150], ["克", 1]], "tags": ["快餐", "高蛋白"]
+  },
+  {
+    "id": "dish_fast_045", "name": "赛百味火鸡/鸡胸全麦潜艇堡（6寸）", "alias": ["Subway香烤鸡排6寸"], "category": "快餐轻食",
+    "yieldFactor": 1.0,
+    "ingredients": [{"foodId": "cfct_grain_064", "grams": 75}, {"foodId": "cfct_meat_002", "grams": 85}, {"foodId": "cfct_veg_003", "grams": 30}, {"foodId": "cfct_veg_053", "grams": 30}, {"foodId": "cfct_veg_044", "grams": 25}, {"foodId": "cfct_no_053", "grams": 15}],
+    "units": [["份(6寸260g)", 260], ["克", 1]], "tags": ["轻食", "快餐", "高蛋白", "减脂推荐"]
+  }
+]

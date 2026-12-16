@@ -1,0 +1,104 @@
+:root {
+  /* KeepFit 现代清爽浅色主题 */
+  --kf-bg: #f5f7fa;
+  --kf-bg-outer: #eef2f6;
+  --kf-surface: #ffffff;
+  --kf-surface-muted: #f0f4f8;
+
+  --kf-primary: #10b981;
+  --kf-primary-dark: #059669;
+  --kf-primary-light: #ecfdf5;
+  --kf-accent: #3b82f6;
+  --kf-accent-light: #eff6ff;
+
+  --kf-success: #16a34a;
+  --kf-warning: #f59e0b;
+  --kf-danger: #ef4444;
+
+  --kf-protein: #3b82f6;
+  --kf-carb: #f59e0b;
+  --kf-fat: #ec4899;
+
+  --kf-text: #111827;
+  --kf-text-secondary: #4b5563;
+  --kf-text-muted: #9ca3af;
+
+  --kf-border: #e5e7eb;
+  --kf-divider: #f3f4f6;
+
+  --kf-radius-sm: 8px;
+  --kf-radius-md: 14px;
+  --kf-radius-lg: 20px;
+
+  --kf-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --kf-shadow-md: 0 6px 20px rgba(15, 23, 42, 0.07);
+  --kf-shell-shadow: 0 0 28px rgba(15, 23, 42, 0.06);
+
+  /* Vant 主题变量同步 */
+  --van-primary-color: var(--kf-primary);
+  --van-success-color: var(--kf-success);
+  --van-warning-color: var(--kf-warning);
+  --van-danger-color: var(--kf-danger);
+  --van-background: var(--kf-bg);
+  --van-background-2: var(--kf-surface);
+  --van-text-color: var(--kf-text);
+  --van-text-color-2: var(--kf-text-secondary);
+  --van-text-color-3: var(--kf-text-muted);
+  --van-border-color: var(--kf-border);
+  --van-tabbar-item-active-color: var(--kf-primary);
+  --van-tabbar-item-text-color: var(--kf-text-secondary);
+  --van-nav-bar-background: var(--kf-surface);
+  --van-nav-bar-title-text-color: var(--kf-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--kf-bg-outer);
+  color: var(--kf-text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  min-height: 100dvh;
+}
+
+.kf-page {
+  padding: 14px 14px 20px;
+}
+
+.kf-card {
+  background-color: var(--kf-surface);
+  border-radius: var(--kf-radius-md);
+  padding: 14px 16px;
+  box-shadow: var(--kf-shadow-sm);
+  border: 1px solid rgba(229, 231, 235, 0.7);
+}
+
+.kf-card + .kf-card {
+  margin-top: 12px;
+}
+
+.kf-section-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--kf-text);
+}
+
+.kf-muted {
+  color: var(--kf-text-muted);
+  font-size: 12px;
+}

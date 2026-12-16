@@ -1,0 +1,3025 @@
+[
+  {
+    "id": "starter_001",
+    "name": "米饭",
+    "alias": [
+      "白米饭",
+      "大米饭",
+      "蒸米饭"
+    ],
+    "py": "mf",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 116,
+      "protein": 2.6,
+      "carb": 25.9,
+      "fat": 0.3
+    },
+    "units": [
+      {
+        "name": "小碗",
+        "grams": 150
+      },
+      {
+        "name": "碗",
+        "grams": 200
+      },
+      {
+        "name": "大碗",
+        "grams": 260
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "主食",
+      "熟食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_002",
+    "name": "糙米杂粮饭",
+    "alias": [
+      "杂粮饭",
+      "糙米饭"
+    ],
+    "py": "cmzlf",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 120,
+      "protein": 3,
+      "carb": 25,
+      "fat": 0.8
+    },
+    "units": [
+      {
+        "name": "小碗",
+        "grams": 150
+      },
+      {
+        "name": "碗",
+        "grams": 200
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "全谷物",
+      "减脂推荐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_003",
+    "name": "白米粥",
+    "alias": [
+      "大米粥",
+      "稀饭"
+    ],
+    "py": "bmz",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 46,
+      "protein": 1.1,
+      "carb": 9.9,
+      "fat": 0.3
+    },
+    "units": [
+      {
+        "name": "碗",
+        "grams": 250
+      },
+      {
+        "name": "大碗",
+        "grams": 350
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "低卡"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_004",
+    "name": "纯燕麦片（干）",
+    "alias": [
+      "即食燕麦",
+      "燕麦"
+    ],
+    "py": "cymp",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 375,
+      "protein": 14.5,
+      "carb": 66.5,
+      "fat": 6.5
+    },
+    "units": [
+      {
+        "name": "勺",
+        "grams": 15
+      },
+      {
+        "name": "份(40g)",
+        "grams": 40
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "全谷物",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_005",
+    "name": "白馒头",
+    "alias": [
+      "馒头",
+      "蒸馍"
+    ],
+    "py": "bmt",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 223,
+      "protein": 7,
+      "carb": 47,
+      "fat": 1.1
+    },
+    "units": [
+      {
+        "name": "个",
+        "grams": 100
+      },
+      {
+        "name": "小个",
+        "grams": 70
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "主食"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_006",
+    "name": "全麦吐司面包",
+    "alias": [
+      "全麦面包",
+      "全麦吐司"
+    ],
+    "py": "qmtsmb",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 246,
+      "protein": 9.8,
+      "carb": 43.2,
+      "fat": 3.5
+    },
+    "units": [
+      {
+        "name": "片",
+        "grams": 35
+      },
+      {
+        "name": "厚片",
+        "grams": 50
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "全谷物",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_007",
+    "name": "煮面条",
+    "alias": [
+      "清汤面条",
+      "熟挂面"
+    ],
+    "py": "zmt",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 110,
+      "protein": 3.3,
+      "carb": 23.5,
+      "fat": 0.3
+    },
+    "units": [
+      {
+        "name": "小碗",
+        "grams": 180
+      },
+      {
+        "name": "碗",
+        "grams": 250
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "主食",
+      "熟食"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_008",
+    "name": "煮荞麦面",
+    "alias": [
+      "荞麦面"
+    ],
+    "py": "zqmm",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 109,
+      "protein": 3.8,
+      "carb": 22.8,
+      "fat": 0.5
+    },
+    "units": [
+      {
+        "name": "碗",
+        "grams": 220
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "全谷物",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_009",
+    "name": "蒸红薯",
+    "alias": [
+      "红薯",
+      "地瓜"
+    ],
+    "py": "zhs",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 90,
+      "protein": 1.6,
+      "carb": 20.8,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "小个",
+        "grams": 120
+      },
+      {
+        "name": "个",
+        "grams": 200
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "减脂推荐",
+      "早餐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_010",
+    "name": "煮甜玉米",
+    "alias": [
+      "玉米",
+      "玉米棒"
+    ],
+    "py": "ztym",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 106,
+      "protein": 3.8,
+      "carb": 21,
+      "fat": 1.2
+    },
+    "units": [
+      {
+        "name": "根(可食)",
+        "grams": 150
+      },
+      {
+        "name": "半根",
+        "grams": 75
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "全谷物",
+      "减脂推荐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_011",
+    "name": "蒸土豆",
+    "alias": [
+      "土豆",
+      "马铃薯"
+    ],
+    "py": "ztd",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 81,
+      "protein": 2.1,
+      "carb": 18,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "个",
+        "grams": 180
+      },
+      {
+        "name": "份",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "减脂推荐",
+      "主食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_012",
+    "name": "油条",
+    "alias": [
+      "炸油条"
+    ],
+    "py": "yt",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 388,
+      "protein": 6.9,
+      "carb": 51,
+      "fat": 17.6
+    },
+    "units": [
+      {
+        "name": "根",
+        "grams": 65
+      },
+      {
+        "name": "半根",
+        "grams": 33
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_013",
+    "name": "鸡胸肉（熟/水煮）",
+    "alias": [
+      "鸡胸肉",
+      "即食鸡胸"
+    ],
+    "py": "jxr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 138,
+      "protein": 28.5,
+      "carb": 0.8,
+      "fat": 2.2
+    },
+    "units": [
+      {
+        "name": "块(100g)",
+        "grams": 100
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_014",
+    "name": "去皮鸡腿肉（生）",
+    "alias": [
+      "鸡腿肉"
+    ],
+    "py": "qpjtr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 132,
+      "protein": 20.4,
+      "carb": 0.4,
+      "fat": 5.2
+    },
+    "units": [
+      {
+        "name": "个(去骨)",
+        "grams": 120
+      },
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "减脂推荐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_015",
+    "name": "瘦牛肉（生）",
+    "alias": [
+      "牛里脊",
+      "牛腱子"
+    ],
+    "py": "snr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 115,
+      "protein": 21.8,
+      "carb": 0.6,
+      "fat": 2.8
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "巴掌大",
+        "grams": 120
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "增肌推荐"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_016",
+    "name": "酱牛肉 / 卤牛腱",
+    "alias": [
+      "卤牛肉"
+    ],
+    "py": "jnr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 168,
+      "protein": 30.5,
+      "carb": 2.4,
+      "fat": 4
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "片",
+        "grams": 15
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_017",
+    "name": "猪里脊肉（生）",
+    "alias": [
+      "瘦猪肉"
+    ],
+    "py": "zljr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 143,
+      "protein": 20.5,
+      "carb": 0.8,
+      "fat": 6.4
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "两",
+        "grams": 50
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_018",
+    "name": "猪五花肉（生）",
+    "alias": [
+      "五花肉"
+    ],
+    "py": "zwhr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 349,
+      "protein": 13.2,
+      "carb": 0.4,
+      "fat": 32.8
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "片",
+        "grams": 25
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "生食材"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_019",
+    "name": "水煮鸡蛋",
+    "alias": [
+      "鸡蛋",
+      "全蛋",
+      "白煮蛋"
+    ],
+    "py": "szjd",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 144,
+      "protein": 13.3,
+      "carb": 1.5,
+      "fat": 9.2
+    },
+    "units": [
+      {
+        "name": "个",
+        "grams": 50
+      },
+      {
+        "name": "大个",
+        "grams": 60
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "早餐",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "id": "starter_020",
+    "name": "鸡蛋白",
+    "alias": [
+      "蛋清"
+    ],
+    "py": "jdb",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 52,
+      "protein": 11.6,
+      "carb": 0.8,
+      "fat": 0.1
+    },
+    "units": [
+      {
+        "name": "个(蛋白)",
+        "grams": 33
+      },
+      {
+        "name": "份(3个)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "低卡"
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "id": "starter_021",
+    "name": "煎荷包蛋",
+    "alias": [
+      "煎蛋"
+    ],
+    "py": "jhbd",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 192,
+      "protein": 13,
+      "carb": 1.6,
+      "fat": 14.8
+    },
+    "units": [
+      {
+        "name": "个",
+        "grams": 55
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "高蛋白"
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "id": "starter_022",
+    "name": "乳清蛋白粉",
+    "alias": [
+      "蛋白粉",
+      "分离乳清"
+    ],
+    "py": "rqdbf",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 392,
+      "protein": 78,
+      "carb": 8.5,
+      "fat": 5
+    },
+    "units": [
+      {
+        "name": "勺",
+        "grams": 30
+      },
+      {
+        "name": "半勺",
+        "grams": 15
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "增肌推荐",
+      "快手"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_023",
+    "name": "三文鱼（生/刺身）",
+    "alias": [
+      "大西洋鲑"
+    ],
+    "py": "swy",
+    "category": "水产海鲜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 198,
+      "protein": 20.4,
+      "carb": 0.2,
+      "fat": 12.8
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "块(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "优质脂肪"
+    ],
+    "allergens": [
+      "fish"
+    ]
+  },
+  {
+    "id": "starter_024",
+    "name": "巴沙鱼柳（生）",
+    "alias": [
+      "龙利鱼柳"
+    ],
+    "py": "bsyl",
+    "category": "水产海鲜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 85,
+      "protein": 15.2,
+      "carb": 0.4,
+      "fat": 2.4
+    },
+    "units": [
+      {
+        "name": "片(150g)",
+        "grams": 150
+      },
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "fish"
+    ]
+  },
+  {
+    "id": "starter_025",
+    "name": "鲜虾仁 / 基围虾肉",
+    "alias": [
+      "白灼虾肉",
+      "大虾仁"
+    ],
+    "py": "xxr",
+    "category": "水产海鲜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 87,
+      "protein": 18.6,
+      "carb": 0.8,
+      "fat": 0.9
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "只(去壳)",
+        "grams": 12
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "shellfish"
+    ]
+  },
+  {
+    "id": "starter_026",
+    "name": "水浸金枪鱼罐头",
+    "alias": [
+      "金枪鱼罐头"
+    ],
+    "py": "sjjqygt",
+    "category": "水产海鲜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 112,
+      "protein": 25,
+      "carb": 0.4,
+      "fat": 1
+    },
+    "units": [
+      {
+        "name": "罐(沥干110g)",
+        "grams": 110
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "低脂",
+      "快手"
+    ],
+    "allergens": [
+      "fish"
+    ]
+  },
+  {
+    "id": "starter_027",
+    "name": "纯牛奶（全脂）",
+    "alias": [
+      "鲜牛奶",
+      "牛奶"
+    ],
+    "py": "cnn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 64,
+      "protein": 3.2,
+      "carb": 4.8,
+      "fat": 3.6
+    },
+    "units": [
+      {
+        "name": "盒(250ml)",
+        "grams": 250
+      },
+      {
+        "name": "杯(200ml)",
+        "grams": 200
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "快手"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_028",
+    "name": "脱脂牛奶",
+    "alias": [
+      "0脂牛奶"
+    ],
+    "py": "tznn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 35,
+      "protein": 3.4,
+      "carb": 5,
+      "fat": 0.1
+    },
+    "units": [
+      {
+        "name": "盒(250ml)",
+        "grams": 250
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_029",
+    "name": "无糖纯酸奶",
+    "alias": [
+      "0蔗糖酸奶",
+      "无糖酸奶"
+    ],
+    "py": "wtcsn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 66,
+      "protein": 3.5,
+      "carb": 4.8,
+      "fat": 3.6
+    },
+    "units": [
+      {
+        "name": "杯(100g)",
+        "grams": 100
+      },
+      {
+        "name": "杯(135g)",
+        "grams": 135
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_030",
+    "name": "无糖希腊酸奶",
+    "alias": [
+      "高蛋白酸奶"
+    ],
+    "py": "wtxlsn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 92,
+      "protein": 9.5,
+      "carb": 4.2,
+      "fat": 4
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "杯(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "轻食",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_031",
+    "name": "无糖豆浆",
+    "alias": [
+      "现磨豆浆",
+      "纯豆浆"
+    ],
+    "py": "wtdj",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 31,
+      "protein": 3,
+      "carb": 1.2,
+      "fat": 1.6
+    },
+    "units": [
+      {
+        "name": "杯(250ml)",
+        "grams": 250
+      },
+      {
+        "name": "碗(300ml)",
+        "grams": 300
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "低卡",
+      "素食"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_032",
+    "name": "北豆腐（老豆腐）",
+    "alias": [
+      "老豆腐",
+      "板豆腐"
+    ],
+    "py": "bdf",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 98,
+      "protein": 12.2,
+      "carb": 1.5,
+      "fat": 4.8
+    },
+    "units": [
+      {
+        "name": "块(100g)",
+        "grams": 100
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "素食"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_033",
+    "name": "毛豆仁（水煮）",
+    "alias": [
+      "盐水毛豆"
+    ],
+    "py": "mdr",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 131,
+      "protein": 13.1,
+      "carb": 8.2,
+      "fat": 5
+    },
+    "units": [
+      {
+        "name": "份(100g仁)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "高蛋白",
+      "素食",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_034",
+    "name": "西兰花",
+    "alias": [
+      "绿花菜"
+    ],
+    "py": "xlh",
+    "category": "蔬菜菌藻",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 34,
+      "protein": 3.7,
+      "carb": 4,
+      "fat": 0.4
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "拳头大",
+        "grams": 120
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_035",
+    "name": "菜心",
+    "alias": [
+      "广东菜心"
+    ],
+    "py": "cx",
+    "category": "蔬菜菌藻",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 18,
+      "protein": 1.8,
+      "carb": 2.2,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "粤菜",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_036",
+    "name": "生菜",
+    "alias": [
+      "沙拉生菜"
+    ],
+    "py": "sc",
+    "category": "蔬菜菌藻",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 15,
+      "protein": 1.3,
+      "carb": 2.1,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "轻食",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_037",
+    "name": "黄瓜",
+    "alias": [
+      "水果黄瓜",
+      "青瓜"
+    ],
+    "py": "hg",
+    "category": "蔬菜菌藻",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 16,
+      "protein": 0.8,
+      "carb": 2.8,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "根(180g)",
+        "grams": 180
+      },
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_038",
+    "name": "番茄 / 圣女果",
+    "alias": [
+      "西红柿",
+      "小番茄"
+    ],
+    "py": "fq",
+    "category": "蔬菜菌藻",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 22,
+      "protein": 0.9,
+      "carb": 4,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "个(180g)",
+        "grams": 180
+      },
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_039",
+    "name": "苹果",
+    "alias": [
+      "红富士苹果"
+    ],
+    "py": "pg",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 53,
+      "protein": 0.3,
+      "carb": 12.8,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "个(220g)",
+        "grams": 220
+      },
+      {
+        "name": "小个(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_040",
+    "name": "香蕉（去皮）",
+    "alias": [
+      "小米蕉"
+    ],
+    "py": "xj",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 91,
+      "protein": 1.2,
+      "carb": 21.2,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "根(120g)",
+        "grams": 120
+      },
+      {
+        "name": "小根(80g)",
+        "grams": 80
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "增肌推荐",
+      "快手",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_041",
+    "name": "橙子（去皮）",
+    "alias": [
+      "脐橙"
+    ],
+    "py": "cz",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 47,
+      "protein": 0.8,
+      "carb": 10.6,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "个(180g)",
+        "grams": 180
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_042",
+    "name": "草莓",
+    "alias": [
+      "红颜草莓"
+    ],
+    "py": "cm",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 32,
+      "protein": 0.8,
+      "carb": 6.8,
+      "fat": 0.2
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_043",
+    "name": "蓝莓",
+    "alias": [
+      "新鲜蓝莓"
+    ],
+    "py": "lm",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 57,
+      "protein": 0.7,
+      "carb": 13.2,
+      "fat": 0.3
+    },
+    "units": [
+      {
+        "name": "盒(125g)",
+        "grams": 125
+      },
+      {
+        "name": "份(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "轻食",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_044",
+    "name": "牛油果（去皮核）",
+    "alias": [
+      "鳄梨"
+    ],
+    "py": "nyg",
+    "category": "水果干果",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 160,
+      "protein": 2,
+      "carb": 5.5,
+      "fat": 14.7
+    },
+    "units": [
+      {
+        "name": "半个(70g)",
+        "grams": 70
+      },
+      {
+        "name": "个(140g)",
+        "grams": 140
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "优质脂肪",
+      "轻食",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_045",
+    "name": "原味巴旦木",
+    "alias": [
+      "大杏仁",
+      "扁桃仁"
+    ],
+    "py": "ywbdm",
+    "category": "坚果油脂",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 598,
+      "protein": 21.2,
+      "carb": 18.6,
+      "fat": 50.6
+    },
+    "units": [
+      {
+        "name": "小包(25g)",
+        "grams": 25
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "优质脂肪",
+      "零食",
+      "素食"
+    ],
+    "allergens": [
+      "tree_nut"
+    ]
+  },
+  {
+    "id": "starter_046",
+    "name": "每日坚果（混合）",
+    "alias": [
+      "混合坚果"
+    ],
+    "py": "mrjg",
+    "category": "坚果油脂",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 512,
+      "protein": 14.5,
+      "carb": 31,
+      "fat": 36.8
+    },
+    "units": [
+      {
+        "name": "袋(25g)",
+        "grams": 25
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "优质脂肪",
+      "零食",
+      "素食"
+    ],
+    "allergens": [
+      "tree_nut"
+    ]
+  },
+  {
+    "id": "starter_047",
+    "name": "纯花生酱（无糖）",
+    "alias": [
+      "颗粒花生酱"
+    ],
+    "py": "chsj",
+    "category": "坚果油脂",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 594,
+      "protein": 25,
+      "carb": 16.5,
+      "fat": 50.5
+    },
+    "units": [
+      {
+        "name": "勺(15g)",
+        "grams": 15
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "优质脂肪",
+      "早餐",
+      "素食"
+    ],
+    "allergens": [
+      "peanut"
+    ]
+  },
+  {
+    "id": "starter_048",
+    "name": "烹调植物油（橄榄/花生油）",
+    "alias": [
+      "食用油",
+      "炒菜油"
+    ],
+    "py": "ptzwy",
+    "category": "坚果油脂",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 899,
+      "protein": 0,
+      "carb": 0,
+      "fat": 99.9
+    },
+    "units": [
+      {
+        "name": "茶匙(5g)",
+        "grams": 5
+      },
+      {
+        "name": "勺(10g)",
+        "grams": 10
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_049",
+    "name": "黑咖啡 / 美式咖啡（无糖）",
+    "alias": [
+      "冰美式",
+      "美式"
+    ],
+    "py": "hkf",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 4,
+      "protein": 0.2,
+      "carb": 0.6,
+      "fat": 0.1
+    },
+    "units": [
+      {
+        "name": "中杯(350ml)",
+        "grams": 350
+      },
+      {
+        "name": "大杯(450ml)",
+        "grams": 450
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "快手"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_050",
+    "name": "无糖拿铁咖啡",
+    "alias": [
+      "冰拿铁",
+      "拿铁"
+    ],
+    "py": "wtntkf",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 46,
+      "protein": 2.4,
+      "carb": 3.6,
+      "fat": 2.5
+    },
+    "units": [
+      {
+        "name": "中杯(350ml)",
+        "grams": 350
+      },
+      {
+        "name": "大杯(450ml)",
+        "grams": 450
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "快手"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_051",
+    "name": "鲜奶茶（三分糖）",
+    "alias": [
+      "轻乳茶",
+      "少糖奶茶"
+    ],
+    "py": "xnc",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 52,
+      "protein": 1.6,
+      "carb": 6.8,
+      "fat": 2
+    },
+    "units": [
+      {
+        "name": "中杯(450ml)",
+        "grams": 450
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "快手"
+    ],
+    "allergens": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "starter_052",
+    "name": "无糖纯茶 / 零度可乐",
+    "alias": [
+      "东方树叶",
+      "无糖乌龙茶",
+      "无糖可乐"
+    ],
+    "py": "wtcc",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 1,
+      "protein": 0,
+      "carb": 0.2,
+      "fat": 0
+    },
+    "units": [
+      {
+        "name": "瓶(500ml)",
+        "grams": 500
+      },
+      {
+        "name": "听(330ml)",
+        "grams": 330
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "低卡",
+      "减脂推荐",
+      "快手"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_053",
+    "name": "白切鸡（估）",
+    "alias": [
+      "白斩鸡"
+    ],
+    "py": "bqj",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 225,
+      "protein": 19.6,
+      "carb": 1,
+      "fat": 15.8
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "例牌(220g)",
+        "grams": 220
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "高蛋白"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_054",
+    "name": "蜜汁叉烧（估）",
+    "alias": [
+      "叉烧肉"
+    ],
+    "py": "mzcs",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 284,
+      "protein": 19.4,
+      "carb": 14.2,
+      "fat": 16.9
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "高蛋白"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_055",
+    "name": "清蒸鲈鱼（估）",
+    "alias": [
+      "广式清蒸鱼"
+    ],
+    "py": "qzly",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 137,
+      "protein": 18.2,
+      "carb": 1.8,
+      "fat": 6.2
+    },
+    "units": [
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "fish",
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_056",
+    "name": "干炒牛河（估）",
+    "alias": [
+      "牛河"
+    ],
+    "py": "gcnh",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 178,
+      "protein": 6.2,
+      "carb": 23.8,
+      "fat": 6.5
+    },
+    "units": [
+      {
+        "name": "盘(380g)",
+        "grams": 380
+      },
+      {
+        "name": "半盘(190g)",
+        "grams": 190
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "主食"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_057",
+    "name": "广式瘦肉肠粉（估）",
+    "alias": [
+      "肠粉"
+    ],
+    "py": "gssrcf",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 142,
+      "protein": 5.5,
+      "carb": 22.8,
+      "fat": 3.4
+    },
+    "units": [
+      {
+        "name": "份(240g)",
+        "grams": 240
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "早餐"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_058",
+    "name": "蒜蓉菜心（估）",
+    "alias": [
+      "清炒菜心"
+    ],
+    "py": "srcx",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 68,
+      "protein": 2.1,
+      "carb": 3.6,
+      "fat": 5
+    },
+    "units": [
+      {
+        "name": "盘(200g)",
+        "grams": 200
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "粤菜",
+      "低卡",
+      "减脂推荐",
+      "素食"
+    ],
+    "allergens": []
+  },
+  {
+    "id": "starter_059",
+    "name": "番茄炒蛋（估）",
+    "alias": [
+      "西红柿炒鸡蛋"
+    ],
+    "py": "fqcd",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 109,
+      "protein": 5.4,
+      "carb": 4.6,
+      "fat": 7.6
+    },
+    "units": [
+      {
+        "name": "盘(280g)",
+        "grams": 280
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "家常菜"
+    ],
+    "allergens": [
+      "egg"
+    ]
+  },
+  {
+    "id": "starter_060",
+    "name": "宫保鸡丁（估）",
+    "alias": [
+      "家常宫保鸡丁"
+    ],
+    "py": "gbjd",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 206,
+      "protein": 15.1,
+      "carb": 9.2,
+      "fat": 12.2
+    },
+    "units": [
+      {
+        "name": "盘(260g)",
+        "grams": 260
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "家常菜",
+      "高蛋白"
+    ],
+    "allergens": [
+      "peanut",
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_061",
+    "name": "青椒肉丝（估）",
+    "alias": [
+      "青椒炒肉"
+    ],
+    "py": "qjrs",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 132,
+      "protein": 11.2,
+      "carb": 4.9,
+      "fat": 7.5
+    },
+    "units": [
+      {
+        "name": "盘(250g)",
+        "grams": 250
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "家常菜",
+      "高蛋白"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_062",
+    "name": "麻婆豆腐（估）",
+    "alias": [
+      "家常麻婆豆腐"
+    ],
+    "py": "mpdf",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 119,
+      "protein": 8.2,
+      "carb": 4,
+      "fat": 7.8
+    },
+    "units": [
+      {
+        "name": "盘(300g)",
+        "grams": 300
+      },
+      {
+        "name": "份(150g)",
+        "grams": 150
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "家常菜"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_063",
+    "name": "猪肉白菜水饺（估）",
+    "alias": [
+      "水饺",
+      "饺子"
+    ],
+    "py": "zrbcsj",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 176,
+      "protein": 6.9,
+      "carb": 20.6,
+      "fat": 7.3
+    },
+    "units": [
+      {
+        "name": "个(22g)",
+        "grams": 22
+      },
+      {
+        "name": "份(12个264g)",
+        "grams": 264
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "家常菜",
+      "主食"
+    ],
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "id": "starter_064",
+    "name": "香煎鸡胸肉藜麦沙拉（估）",
+    "alias": [
+      "鸡胸肉轻食沙拉"
+    ],
+    "py": "xjjxrlmsl",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 84,
+      "protein": 9.7,
+      "carb": 8.5,
+      "fat": 1.2
+    },
+    "units": [
+      {
+        "name": "份(415g)",
+        "grams": 415
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "轻食",
+      "高蛋白",
+      "低脂",
+      "减脂推荐"
+    ],
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "id": "starter_065",
+    "name": "板烧鸡腿堡（估）",
+    "alias": [
+      "麦当劳板烧鸡腿堡"
+    ],
+    "py": "bsjtb",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 208,
+      "protein": 13.7,
+      "carb": 17.8,
+      "fat": 9.1
+    },
+    "units": [
+      {
+        "name": "个(210g)",
+        "grams": 210
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "快餐",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "brand": "麦当劳"
+  },
+  {
+    "id": "starter_066",
+    "name": "隆江猪脚饭（估）",
+    "alias": [
+      "猪脚饭"
+    ],
+    "py": "ljzjf",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 152,
+      "protein": 8.6,
+      "carb": 15.8,
+      "fat": 6
+    },
+    "units": [
+      {
+        "name": "份(460g)",
+        "grams": 460
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "快餐",
+      "粤式",
+      "主食"
+    ],
+    "allergens": [
+      "egg",
+      "soy"
+    ],
+    "brand": "隆江猪脚饭"
+  },
+  {
+    "id": "starter_067",
+    "name": "霸王茶姬 伯牙绝弦（不另外加糖·估）",
+    "alias": [
+      "霜王茶姬",
+      "无糖伯牙绝弦"
+    ],
+    "py": "bwcjbyjx",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 28,
+      "protein": 1.1,
+      "carb": 2.6,
+      "fat": 1.4
+    },
+    "units": [
+      {
+        "name": "中杯(470ml)",
+        "grams": 470
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "饮品",
+      "低卡",
+      "减脂友好"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "brand": "霸王茶姬"
+  },
+  {
+    "id": "starter_068",
+    "name": "瑞幸咖啡 生椰拿铁（不另外加糖·估）",
+    "alias": [
+      "无糖生椰拿铁"
+    ],
+    "py": "rxkfsynt",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 56,
+      "protein": 0.9,
+      "carb": 5.2,
+      "fat": 3.5
+    },
+    "units": [
+      {
+        "name": "大杯(420ml)",
+        "grams": 420
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "饮品",
+      "早餐"
+    ],
+    "allergens": [],
+    "brand": "瑞幸咖啡"
+  },
+  {
+    "id": "starter_069",
+    "name": "喜茶 纯绿妍轻乳茶（不另外加糖·估）",
+    "alias": [
+      "喜茶轻乳茶"
+    ],
+    "py": "xcclyqrc",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 30,
+      "protein": 1.2,
+      "carb": 2.8,
+      "fat": 1.5
+    },
+    "units": [
+      {
+        "name": "杯(500ml)",
+        "grams": 500
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "饮品",
+      "低卡",
+      "减脂友好"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "brand": "喜茶"
+  },
+  {
+    "id": "starter_070",
+    "name": "星巴克 冰美式咖啡（大杯无糖·估）",
+    "alias": [
+      "星巴克美式"
+    ],
+    "py": "xbkbmskf",
+    "category": "饮品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 4,
+      "protein": 0.2,
+      "carb": 0.6,
+      "fat": 0
+    },
+    "units": [
+      {
+        "name": "大杯(473ml)",
+        "grams": 473
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "饮品",
+      "低卡",
+      "减脂友好"
+    ],
+    "allergens": [],
+    "brand": "星巴克"
+  },
+  {
+    "id": "starter_071",
+    "name": "肯德基 新奥尔良烤鸡腿堡（估）",
+    "alias": [
+      "KFC烤鸡堡"
+    ],
+    "py": "kdjxaelkjtb",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 218,
+      "protein": 13.6,
+      "carb": 20.4,
+      "fat": 9.2
+    },
+    "units": [
+      {
+        "name": "个(200g)",
+        "grams": 200
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "快餐",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "gluten",
+      "egg",
+      "soy"
+    ],
+    "brand": "肯德基"
+  },
+  {
+    "id": "starter_072",
+    "name": "赛百味 香烤鸡排全麦潜艇堡（6寸·估）",
+    "alias": [
+      "Subway鸡排6寸"
+    ],
+    "py": "sbwxkjpqmqtb",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 142,
+      "protein": 10.2,
+      "carb": 18.8,
+      "fat": 2.8
+    },
+    "units": [
+      {
+        "name": "份(6寸240g)",
+        "grams": 240
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "轻食",
+      "高蛋白",
+      "低脂",
+      "减脂友好"
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "brand": "赛百味"
+  },
+  {
+    "id": "starter_073",
+    "name": "真功夫 香菇鸡腿肉蒸饭（估）",
+    "alias": [
+      "真功夫滑鸡饭"
+    ],
+    "py": "zgfxgjtrzf",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 142,
+      "protein": 9.6,
+      "carb": 17.8,
+      "fat": 3.5
+    },
+    "units": [
+      {
+        "name": "份(450g)",
+        "grams": 450
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "快餐",
+      "粤式",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "真功夫"
+  },
+  {
+    "id": "starter_074",
+    "name": "老乡鸡 肥西老母鸡汤（估）",
+    "alias": [
+      "老乡鸡招牌鸡汤"
+    ],
+    "py": "lxjfxlmjt",
+    "category": "家常菜",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 68,
+      "protein": 6.8,
+      "carb": 0.8,
+      "fat": 4.2
+    },
+    "units": [
+      {
+        "name": "碗(300g)",
+        "grams": 300
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "快餐",
+      "高蛋白",
+      "低卡",
+      "减脂友好"
+    ],
+    "allergens": [],
+    "brand": "老乡鸡"
+  },
+  {
+    "id": "starter_075",
+    "name": "点都德 金莎海鲜红米肠（估）",
+    "alias": [
+      "点都德红米肠",
+      "红米肠"
+    ],
+    "py": "dddjshxhmc",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 194,
+      "protein": 7.6,
+      "carb": 23.8,
+      "fat": 7.6
+    },
+    "units": [
+      {
+        "name": "份(6件210g)",
+        "grams": 210
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "粤式",
+      "早餐"
+    ],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "brand": "点都德"
+  },
+  {
+    "id": "starter_076",
+    "name": "点都德 金牌虾饺皇（估）",
+    "alias": [
+      "点都德虾饺"
+    ],
+    "py": "dddjpxjh",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 164,
+      "protein": 11.8,
+      "carb": 19.6,
+      "fat": 4.2
+    },
+    "units": [
+      {
+        "name": "笼(4颗132g)",
+        "grams": 132
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "粤式",
+      "早餐",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "brand": "点都德"
+  },
+  {
+    "id": "starter_077",
+    "name": "太兴 烧味双拼饭（叉烧拼白切鸡·估）",
+    "alias": [
+      "太兴双拼饭"
+    ],
+    "py": "txswspf",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 164,
+      "protein": 9.8,
+      "carb": 17.8,
+      "fat": 6
+    },
+    "units": [
+      {
+        "name": "份(460g)",
+        "grams": 460
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "粤式",
+      "快餐",
+      "高蛋白"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "太兴"
+  },
+  {
+    "id": "starter_078",
+    "name": "广式粥店 生滚皮蛋瘦肉粥（估）",
+    "alias": [
+      "蜜连丰",
+      "生滚皮蛋瘦肉粥"
+    ],
+    "py": "gszdsgpdsrz",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 66,
+      "protein": 4.2,
+      "carb": 8.8,
+      "fat": 1.5
+    },
+    "units": [
+      {
+        "name": "碗(400g)",
+        "grams": 400
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "粤式",
+      "早餐",
+      "低卡",
+      "减脂友好"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "brand": "广式粥店"
+  },
+  {
+    "id": "starter_079",
+    "name": "广式肠粉店 鲜虾肠粉（估）",
+    "alias": [
+      "银记鲜虾肠",
+      "鲜虾拉肠"
+    ],
+    "py": "gscfdxxcf",
+    "category": "粤菜茶点",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 126,
+      "protein": 6.8,
+      "carb": 20.6,
+      "fat": 1.8
+    },
+    "units": [
+      {
+        "name": "份(240g)",
+        "grams": 240
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "粤式",
+      "早餐",
+      "高蛋白",
+      "低脂",
+      "减脂友好"
+    ],
+    "allergens": [
+      "shellfish",
+      "soy"
+    ],
+    "brand": "广式肠粉店"
+  },
+  {
+    "id": "starter_080",
+    "name": "全家 炙烤三文鱼三角饭团（估）",
+    "alias": [
+      "FamilyMart饭团"
+    ],
+    "py": "qjzkswysjft",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 164,
+      "protein": 5.2,
+      "carb": 30.2,
+      "fat": 2.4
+    },
+    "units": [
+      {
+        "name": "个(110g)",
+        "grams": 110
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "早餐",
+      "快餐",
+      "低脂",
+      "减脂友好",
+      "快手"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "brand": "全家"
+  },
+  {
+    "id": "starter_081",
+    "name": "轻食沙拉 烤鸡胸藜麦能量碗（估）",
+    "alias": [
+      "Wagas鸡胸能量碗",
+      "健身轻食碗"
+    ],
+    "py": "qsslkjxlmnlw",
+    "category": "快餐轻食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 104,
+      "protein": 10.6,
+      "carb": 10.2,
+      "fat": 2.2
+    },
+    "units": [
+      {
+        "name": "碗(420g)",
+        "grams": 420
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "外卖",
+      "轻食",
+      "高蛋白",
+      "低脂",
+      "减脂友好"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "轻食沙拉"
+  }
+]
