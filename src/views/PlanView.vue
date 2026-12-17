@@ -4,16 +4,12 @@ import dayjs from 'dayjs'
 import { showToast } from 'vant'
 import { useAppStore } from '@/stores/app'
 import type { GirthMap, GoalMode, MuscleGroup, Phase } from '@/types/models'
-import { EQUIPMENT_OPTIONS, GOAL_MODE_OPTIONS, MUSCLES, getMuscleName } from '@/core/muscles'
+import { GOAL_MODE_OPTIONS, MUSCLES, getMuscleName } from '@/core/muscles'
 import BodyMap from '@/components/BodyMap.vue'
 
 const store = useAppStore()
 
-// ==================== 短期偏好与体型目标 ====================
-const weeklyDays = ref<number | string>(store.preferences.weeklyDays)
-const sessionMin = ref<number | string>(store.preferences.sessionMin)
-const selectedEquipment = ref<string[]>([...store.preferences.equipment])
-
+// ==================== 体型目标 ====================
 const targetBodyFatPct = ref<string>(
   store.goal.targetBodyFatPct !== undefined ? String(store.goal.targetBodyFatPct) : ''
 )
@@ -31,16 +27,6 @@ const targetThigh = ref<string>(
 )
 const targetHip = ref<string>(
   store.goal.targetGirth?.hip !== undefined ? String(store.goal.targetGirth.hip) : ''
-)
-
-watch(
-  () => store.preferences,
-  (prefs) => {
-    weeklyDays.value = prefs.weeklyDays
-    sessionMin.value = prefs.sessionMin
-    selectedEquipment.value = [...prefs.equipment]
-  },
-  { deep: true }
 )
 
 watch(
@@ -65,25 +51,6 @@ async function setGoalMode(mode: GoalMode) {
 
 async function onFocusChange(muscles: MuscleGroup[]) {
   await store.saveGoal({ focus: muscles })
-}
-
-function toggleEquipment(id: string) {
-  if (selectedEquipment.value.includes(id)) {
-    selectedEquipment.value = selectedEquipment.value.filter((item) => item !== id)
-  } else {
-    selectedEquipment.value = [...selectedEquipment.value, id]
-  }
-}
-
-async function saveTrainingPrefs() {
-  const daysNum = Math.round(Number(weeklyDays.value))
-  const minNum = Math.round(Number(sessionMin.value))
-  await store.savePreferences({
-    weeklyDays: Number.isFinite(daysNum) ? Math.max(1, Math.min(7, daysNum)) : 4,
-    sessionMin: Number.isFinite(minNum) ? Math.max(15, Math.min(180, minNum)) : 60,
-    equipment: [...selectedEquipment.value],
-  })
-  showToast('训练频率与器械已保存')
 }
 
 function parseOptionalNumber(raw: string | number | null | undefined): number | undefined {
@@ -113,8 +80,6 @@ async function saveBodyTargets() {
   })
   showToast('体型目标已保存')
 }
-
-const SESSION_PRESETS = [30, 45, 60, 75, 90]
 
 // ==================== 长期阶段规划时间轴 ====================
 const showPhasePopup = ref(false)
@@ -391,59 +356,6 @@ async function removePhase(id: string) {
           @update:model-value="onFocusChange"
         />
       </div>
-    </section>
-
-    <!-- 每周训练安排与可用器械 -->
-    <section class="kf-card pref-card">
-      <h2 class="kf-section-title">训练频率与可用器械</h2>
-
-      <div class="pref-row">
-        <div>
-          <div class="pref-label">每周训练天数</div>
-          <div class="kf-muted">建议 3–5 天，保留恢复日</div>
-        </div>
-        <van-stepper v-model="weeklyDays" :min="1" :max="7" integer />
-      </div>
-
-      <div class="pref-block">
-        <div class="pref-row">
-          <div class="pref-label">单次训练时长（分钟）</div>
-          <van-stepper v-model="sessionMin" :min="15" :max="180" :step="5" integer />
-        </div>
-        <div class="preset-row">
-          <button
-            v-for="m in SESSION_PRESETS"
-            :key="m"
-            type="button"
-            class="preset-chip"
-            :class="{ 'is-active': Number(sessionMin) === m }"
-            @click="sessionMin = m"
-          >
-            {{ m }} 分钟
-          </button>
-        </div>
-      </div>
-
-      <div class="pref-block">
-        <div class="pref-label" style="margin-bottom: 8px">可用器械与训练环境（多选）</div>
-        <div class="eq-grid">
-          <button
-            v-for="eq in EQUIPMENT_OPTIONS"
-            :key="eq.id"
-            type="button"
-            class="eq-card"
-            :class="{ 'is-active': selectedEquipment.includes(eq.id) }"
-            @click="toggleEquipment(eq.id)"
-          >
-            <span class="eq-card__name">{{ eq.name }}</span>
-            <span class="eq-card__desc">{{ eq.description }}</span>
-          </button>
-        </div>
-      </div>
-
-      <van-button type="primary" block round @click="saveTrainingPrefs">
-        保存训练偏好
-      </van-button>
     </section>
 
     <!-- 目标体脂与围度 -->
@@ -856,89 +768,10 @@ async function removePhase(id: string) {
   text-align: center;
 }
 
-.pref-card,
 .target-card {
   display: flex;
   flex-direction: column;
   gap: 14px;
-}
-
-.pref-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.pref-label {
-  font-size: 14px;
-  font-weight: 600;
-  color: #0f172a;
-}
-
-.pref-block {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.preset-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.preset-chip {
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px solid #e2e8f0;
-  background: #f8fafc;
-  color: #475569;
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.preset-chip.is-active {
-  border-color: #10b981;
-  background: #ecfdf5;
-  color: #059669;
-  font-weight: 600;
-}
-
-.eq-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-}
-
-.eq-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 3px;
-  padding: 10px;
-  border-radius: 12px;
-  border: 1.5px solid #e2e8f0;
-  background: #ffffff;
-  cursor: pointer;
-}
-
-.eq-card.is-active {
-  border-color: #10b981;
-  background: #ecfdf5;
-}
-
-.eq-card__name {
-  font-size: 13px;
-  font-weight: 700;
-  color: #0f172a;
-}
-
-.eq-card__desc {
-  font-size: 11px;
-  line-height: 1.35;
-  color: #64748b;
 }
 
 .target-grid {

@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { showToast } from 'vant'
 import { useAppStore } from '@/stores/app'
 import { recommendWorkout } from '@/core/recommend/workout'
 import { generateAiWorkoutRecommendation } from '@/ai/openai'
 import { calcExerciseKcal, estimateStrengthDurationMin } from '@/core/met'
-import { getMuscleName, INTENSITY_LABELS } from '@/core/muscles'
+import { EQUIPMENT_OPTIONS, getMuscleName, INTENSITY_LABELS } from '@/core/muscles'
 import type {
   AiWorkoutExercise,
   AiWorkoutResponse,
@@ -16,21 +16,29 @@ import type {
 const store = useAppStore()
 const router = useRouter()
 
-type VenueKey = 'all' | 'gym' | 'home' | 'outdoor'
+const DURATION_OPTIONS = [30, 45, 60, 75, 90] as const
 
-const VENUE_OPTIONS: ReadonlyArray<{ id: VenueKey; label: string; equipment?: string[] }> = [
-  { id: 'all', label: '全部' },
-  { id: 'gym', label: '健身房', equipment: ['gym', 'dumbbell', 'pullup_bar', 'bodyweight'] },
-  { id: 'home', label: '家里', equipment: ['dumbbell', 'band', 'bodyweight'] },
-  { id: 'outdoor', label: '户外', equipment: ['outdoor', 'bodyweight'] },
-]
-
-const DURATION_OPTIONS = [30, 45, 60, 90] as const
-
-const selectedVenue = ref<VenueKey>('all')
-const selectedDuration = ref<number | undefined>(undefined)
+const selectedEquipment = ref<string[]>([...store.preferences.equipment])
+const selectedDuration = ref<number>(store.preferences.sessionMin || 60)
 const loggedIds = ref<Set<string>>(new Set())
 const loggingAll = ref(false)
+
+watch(
+  () => store.preferences.equipment,
+  (eq) => {
+    selectedEquipment.value = [...eq]
+  },
+  { deep: true }
+)
+
+watch(
+  () => store.preferences.sessionMin,
+  (min) => {
+    if (Number.isFinite(min) && min > 0) {
+      selectedDuration.value = min
+    }
+  }
+)
 
 // AI 状态
 const aiUserNote = ref('')
@@ -39,14 +47,26 @@ const aiError = ref('')
 const aiNotConfiguredHint = ref(false)
 const aiResult = ref<AiWorkoutResponse | null>(null)
 
-const activeDuration = computed(
-  () => selectedDuration.value ?? store.preferences.sessionMin ?? 60
-)
+async function toggleEquipment(id: string) {
+  const current = selectedEquipment.value
+  let next: string[]
+  if (current.includes(id)) {
+    if (current.length <= 1) {
+      showToast('请至少保留一项可用器械或训练环境')
+      return
+    }
+    next = current.filter((item) => item !== id)
+  } else {
+    next = [...current, id]
+  }
+  selectedEquipment.value = next
+  await store.savePreferences({ equipment: [...next] })
+}
 
-const overrideEquipment = computed(() => {
-  const opt = VENUE_OPTIONS.find((v) => v.id === selectedVenue.value)
-  return opt?.equipment
-})
+async function selectDuration(min: number) {
+  selectedDuration.value = min
+  await store.savePreferences({ sessionMin: min })
+}
 
 const recommendation = computed(() =>
   recommendWorkout({
@@ -57,8 +77,8 @@ const recommendation = computed(() =>
     allExerciseLogs: store.allExerciseLogs,
     exercises: store.exercises,
     weightKg: store.latestWeightKg,
-    overrideEquipment: overrideEquipment.value,
-    overrideSessionMin: activeDuration.value,
+    overrideEquipment: selectedEquipment.value,
+    overrideSessionMin: selectedDuration.value,
   })
 )
 
@@ -175,8 +195,8 @@ async function handleAiGenerate() {
       recentLogs7d: store.recentExerciseLogs,
       exercises: store.exercises,
       weightKg: store.latestWeightKg,
-      overrideEquipment: overrideEquipment.value,
-      overrideSessionMin: activeDuration.value,
+      overrideEquipment: selectedEquipment.value,
+      overrideSessionMin: selectedDuration.value,
       userNote: String(aiUserNote.value ?? '').trim() || undefined,
     })
     showToast('AI 训练方案已生成')
@@ -317,20 +337,21 @@ async function logEntireAiWorkout() {
       </div>
     </div>
 
-    <!-- 临时环境与时长切换 -->
+    <!-- 可用器械多选与时长切换（自动持久化到训练偏好） -->
     <div class="filter-bar">
-      <div class="filter-row">
-        <span class="filter-label">在哪练</span>
+      <div class="filter-row is-top">
+        <span class="filter-label">器械</span>
         <div class="pill-group">
           <button
-            v-for="v in VENUE_OPTIONS"
-            :key="v.id"
+            v-for="eq in EQUIPMENT_OPTIONS"
+            :key="eq.id"
             type="button"
             class="opt-pill"
-            :class="{ 'is-active': selectedVenue === v.id }"
-            @click="selectedVenue = v.id"
+            :class="{ 'is-active': selectedEquipment.includes(eq.id) }"
+            :title="eq.description"
+            @click="toggleEquipment(eq.id)"
           >
-            {{ v.label }}
+            {{ eq.name }}
           </button>
         </div>
       </div>
@@ -343,8 +364,8 @@ async function logEntireAiWorkout() {
             :key="min"
             type="button"
             class="opt-pill"
-            :class="{ 'is-active': activeDuration === min }"
-            @click="selectedDuration = min"
+            :class="{ 'is-active': selectedDuration === min }"
+            @click="selectDuration(min)"
           >
             {{ min }}分
           </button>
@@ -696,6 +717,14 @@ async function logEntireAiWorkout() {
   display: flex;
   align-items: center;
   gap: 8px;
+}
+
+.filter-row.is-top {
+  align-items: flex-start;
+}
+
+.filter-row.is-top .filter-label {
+  padding-top: 4px;
 }
 
 .filter-label {
