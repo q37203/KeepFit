@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Exercise, Food, FoodSource, MuscleGroup } from '../src/types/models';
+import type { Exercise, ExerciseTutorial, Food, FoodSource, MuscleGroup } from '../src/types/models';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -186,6 +186,75 @@ function validateExercises(filePath: string) {
   console.log(
     `[OK] exercises.json: 共 ${raw.length} 条（力量 ${kindCounts.strength} / 有氧 ${kindCounts.cardio} / 球类专项 ${kindCounts.sport}），覆盖 ${primaryCoverage.size}/11 肌群、${equipmentCoverage.size}/6 器械环境`
   );
+
+  return ids;
+}
+
+function validateExerciseTutorials(filePath: string, exerciseIds: Set<string>) {
+  const scope = 'exercise-tutorials.json';
+  if (!existsSync(filePath)) {
+    addError(scope, `必需文件不存在: ${filePath}`);
+    return;
+  }
+
+  const raw = JSON.parse(readFileSync(filePath, 'utf-8'));
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    addError(scope, '文件内容必须为 Record<string, ExerciseTutorial> 对象');
+    return;
+  }
+
+  const record = raw as Record<string, ExerciseTutorial>;
+  const keys = Object.keys(record);
+  const keySet = new Set(keys);
+
+  // 100% 精确一一对应（零遗漏、零孤儿 ID）
+  for (const exId of exerciseIds) {
+    if (!keySet.has(exId)) {
+      addError(scope, `缺少动作教程: ${exId}`);
+    }
+  }
+  for (const key of keys) {
+    if (!exerciseIds.has(key)) {
+      addError(scope, `存在孤儿教程 ID（exercises.json 中不存在）: ${key}`);
+    }
+  }
+
+  for (const [key, item] of Object.entries(record)) {
+    const label = `(${key})`;
+    if (!item || typeof item !== 'object') {
+      addError(scope, `${label} 条目必须为对象`);
+      continue;
+    }
+    if (item.exerciseId !== key) {
+      addError(scope, `${label} exerciseId 字段("${String(item.exerciseId)}")与外层键名不一致`);
+    }
+    if (!Array.isArray(item.steps) || item.steps.length < 3) {
+      addError(scope, `${label} steps 必须为长度 >= 3 的字符串数组`);
+    } else if (item.steps.some((s) => typeof s !== 'string' || !s.trim())) {
+      addError(scope, `${label} steps 中存在空步骤`);
+    }
+    if (typeof item.cues !== 'string' || !item.cues.trim()) {
+      addError(scope, `${label} cues 必须为非空字符串`);
+    }
+    if (typeof item.breathing !== 'string' || !item.breathing.trim()) {
+      addError(scope, `${label} breathing 必须为非空字符串`);
+    }
+    if (!Array.isArray(item.commonMistakes) || item.commonMistakes.length < 2) {
+      addError(scope, `${label} commonMistakes 必须为长度 >= 2 的字符串数组`);
+    } else if (item.commonMistakes.some((m) => typeof m !== 'string' || !m.trim())) {
+      addError(scope, `${label} commonMistakes 中存在空条目`);
+    }
+    if (typeof item.safetyTips !== 'string' || !item.safetyTips.trim()) {
+      addError(scope, `${label} safetyTips 必须为非空字符串`);
+    }
+    if (item.videoKeyword !== undefined && (typeof item.videoKeyword !== 'string' || !item.videoKeyword.trim())) {
+      addError(scope, `${label} videoKeyword 若提供必须为非空字符串`);
+    }
+  }
+
+  console.log(
+    `[OK] exercise-tutorials.json: 共 ${keys.length}/${exerciseIds.size} 条（100% 精确一一对应，0 遗漏 / 0 孤儿 ID），全部通过步骤/发力/呼吸/错误/安全强校验`
+  );
 }
 
 function validateFoodFile(
@@ -356,7 +425,10 @@ function validateFoodFile(
 function main() {
   console.log('=== KeepFit 数据校验开始 ===');
 
-  validateExercises(resolve(ROOT, 'public/data/exercises.json'));
+  const exerciseIds = validateExercises(resolve(ROOT, 'public/data/exercises.json'));
+  if (exerciseIds) {
+    validateExerciseTutorials(resolve(ROOT, 'public/data/exercise-tutorials.json'), exerciseIds);
+  }
   validateFoodFile(resolve(ROOT, 'public/data/foods-starter.json'), 'foods-starter.json', {
     requireExists: true,
     forbidCfct: true,

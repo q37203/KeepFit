@@ -5,6 +5,7 @@ import { calcExerciseKcal, estimateStrengthDurationMin } from '@/core/met'
 import { getEquipmentName, getMuscleName, INTENSITY_LABELS } from '@/core/muscles'
 import { useAppStore } from '@/stores/app'
 import SetEditor from './SetEditor.vue'
+import ExerciseTutorialSheet from './ExerciseTutorialSheet.vue'
 
 export interface ExercisePickResult {
   exerciseId: string
@@ -60,6 +61,15 @@ const customStrengthMin = ref<string>('')
 const cardioDurationMin = ref<number | string>(30)
 const intensity = ref<Intensity>('mid')
 const note = ref('')
+
+// 教程弹窗状态
+const showTutorial = ref(false)
+const tutorialExercise = ref<Exercise | null>(null)
+
+function openTutorial(ex: Exercise) {
+  tutorialExercise.value = ex
+  showTutorial.value = true
+}
 
 watch(
   () => props.show,
@@ -234,9 +244,18 @@ function confirmPick() {
                 </span>
               </div>
             </div>
-            <div class="ex-item__met">
-              <span>MET</span>
-              <strong>{{ ex.met.mid }}</strong>
+            <div class="ex-item__right">
+              <div class="ex-item__met">
+                <span>MET</span>
+                <strong>{{ ex.met.mid }}</strong>
+              </div>
+              <button
+                type="button"
+                class="tut-list-btn"
+                @click.stop="openTutorial(ex)"
+              >
+                教程
+              </button>
             </div>
           </div>
 
@@ -250,17 +269,26 @@ function confirmPick() {
 
       <!-- 二级：录入详情 -->
       <div v-else class="ex-detail">
-        <!-- 动作标签 -->
-        <div class="ex-detail__tags">
-          <span class="kind-tag" :class="`is-${activeExercise.kind}`">
-            {{ KIND_LABELS[activeExercise.kind] }}
-          </span>
-          <span v-for="m in activeExercise.primary" :key="m" class="muscle-tag">
-            {{ getMuscleName(m) }}
-          </span>
-          <span v-for="eq in activeExercise.equipment" :key="eq" class="eq-tag">
-            {{ getEquipmentName(eq) }}
-          </span>
+        <!-- 动作标签与动作教程入口 -->
+        <div class="ex-detail__tags-bar">
+          <div class="ex-detail__tags">
+            <span class="kind-tag" :class="`is-${activeExercise.kind}`">
+              {{ KIND_LABELS[activeExercise.kind] }}
+            </span>
+            <span v-for="m in activeExercise.primary" :key="m" class="muscle-tag">
+              {{ getMuscleName(m) }}
+            </span>
+            <span v-for="eq in activeExercise.equipment" :key="eq" class="eq-tag">
+              {{ getEquipmentName(eq) }}
+            </span>
+          </div>
+          <button
+            type="button"
+            class="tut-detail-btn"
+            @click="openTutorial(activeExercise)"
+          >
+            动作教程
+          </button>
         </div>
 
         <!-- 力量训练编辑 -->
@@ -384,6 +412,8 @@ function confirmPick() {
         </div>
       </div>
     </div>
+
+    <ExerciseTutorialSheet v-model:show="showTutorial" :exercise="tutorialExercise" />
   </van-popup>
 </template>
 
@@ -512,10 +542,34 @@ function confirmPick() {
   color: #64748b;
 }
 
+.ex-item__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
 .ex-item__met {
   text-align: right;
   flex-shrink: 0;
   font-variant-numeric: tabular-nums;
+}
+
+.tut-list-btn {
+  height: 26px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid #a7f3d0;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tut-list-btn:active {
+  background: #d1fae5;
 }
 
 .ex-item__met span {
@@ -560,11 +614,38 @@ function confirmPick() {
   gap: 14px;
 }
 
+.ex-detail__tags-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .ex-detail__tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.tut-detail-btn {
+  flex-shrink: 0;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid #10b981;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tut-detail-btn:active {
+  background: #d1fae5;
 }
 
 .muscle-tag {

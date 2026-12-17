@@ -10,11 +10,15 @@ export interface MuscleHeatInfo {
 const props = withDefaults(
   defineProps<{
     modelValue: MuscleGroup[]
+    secondaryMuscles?: MuscleGroup[]
     readonly?: boolean
+    compact?: boolean
     recentHeat?: Partial<Record<MuscleGroup, MuscleHeatInfo>>
   }>(),
   {
+    secondaryMuscles: () => [],
     readonly: false,
+    compact: false,
     recentHeat: () => ({}),
   }
 )
@@ -41,6 +45,7 @@ const MUSCLE_LABELS: Record<MuscleGroup, string> = {
 const activeInfoMuscle = ref<MuscleGroup | null>(null)
 
 const selectedSet = computed(() => new Set<MuscleGroup>(props.modelValue ?? []))
+const secondarySet = computed(() => new Set<MuscleGroup>(props.secondaryMuscles ?? []))
 
 function getHeat(muscle: MuscleGroup): MuscleHeatInfo | undefined {
   return props.recentHeat?.[muscle]
@@ -48,6 +53,10 @@ function getHeat(muscle: MuscleGroup): MuscleHeatInfo | undefined {
 
 function isSelected(muscle: MuscleGroup): boolean {
   return selectedSet.value.has(muscle)
+}
+
+function isSecondary(muscle: MuscleGroup): boolean {
+  return secondarySet.value.has(muscle) && !selectedSet.value.has(muscle)
 }
 
 function isRecovering(muscle: MuscleGroup): boolean {
@@ -69,6 +78,7 @@ function muscleClasses(muscle: MuscleGroup) {
     'muscle-group': true,
     'is-clickable': !props.readonly,
     'is-selected': isSelected(muscle),
+    'is-secondary': isSecondary(muscle),
     'is-recovering': isRecovering(muscle),
     'is-heat-1': level === 1,
     'is-heat-2': level === 2,
@@ -115,7 +125,7 @@ const activeSummary = computed(() => {
 </script>
 
 <template>
-  <div class="body-map">
+  <div class="body-map" :class="{ 'is-compact': compact }">
     <!-- 前后双视图 -->
     <div class="body-map__views">
       <!-- 正面视图 -->
@@ -360,7 +370,7 @@ const activeSummary = computed(() => {
     </div>
 
     <!-- 点击部位提示条 -->
-    <div v-if="activeSummary" class="body-map__detail-bar">
+    <div v-if="!compact && activeSummary" class="body-map__detail-bar">
       <div class="body-map__detail-main">
         <span class="body-map__detail-name">{{ activeSummary.label }}</span>
         <span v-if="activeSummary.selected" class="body-map__pill is-primary">主练</span>
@@ -375,19 +385,32 @@ const activeSummary = computed(() => {
 
     <!-- 图例 -->
     <div class="body-map__legend">
-      <span class="legend-item">
-        <i class="legend-dot is-selected"></i>主练部位
-      </span>
-      <span class="legend-item">
-        <i class="legend-dot is-heat"></i>近7天训练
-      </span>
-      <span class="legend-item">
-        <i class="legend-dot is-recovering"></i>48h恢复中
-      </span>
+      <template v-if="compact">
+        <span class="legend-item">
+          <i class="legend-dot is-selected"></i>主练部位
+        </span>
+        <span class="legend-item">
+          <i class="legend-dot is-secondary"></i>协同肌群
+        </span>
+      </template>
+      <template v-else>
+        <span class="legend-item">
+          <i class="legend-dot is-selected"></i>主练部位
+        </span>
+        <span v-if="secondaryMuscles.length > 0" class="legend-item">
+          <i class="legend-dot is-secondary"></i>协同肌群
+        </span>
+        <span class="legend-item">
+          <i class="legend-dot is-heat"></i>近7天训练
+        </span>
+        <span class="legend-item">
+          <i class="legend-dot is-recovering"></i>48h恢复中
+        </span>
+      </template>
     </div>
 
     <!-- 已选主练部位标签 -->
-    <div v-if="!readonly" class="body-map__tags">
+    <div v-if="!readonly && !compact" class="body-map__tags">
       <template v-if="modelValue.length > 0">
         <button
           v-for="m in modelValue"
@@ -503,6 +526,13 @@ const activeSummary = computed(() => {
   stroke-width: 2.6;
 }
 
+/* 协同肌群（柔和蓝紫色，与主练翡翠绿清晰区分） */
+.muscle-group.is-secondary path {
+  fill: #a5b4fc;
+  stroke: #6366f1;
+  stroke-width: 1.8;
+}
+
 /* 选中且在恢复中：保留翡翠绿填充 + 红色脉冲边框提示 */
 .muscle-group.is-selected.is-recovering path {
   fill: #10b981;
@@ -600,6 +630,11 @@ const activeSummary = computed(() => {
   border: 1.5px solid #047857;
 }
 
+.legend-dot.is-secondary {
+  background: #a5b4fc;
+  border: 1.5px solid #6366f1;
+}
+
 .legend-dot.is-heat {
   background: linear-gradient(135deg, #fed7aa, #ea580c);
 }
@@ -641,5 +676,21 @@ const activeSummary = computed(() => {
 .body-map__hint {
   font-size: 12px;
   color: #94a3b8;
+}
+
+/* 紧凑模式（用于动作教程弹窗） */
+.body-map.is-compact .body-map__panel {
+  padding: 5px 4px 4px;
+  border-radius: 12px;
+}
+
+.body-map.is-compact .body-map__svg {
+  max-width: 108px;
+}
+
+.body-map.is-compact .body-map__legend {
+  margin-top: 6px;
+  font-size: 11px;
+  gap: 12px;
 }
 </style>

@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "build:foods": "tsx scripts/build-foods.ts",
+    "build:tutorials": "tsx scripts/build-tutorials.ts",
     "validate:data": "tsx scripts/validate-data.ts"
   },
   "dependencies": {

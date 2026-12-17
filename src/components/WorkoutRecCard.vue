@@ -7,11 +7,14 @@ import { recommendWorkout } from '@/core/recommend/workout'
 import { generateAiWorkoutRecommendation } from '@/ai/openai'
 import { calcExerciseKcal, estimateStrengthDurationMin } from '@/core/met'
 import { EQUIPMENT_OPTIONS, getMuscleName, INTENSITY_LABELS } from '@/core/muscles'
+import { resolveExerciseForAi } from '@/core/tutorial'
 import type {
   AiWorkoutExercise,
   AiWorkoutResponse,
+  Exercise,
   WorkoutRecExercise,
 } from '@/types/models'
+import ExerciseTutorialSheet from './ExerciseTutorialSheet.vue'
 
 const store = useAppStore()
 const router = useRouter()
@@ -46,6 +49,24 @@ const aiLoading = ref(false)
 const aiError = ref('')
 const aiNotConfiguredHint = ref(false)
 const aiResult = ref<AiWorkoutResponse | null>(null)
+
+// 动作教程弹窗状态
+const showTutorial = ref(false)
+const tutorialExercise = ref<Exercise | null>(null)
+const tutorialFallbackName = ref('')
+
+function openExerciseTutorial(ex: Exercise) {
+  tutorialExercise.value = ex
+  tutorialFallbackName.value = ex.name
+  showTutorial.value = true
+}
+
+function openAiExerciseTutorial(item: { exerciseId?: string; name: string }) {
+  const matched = resolveExerciseForAi(store.exercises, item)
+  tutorialExercise.value = matched ?? null
+  tutorialFallbackName.value = item.name
+  showTutorial.value = true
+}
 
 async function toggleEquipment(id: string) {
   const current = selectedEquipment.value
@@ -442,16 +463,25 @@ async function logEntireAiWorkout() {
                 <div class="ex-reason">{{ item.reason }}</div>
               </div>
 
-              <van-button
-                size="mini"
-                :type="isAlreadyLoggedToday(resolveAiExerciseKey(item)) ? 'success' : 'primary'"
-                plain
-                round
-                :disabled="isAlreadyLoggedToday(resolveAiExerciseKey(item))"
-                @click="logAiStrengthItem(item)"
-              >
-                {{ isAlreadyLoggedToday(resolveAiExerciseKey(item)) ? '已记 ✓' : '记入今日' }}
-              </van-button>
+              <div class="item-actions">
+                <button
+                  type="button"
+                  class="tut-mini-btn"
+                  @click="openAiExerciseTutorial(item)"
+                >
+                  教程
+                </button>
+                <van-button
+                  size="mini"
+                  :type="isAlreadyLoggedToday(resolveAiExerciseKey(item)) ? 'success' : 'primary'"
+                  plain
+                  round
+                  :disabled="isAlreadyLoggedToday(resolveAiExerciseKey(item))"
+                  @click="logAiStrengthItem(item)"
+                >
+                  {{ isAlreadyLoggedToday(resolveAiExerciseKey(item)) ? '已记 ✓' : '记入今日' }}
+                </van-button>
+              </div>
             </div>
           </div>
 
@@ -467,9 +497,18 @@ async function logEntireAiWorkout() {
               </div>
               <div class="ex-reason">{{ aiResult.parsed.cardio.reason }}</div>
             </div>
-            <van-button size="mini" type="primary" plain round @click="logAiCardio()">
-              记入今日
-            </van-button>
+            <div class="item-actions">
+              <button
+                type="button"
+                class="tut-mini-btn"
+                @click="openAiExerciseTutorial({ name: aiResult.parsed.cardio.name })"
+              >
+                教程
+              </button>
+              <van-button size="mini" type="primary" plain round @click="logAiCardio()">
+                记入今日
+              </van-button>
+            </div>
           </div>
 
           <div
@@ -521,16 +560,25 @@ async function logEntireAiWorkout() {
             </div>
             <div class="ex-reason">{{ recommendation.cardioItem.reason }}</div>
           </div>
-          <van-button
-            size="mini"
-            type="primary"
-            plain
-            round
-            :disabled="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id)"
-            @click="logCardioItem()"
-          >
-            {{ isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? '已记' : '记入今日' }}
-          </van-button>
+          <div class="item-actions">
+            <button
+              type="button"
+              class="tut-mini-btn"
+              @click="openExerciseTutorial(recommendation.cardioItem.exercise)"
+            >
+              教程
+            </button>
+            <van-button
+              size="mini"
+              type="primary"
+              plain
+              round
+              :disabled="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id)"
+              @click="logCardioItem()"
+            >
+              {{ isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? '已记' : '记入今日' }}
+            </van-button>
+          </div>
         </div>
       </div>
 
@@ -570,16 +618,25 @@ async function logEntireAiWorkout() {
               <div class="ex-reason">{{ item.reason }}</div>
             </div>
 
-            <van-button
-              size="mini"
-              :type="isAlreadyLoggedToday(item.exercise.id) ? 'success' : 'primary'"
-              plain
-              round
-              :disabled="isAlreadyLoggedToday(item.exercise.id)"
-              @click="logStrengthItem(item)"
-            >
-              {{ isAlreadyLoggedToday(item.exercise.id) ? '已记 ✓' : '记入今日' }}
-            </van-button>
+            <div class="item-actions">
+              <button
+                type="button"
+                class="tut-mini-btn"
+                @click="openExerciseTutorial(item.exercise)"
+              >
+                教程
+              </button>
+              <van-button
+                size="mini"
+                :type="isAlreadyLoggedToday(item.exercise.id) ? 'success' : 'primary'"
+                plain
+                round
+                :disabled="isAlreadyLoggedToday(item.exercise.id)"
+                @click="logStrengthItem(item)"
+              >
+                {{ isAlreadyLoggedToday(item.exercise.id) ? '已记 ✓' : '记入今日' }}
+              </van-button>
+            </div>
           </div>
         </div>
 
@@ -597,16 +654,25 @@ async function logEntireAiWorkout() {
             </div>
             <div class="ex-reason">{{ recommendation.cardioItem.reason }}</div>
           </div>
-          <van-button
-            size="mini"
-            :type="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? 'success' : 'primary'"
-            plain
-            round
-            :disabled="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id)"
-            @click="logCardioItem()"
-          >
-            {{ isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? '已记 ✓' : '记入今日' }}
-          </van-button>
+          <div class="item-actions">
+            <button
+              type="button"
+              class="tut-mini-btn"
+              @click="openExerciseTutorial(recommendation.cardioItem.exercise)"
+            >
+              教程
+            </button>
+            <van-button
+              size="mini"
+              :type="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? 'success' : 'primary'"
+              plain
+              round
+              :disabled="isAlreadyLoggedToday(recommendation.cardioItem.exercise.id)"
+              @click="logCardioItem()"
+            >
+              {{ isAlreadyLoggedToday(recommendation.cardioItem.exercise.id) ? '已记 ✓' : '记入今日' }}
+            </van-button>
+          </div>
         </div>
 
         <van-empty
@@ -632,6 +698,12 @@ async function logEntireAiWorkout() {
         </div>
       </template>
     </template>
+
+    <ExerciseTutorialSheet
+      v-model:show="showTutorial"
+      :exercise="tutorialExercise"
+      :fallback-name="tutorialFallbackName"
+    />
   </section>
 </template>
 
@@ -1015,5 +1087,29 @@ async function logEntireAiWorkout() {
 
 .rec-footer {
   padding-top: 4px;
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.tut-mini-btn {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tut-mini-btn:active {
+  background: #f1f5f9;
 }
 </style>

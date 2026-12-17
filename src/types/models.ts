@@ -345,3 +345,13 @@ export interface FoodImportPreview {
   errorCount: number
   warningCount: number
 }
+
+export interface ExerciseTutorial {
+  exerciseId: string
+  steps: string[]
+  cues: string
+  breathing: string
+  commonMistakes: string[]
+  safetyTips: string
+  videoKeyword?: string
+}

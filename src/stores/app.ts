@@ -72,6 +72,7 @@ import type {
   DailyBudget,
   Exercise,
   ExerciseLog,
+  ExerciseTutorial,
   Food,
   FoodLog,
   GitHubSyncConfig,
@@ -103,6 +104,7 @@ export interface MuscleHeatInfo {
 const DEFAULT_WEIGHT_KG = 65
 
 let syncScheduler: DebouncedSyncScheduler | null = null
+let tutorialsLoadPromise: Promise<Record<string, ExerciseTutorial>> | null = null
 
 function buildLibraryLabel(source: FoodLibrarySource, count: number): string {
   switch (source) {
@@ -183,6 +185,9 @@ export const useAppStore = defineStore('app', {
     baseFoods: [] as Food[],
     customFoods: [] as Food[],
     exercises: [] as Exercise[],
+    exerciseTutorials: {} as Record<string, ExerciseTutorial>,
+    tutorialsLoaded: false,
+    tutorialsLoading: false,
     foodLibraryStatus: {
       source: 'empty',
       count: 0,
@@ -272,6 +277,10 @@ export const useAppStore = defineStore('app', {
 
     aiConfigured(state): boolean {
       return isAiConfigured(state.aiConfig)
+    },
+
+    getExerciseTutorial(state) {
+      return (exerciseId: string): ExerciseTutorial | undefined => state.exerciseTutorials[exerciseId]
     },
 
     recentMuscleHeat(state): Partial<Record<MuscleGroup, MuscleHeatInfo>> {
@@ -668,6 +677,49 @@ export const useAppStore = defineStore('app', {
         return []
       }
       return last.sets.map((s) => ({ reps: s.reps, weightKg: s.weightKg }))
+    },
+
+    // ==================== 动作教程懒加载（不阻塞首屏 init） ====================
+
+    async ensureTutorialsLoaded(): Promise<Record<string, ExerciseTutorial>> {
+      if (this.tutorialsLoaded) {
+        return this.exerciseTutorials
+      }
+      if (tutorialsLoadPromise) {
+        return tutorialsLoadPromise
+      }
+
+      this.tutorialsLoading = true
+      const promise = (async (): Promise<Record<string, ExerciseTutorial>> => {
+        try {
+          if (typeof fetch !== 'function') {
+            return this.exerciseTutorials
+          }
+          const res = await fetch(resolvePublicDataUrl('data/exercise-tutorials.json'))
+          if (!res.ok) {
+            return this.exerciseTutorials
+          }
+          const contentType = res.headers.get('content-type') ?? ''
+          const text = await res.text()
+          if (!text.trim() || contentType.includes('text/html') || text.trimStart().startsWith('<')) {
+            return this.exerciseTutorials
+          }
+          const parsed = JSON.parse(text) as unknown
+          if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+            this.exerciseTutorials = parsed as Record<string, ExerciseTutorial>
+            this.tutorialsLoaded = true
+          }
+        } catch {
+          // 优雅降级，不抛出未捕获异常
+        } finally {
+          this.tutorialsLoading = false
+          tutorialsLoadPromise = null
+        }
+        return this.exerciseTutorials
+      })()
+
+      tutorialsLoadPromise = promise
+      return promise
     },
 
     // ==================== GitHub 私有仓库同步 ====================
