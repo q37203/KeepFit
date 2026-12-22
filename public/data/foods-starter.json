@@ -3021,5 +3021,387 @@
       "soy"
     ],
     "brand": "轻食沙拉"
+  },
+  {
+    "id": "starter_082",
+    "name": "三只松鼠 每日坚果（估）",
+    "alias": [
+      "松鼠每日坚果"
+    ],
+    "py": "szssmrjg",
+    "category": "坚果油脂",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 522,
+      "protein": 13.8,
+      "carb": 32.5,
+      "fat": 37.5
+    },
+    "units": [
+      {
+        "name": "袋(25g)",
+        "grams": 25
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "优质脂肪",
+      "高脂肪"
+    ],
+    "allergens": [
+      "tree_nut"
+    ],
+    "brand": "三只松鼠"
+  },
+  {
+    "id": "starter_083",
+    "name": "无穷 盐焗鸡腿（估）",
+    "alias": [
+      "无穷鸡腿"
+    ],
+    "py": "wqyjjt",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 196,
+      "protein": 22.8,
+      "carb": 2.2,
+      "fat": 10.6
+    },
+    "units": [
+      {
+        "name": "个(可食60g)",
+        "grams": 60
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "高蛋白"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "无穷"
+  },
+  {
+    "id": "starter_084",
+    "name": "卫龙 魔芋爽（香辣素毛肚·估）",
+    "alias": [
+      "魔芋爽"
+    ],
+    "py": "wlmys",
+    "category": "调味零食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 122,
+      "protein": 1.2,
+      "carb": 10.8,
+      "fat": 8.2
+    },
+    "units": [
+      {
+        "name": "小包(18g)",
+        "grams": 18
+      },
+      {
+        "name": "份(3包54g)",
+        "grams": 54
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "减脂友好",
+      "素食"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "卫龙"
+  },
+  {
+    "id": "starter_085",
+    "name": "周黑鸭 锁鲜卤鸭脖（估）",
+    "alias": [
+      "周黑鸭鸭脖"
+    ],
+    "py": "zhysxlyb",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 206,
+      "protein": 22.8,
+      "carb": 7.6,
+      "fat": 9.4
+    },
+    "units": [
+      {
+        "name": "盒(可食100g)",
+        "grams": 100
+      },
+      {
+        "name": "根(可食45g)",
+        "grams": 45
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "外卖",
+      "高蛋白"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "周黑鸭"
+  },
+  {
+    "id": "starter_086",
+    "name": "兵王的炊事班 低脂全麦欧包（估）",
+    "alias": [
+      "兵王",
+      "炊事班",
+      "兵王全麦欧包"
+    ],
+    "py": "bwdcsbdzqmob",
+    "category": "谷薯主食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 224,
+      "protein": 10.8,
+      "carb": 41.2,
+      "fat": 1.8
+    },
+    "units": [
+      {
+        "name": "个(80g)",
+        "grams": 80
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "代餐",
+      "低脂",
+      "减脂友好",
+      "全谷物"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "brand": "兵王的炊事班"
+  },
+  {
+    "id": "starter_087",
+    "name": "暴肌独角兽 即食低脂鸡胸肉（估）",
+    "alias": [
+      "暴肌鸡胸肉"
+    ],
+    "py": "bjdjsjsdzjxr",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 128,
+      "protein": 27.8,
+      "carb": 1,
+      "fat": 1.5
+    },
+    "units": [
+      {
+        "name": "袋(100g)",
+        "grams": 100
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "加餐",
+      "代餐",
+      "高蛋白",
+      "低脂",
+      "减脂友好"
+    ],
+    "allergens": [],
+    "brand": "暴肌独角兽"
+  },
+  {
+    "id": "starter_088",
+    "name": "鲨鱼菲特 低脂鸡胸肉肠（估）",
+    "alias": [
+      "鲨鱼菲特鸡肉肠"
+    ],
+    "py": "syftdzjxrc",
+    "category": "肉禽蛋",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 116,
+      "protein": 20.2,
+      "carb": 4,
+      "fat": 2.1
+    },
+    "units": [
+      {
+        "name": "根(40g)",
+        "grams": 40
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "高蛋白",
+      "低脂",
+      "减脂友好"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "brand": "鲨鱼菲特"
+  },
+  {
+    "id": "starter_089",
+    "name": "薄荷健康 轻食高蛋白能量棒（估）",
+    "alias": [
+      "薄荷蛋白棒"
+    ],
+    "py": "bhjkqsgdbnlb",
+    "category": "调味零食",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 352,
+      "protein": 30.5,
+      "carb": 36,
+      "fat": 9.5
+    },
+    "units": [
+      {
+        "name": "根(40g)",
+        "grams": 40
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "零食",
+      "加餐",
+      "代餐",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "dairy",
+      "soy"
+    ],
+    "brand": "薄荷健康"
+  },
+  {
+    "id": "starter_090",
+    "name": "简爱 0%蔗糖原味裸酸奶（估）",
+    "alias": [
+      "简爱无糖酸奶"
+    ],
+    "py": "ja0ztywlsn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 66,
+      "protein": 3.6,
+      "carb": 4.6,
+      "fat": 3.7
+    },
+    "units": [
+      {
+        "name": "杯(135g)",
+        "grams": 135
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "加餐",
+      "减脂友好"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "brand": "简爱"
+  },
+  {
+    "id": "starter_091",
+    "name": "乐纯 三三三倍零蔗糖希腊酸奶（估）",
+    "alias": [
+      "乐纯无糖希腊酸奶"
+    ],
+    "py": "lcsssblztxlsn",
+    "category": "豆乳制品",
+    "source": "estimate",
+    "sourceNote": "KeepFit 开箱精简估算库（未配置私有完整食物库时的默认示例数据）",
+    "per100g": {
+      "kcal": 98,
+      "protein": 9.6,
+      "carb": 4.5,
+      "fat": 4.6
+    },
+    "units": [
+      {
+        "name": "盒(135g)",
+        "grams": 135
+      },
+      {
+        "name": "克",
+        "grams": 1
+      }
+    ],
+    "tags": [
+      "早餐",
+      "加餐",
+      "代餐",
+      "高蛋白",
+      "减脂友好"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "brand": "乐纯"
   }
 ]

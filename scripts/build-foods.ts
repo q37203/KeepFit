@@ -19,6 +19,8 @@ import { BRAND_NOODLES_RICE } from '../data-src/brands/noodles-rice';
 import { BRAND_TEA_COFFEE } from '../data-src/brands/tea-coffee';
 import { BRAND_LIGHT_CONVENIENCE } from '../data-src/brands/light-convenience';
 import { BRAND_CANTONESE_DIMSUM } from '../data-src/brands/cantonese-dimsum';
+import { BRAND_SNACKS } from '../data-src/brands/snacks';
+import { BRAND_FITNESS_BRANDS } from '../data-src/brands/fitness-brands';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -215,6 +217,8 @@ function main() {
     ...BRAND_TEA_COFFEE,
     ...BRAND_LIGHT_CONVENIENCE,
     ...BRAND_CANTONESE_DIMSUM,
+    ...BRAND_SNACKS,
+    ...BRAND_FITNESS_BRANDS,
   ];
   const brandFoods = rawBrands.map(brandTupleToFood);
 

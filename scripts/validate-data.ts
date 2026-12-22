@@ -65,6 +65,24 @@ const REQUIRED_BRANDS = [
   '太兴',
   '广式粥店',
   '广式肠粉店',
+  '三只松鼠',
+  '无穷',
+  '良品铺子',
+  '百草味',
+  '卫龙',
+  '盐津铺子',
+  '劲仔',
+  '周黑鸭',
+  '绝味鸭脖',
+  '兵王的炊事班',
+  '暴肌独角兽',
+  '鲨鱼菲特',
+  '薄荷健康',
+  '田园主义',
+  '七年五季',
+  '简爱',
+  '乐纯',
+  'ffit8',
 ] as const;
 
 const errors: string[] = [];
@@ -432,13 +450,13 @@ function main() {
   validateFoodFile(resolve(ROOT, 'public/data/foods-starter.json'), 'foods-starter.json', {
     requireExists: true,
     forbidCfct: true,
-    minEstimate: 75,
+    minEstimate: 85,
   });
   validateFoodFile(resolve(ROOT, 'private-data/foods.json'), 'private-data/foods.json', {
     requireExists: false,
-    minTotal: 1200,
+    minTotal: 1400,
     minCfct: 800,
-    minOfficial: 50,
+    minOfficial: 150,
     minEstimate: 300,
     checkRequiredBrands: true,
   });
