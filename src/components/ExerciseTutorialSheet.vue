@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, watch } from 'vue'
-import { showToast } from 'vant'
+import { computed, ref, watch } from 'vue'
+import { showImagePreview, showToast } from 'vant'
 import { useAppStore } from '@/stores/app'
 import { buildBilibiliSearchUrl, buildTutorialSearchKeyword } from '@/core/tutorial'
 import { getEquipmentName, getMuscleName } from '@/core/muscles'
@@ -45,6 +45,40 @@ const displayName = computed(() => props.exercise?.name || props.fallbackName ||
 const tutorial = computed(() =>
   props.exercise ? store.getExerciseTutorial(props.exercise.id) : undefined
 )
+
+function resolveAssetUrl(relativePath: string): string {
+  if (/^https?:\/\//i.test(relativePath) || relativePath.startsWith('data:')) {
+    return relativePath
+  }
+  const base =
+    typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.BASE_URL
+      ? import.meta.env.BASE_URL
+      : '/'
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`
+  const cleanRel = relativePath.replace(/^\/+/, '')
+  return `${normalizedBase}${cleanRel}`
+}
+
+const tutorialImageUrl = computed(() =>
+  tutorial.value?.image ? resolveAssetUrl(tutorial.value.image) : ''
+)
+
+const imageLoadFailed = ref(false)
+
+watch([tutorialImageUrl, () => props.show], () => {
+  imageLoadFailed.value = false
+})
+
+function openDiagramPreview() {
+  if (!tutorialImageUrl.value || imageLoadFailed.value) return
+  showImagePreview({
+    images: [tutorialImageUrl.value],
+    closeable: true,
+    showIndex: false,
+    className: 'kf-tutorial-image-preview',
+    overlayClass: 'kf-tutorial-image-preview-overlay',
+  })
+}
 
 const searchKeyword = computed(() =>
   buildTutorialSearchKeyword(
@@ -133,6 +167,30 @@ function close() {
             {{ getEquipmentName(eq) }}
           </span>
         </div>
+
+        <!-- 动作分解图解（首批核心动作带图时展示，支持点击全屏缩放） -->
+        <section v-if="tutorialImageUrl && !imageLoadFailed" class="diagram-card">
+          <div class="diagram-card__head">
+            <h4 class="sec-title" style="margin: 0">动作分解图解</h4>
+            <span class="diagram-card__hint">点击查看大图（支持双指缩放）</span>
+          </div>
+          <div
+            class="diagram-frame"
+            role="button"
+            tabindex="0"
+            :aria-label="`放大查看${displayName}动作分解图解`"
+            @click="openDiagramPreview"
+            @keydown.enter.prevent="openDiagramPreview"
+          >
+            <img
+              :src="tutorialImageUrl"
+              :alt="`${displayName} 动作分解图解`"
+              loading="lazy"
+              class="diagram-img"
+              @error="imageLoadFailed = true"
+            />
+          </div>
+        </section>
 
         <!-- 目标肌群示意区 -->
         <section v-if="exercise && hasMuscles" class="tut-section muscle-box">
@@ -316,6 +374,46 @@ function close() {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
   color: #475569;
+}
+
+.diagram-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.diagram-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.diagram-card__hint {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.diagram-frame {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 6px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  cursor: zoom-in;
+  transition: border-color 0.15s ease;
+}
+
+.diagram-frame:active {
+  border-color: #10b981;
+}
+
+.diagram-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
 }
 
 .muscle-box {
@@ -527,5 +625,16 @@ function close() {
 
 .copy-kw-btn:active {
   background: #e2e8f0;
+}
+</style>
+
+<style>
+/* 确保全屏图片预览稳稳叠在 z-index: 2500 的教程弹窗上方 */
+.kf-tutorial-image-preview-overlay {
+  z-index: 3000 !important;
+}
+
+.kf-tutorial-image-preview {
+  z-index: 3001 !important;
 }
 </style>

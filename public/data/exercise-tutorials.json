@@ -14,7 +14,8 @@
       "推起时肩胛骨松散向前探出（圆肩含胸），借力三角肌前束",
       "借胸口弹杠或抬起臀部借力，破坏动作控制与下背安全"
     ],
-    "safetyTips": "大重量务必使用安全护杠或找同伴保护，切勿用「空握（大拇指不绕杠）」以防滑杠砸胸；先空杆热身 2 组激活肩袖。"
+    "safetyTips": "大重量务必使用安全护杠或找同伴保护，切勿用「空握（大拇指不绕杠）」以防滑杠砸胸；先空杆热身 2 组激活肩袖。",
+    "image": "data/tutorial-images/ex_chest_barbell_bench.webp"
   },
   "ex_chest_incline_barbell_bench": {
     "exerciseId": "ex_chest_incline_barbell_bench",
@@ -115,7 +116,8 @@
       "小臂未垂直地面（内扣或外撇），造成肘关节和腕部压力",
       "下放过深超出肩关节活动度，引起肩前侧刺痛"
     ],
-    "safetyTips": "力竭收铃时屈膝抬大腿接住哑铃再顺势坐起，切勿在仰卧状态下直接向两侧甩扔重哑铃，以免拉伤肩袖。"
+    "safetyTips": "力竭收铃时屈膝抬大腿接住哑铃再顺势坐起，切勿在仰卧状态下直接向两侧甩扔重哑铃，以免拉伤肩袖。",
+    "image": "data/tutorial-images/ex_chest_db_bench.webp"
   },
   "ex_chest_incline_db_bench": {
     "exerciseId": "ex_chest_incline_db_bench",
@@ -132,7 +134,8 @@
       "为了推起大重量大幅挺腰拱背，抵消了上斜角度",
       "下放时肘部过度外展到与肩一条直线"
     ],
-    "safetyTips": "微内旋哑铃（呈轻微八字）对肩峰空间更友好；起铃与放铃同样借大腿顺势起落。"
+    "safetyTips": "微内旋哑铃（呈轻微八字）对肩峰空间更友好；起铃与放铃同样借大腿顺势起落。",
+    "image": "data/tutorial-images/ex_chest_incline_db_bench.webp"
   },
   "ex_chest_db_fly": {
     "exerciseId": "ex_chest_db_fly",
@@ -183,7 +186,8 @@
       "双肘向外张成 90° T 字形，增加肩关节撞击风险",
       "只做半程或低头看脚导致颈椎前伸代偿"
     ],
-    "safetyTips": "手腕不适者可使用俯卧撑支架或手握六角哑铃保持手腕中立位；力量不足可先从跪姿或上斜俯卧撑进阶。"
+    "safetyTips": "手腕不适者可使用俯卧撑支架或手握六角哑铃保持手腕中立位；力量不足可先从跪姿或上斜俯卧撑进阶。",
+    "image": "data/tutorial-images/ex_chest_pushup.webp"
   },
   "ex_chest_incline_pushup": {
     "exerciseId": "ex_chest_incline_pushup",
@@ -579,7 +583,8 @@
       "手肘向两侧张得太开、手腕过度后翻承压",
       "借膝盖下蹲弹起变成借力推（Push Press）"
     ],
-    "safetyTips": "先评估肩部过顶活动度（靠墙举手不塌腰），大重量切勿仰腰硬顶，可系腰带保护核心。"
+    "safetyTips": "先评估肩部过顶活动度（靠墙举手不塌腰），大重量切勿仰腰硬顶，可系腰带保护核心。",
+    "image": "data/tutorial-images/ex_shoulders_barbell_ohp.webp"
   },
   "ex_shoulders_machine_press": {
     "exerciseId": "ex_shoulders_machine_press",
@@ -659,7 +664,8 @@
       "腰部大幅离开靠背反弓，下背酸痛",
       "下放太浅只做上半程，或下放时小臂歪斜向内倒"
     ],
-    "safetyTips": "大重量起铃时单腿交替轻顶把哑铃送至肩位，结束时同样先下放至肩再落回大腿，切勿直接从高处侧扔。"
+    "safetyTips": "大重量起铃时单腿交替轻顶把哑铃送至肩位，结束时同样先下放至肩再落回大腿，切勿直接从高处侧扔。",
+    "image": "data/tutorial-images/ex_shoulders_db_seated_press.webp"
   },
   "ex_shoulders_arnold_press": {
     "exerciseId": "ex_shoulders_arnold_press",
@@ -692,7 +698,8 @@
       "刻意内旋手腕做「倒水」动作导致肩关节顶撞疼痛",
       "双臂举过头顶过高或下放时直接砸回大腿卸力"
     ],
-    "safetyTips": "保持掌心朝下或大拇指微抬（自然中立偏外旋）最安全；宁可用 5kg 完美控制 15 次，也不用 12kg 乱甩。"
+    "safetyTips": "保持掌心朝下或大拇指微抬（自然中立偏外旋）最安全；宁可用 5kg 完美控制 15 次，也不用 12kg 乱甩。",
+    "image": "data/tutorial-images/ex_shoulders_db_lateral_raise.webp"
   },
   "ex_shoulders_db_front_raise": {
     "exerciseId": "ex_shoulders_db_front_raise",

@@ -354,4 +354,5 @@ export interface ExerciseTutorial {
   commonMistakes: string[]
   safetyTips: string
   videoKeyword?: string
+  image?: string
 }

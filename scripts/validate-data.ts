@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Exercise, ExerciseTutorial, Food, FoodSource, MuscleGroup } from '../src/types/models';
@@ -237,6 +237,8 @@ function validateExerciseTutorials(filePath: string, exerciseIds: Set<string>) {
     }
   }
 
+  let imageCount = 0;
+
   for (const [key, item] of Object.entries(record)) {
     const label = `(${key})`;
     if (!item || typeof item !== 'object') {
@@ -268,10 +270,27 @@ function validateExerciseTutorials(filePath: string, exerciseIds: Set<string>) {
     if (item.videoKeyword !== undefined && (typeof item.videoKeyword !== 'string' || !item.videoKeyword.trim())) {
       addError(scope, `${label} videoKeyword 若提供必须为非空字符串`);
     }
+    if (item.image !== undefined) {
+      if (typeof item.image !== 'string' || !item.image.trim()) {
+        addError(scope, `${label} image 若提供必须为非空路径字符串`);
+      } else {
+        const imgAbs = resolve(ROOT, 'public', item.image);
+        if (!existsSync(imgAbs)) {
+          addError(scope, `${label} image 文件不存在: public/${item.image}`);
+        } else {
+          const size = statSync(imgAbs).size;
+          if (size <= 1000) {
+            addError(scope, `${label} image 文件体积过小（${size}B <= 1000B）: public/${item.image}`);
+          } else {
+            imageCount += 1;
+          }
+        }
+      }
+    }
   }
 
   console.log(
-    `[OK] exercise-tutorials.json: 共 ${keys.length}/${exerciseIds.size} 条（100% 精确一一对应，0 遗漏 / 0 孤儿 ID），全部通过步骤/发力/呼吸/错误/安全强校验`
+    `[OK] exercise-tutorials.json: 共 ${keys.length}/${exerciseIds.size} 条（100% 精确一一对应，0 遗漏 / 0 孤儿 ID，含有效图解 ${imageCount} 条），全部通过步骤/发力/呼吸/错误/安全/图解强校验`
   );
 }
 
