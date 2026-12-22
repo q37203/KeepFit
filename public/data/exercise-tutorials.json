@@ -99,7 +99,8 @@
       "拉拢时屈肘过多变成绳索推胸，削弱胸肌中缝挤压",
       "双脚并拢站立导致重心不稳、腰椎反弓代偿"
     ],
-    "safetyTips": "抓握把手出位时先屈肘贴近身体站稳后再打开双臂，避免双臂完全展开状态下硬拉出位拉伤肩关节。"
+    "safetyTips": "抓握把手出位时先屈肘贴近身体站稳后再打开双臂，避免双臂完全展开状态下硬拉出位拉伤肩关节。",
+    "image": "data/tutorial-images/ex_chest_cable_fly.webp"
   },
   "ex_chest_db_bench": {
     "exerciseId": "ex_chest_db_bench",
@@ -302,7 +303,8 @@
       "耸肩含胸，靠肱二头肌和前臂死拽导致背部无感",
       "拉杆过低拉到腹部或采取颈后下拉（极易伤肩）"
     ],
-    "safetyTips": "一律采用「颈前下拉」至锁骨处，避免颈后下拉压迫颈椎与肩袖；回放顶峰不要完全卸力任配重拉扯肩关节。"
+    "safetyTips": "一律采用「颈前下拉」至锁骨处，避免颈后下拉压迫颈椎与肩袖；回放顶峰不要完全卸力任配重拉扯肩关节。",
+    "image": "data/tutorial-images/ex_back_lat_pulldown.webp"
   },
   "ex_back_seated_cable_row": {
     "exerciseId": "ex_back_seated_cable_row",
@@ -319,7 +321,8 @@
       "拉动时耸肩，斜方肌上束代偿发酸",
       "起始位过度弯腰驼背，增加腰椎间盘压力"
     ],
-    "safetyTips": "取放重把时务必先屈膝挺背再起身或放回，切勿弯腰直接拽重配重片。"
+    "safetyTips": "取放重把时务必先屈膝挺背再起身或放回，切勿弯腰直接拽重配重片。",
+    "image": "data/tutorial-images/ex_back_seated_cable_row.webp"
   },
   "ex_back_barbell_row": {
     "exerciseId": "ex_back_barbell_row",
@@ -336,7 +339,8 @@
       "借上半身大幅上下起伏甩动重量",
       "起身太直（接近 75°）变成耸肩练斜方肌上束"
     ],
-    "safetyTips": "大重量可佩戴硬拉腰带与助力带；若下背先于背阔肌疲劳，适当减重或改用俯卧斜凳划船减少腰部负荷。"
+    "safetyTips": "大重量可佩戴硬拉腰带与助力带；若下背先于背阔肌疲劳，适当减重或改用俯卧斜凳划船减少腰部负荷。",
+    "image": "data/tutorial-images/ex_back_barbell_row.webp"
   },
   "ex_back_tbar_row": {
     "exerciseId": "ex_back_tbar_row",
@@ -418,7 +422,8 @@
       "拉至一半圆肩耸肩，全靠二头肌死拉",
       "每次只做半程不下放充分，背阔肌拉伸不足"
     ],
-    "safetyTips": "手掌易磨茧可使用镁粉或防滑握带；单杠高度过高时下杠要稳步跳落屈膝缓冲。"
+    "safetyTips": "手掌易磨茧可使用镁粉或防滑握带；单杠高度过高时下杠要稳步跳落屈膝缓冲。",
+    "image": "data/tutorial-images/ex_back_pullup.webp"
   },
   "ex_back_wide_pullup": {
     "exerciseId": "ex_back_wide_pullup",
@@ -814,7 +819,8 @@
       "弯举时双肘大幅向前抬起很高，变成肩前束代偿",
       "下放过快直接自由落体，错失离心增长红利"
     ],
-    "safetyTips": "手腕外翻不适者果断选用 W 型曲杆（EZ 杆）；最后力竭时切勿通过猛仰腰来凑次数，以免拉伤腰椎。"
+    "safetyTips": "手腕外翻不适者果断选用 W 型曲杆（EZ 杆）；最后力竭时切勿通过猛仰腰来凑次数，以免拉伤腰椎。",
+    "image": "data/tutorial-images/ex_biceps_barbell_curl.webp"
   },
   "ex_biceps_preacher_curl": {
     "exerciseId": "ex_biceps_preacher_curl",
@@ -862,7 +868,8 @@
       "左右大幅摇晃肩膀像打太极一样把哑铃甩起来",
       "手腕过度向内勾屈，前臂先酸而二头肌无感"
     ],
-    "safetyTips": "若站姿容易晃腰，改为靠背坐姿能立刻大幅提升动作纯净度。"
+    "safetyTips": "若站姿容易晃腰，改为靠背坐姿能立刻大幅提升动作纯净度。",
+    "image": "data/tutorial-images/ex_biceps_db_curl.webp"
   },
   "ex_biceps_hammer_curl": {
     "exerciseId": "ex_biceps_hammer_curl",
@@ -878,7 +885,8 @@
       "弯举途中不自觉外旋手腕变成普通弯举",
       "用大重量甩肘借肩前束摆荡"
     ],
-    "safetyTips": "对肘关节与手腕极其友好，若做直杆弯举手腕痛，可长期把锤式弯举作为主力替代。"
+    "safetyTips": "对肘关节与手腕极其友好，若做直杆弯举手腕痛，可长期把锤式弯举作为主力替代。",
+    "image": "data/tutorial-images/ex_biceps_hammer_curl.webp"
   },
   "ex_biceps_incline_db_curl": {
     "exerciseId": "ex_biceps_incline_db_curl",
@@ -959,7 +967,8 @@
       "回放时双肘大幅向上抬起，变成用背阔肌做直臂下压",
       "双肩向前耸起含胸，手腕向上翻折承压"
     ],
-    "safetyTips": "若直杆令手腕外侧酸痛，可换用 V 型杆或双头麻绳，底端顺势向外轻微拨开麻绳还能强化外侧头收缩。"
+    "safetyTips": "若直杆令手腕外侧酸痛，可换用 V 型杆或双头麻绳，底端顺势向外轻微拨开麻绳还能强化外侧头收缩。",
+    "image": "data/tutorial-images/ex_triceps_cable_pushdown.webp"
   },
   "ex_triceps_cable_overhead": {
     "exerciseId": "ex_triceps_cable_overhead",
