@@ -206,7 +206,8 @@
       "支撑台面打滑不稳造成摔伤",
       "屈髋撅屁股让重量压在双脚上，胸肌几乎无负荷"
     ],
-    "safetyTips": "务必先测试支撑物是否固定防滑（如靠墙长凳或公园固定单杠低杆），不要撑在带滑轮的办公椅上。"
+    "safetyTips": "务必先测试支撑物是否固定防滑（如靠墙长凳或公园固定单杠低杆），不要撑在带滑轮的办公椅上。",
+    "image": "data/tutorial-images/ex_chest_incline_pushup.webp"
   },
   "ex_chest_decline_pushup": {
     "exerciseId": "ex_chest_decline_pushup",
@@ -222,7 +223,8 @@
       "核心失控严重塌腰，导致腰椎承受剪切力",
       "脚垫得过高（超过 60cm）导致重心压肩过多、胸肌发力感变弱"
     ],
-    "safetyTips": "有一定标准俯卧撑基础（能连续做 15 个以上）再尝试；下放时避免抬头过猛压迫颈椎。"
+    "safetyTips": "有一定标准俯卧撑基础（能连续做 15 个以上）再尝试；下放时避免抬头过猛压迫颈椎。",
+    "image": "data/tutorial-images/ex_chest_decline_pushup.webp"
   },
   "ex_chest_wide_pushup": {
     "exerciseId": "ex_chest_wide_pushup",
@@ -238,7 +240,8 @@
       "手距宽到极限导致肩关节前侧剧烈牵拉、小臂严重外斜",
       "全程缩脖耸肩，斜方肌紧张酸痛"
     ],
-    "safetyTips": "若感觉肩前侧弹响或不适，立即适当收窄手距并微外旋手掌。"
+    "safetyTips": "若感觉肩前侧弹响或不适，立即适当收窄手距并微外旋手掌。",
+    "image": "data/tutorial-images/ex_chest_wide_pushup.webp"
   },
   "ex_chest_dips": {
     "exerciseId": "ex_chest_dips",
@@ -256,7 +259,8 @@
       "双腿大幅前后甩动借惯性弹起"
     ],
     "safetyTips": "双杠臂屈伸对肩前侧要求较高，新手可先用辅助双杠机或弹力带辅助，感觉肩前刺痛立刻停止并减小下放深度。",
-    "videoKeyword": "双杠臂屈伸 练胸 动作教学"
+    "videoKeyword": "双杠臂屈伸 练胸 动作教学",
+    "image": "data/tutorial-images/ex_chest_dips.webp"
   },
   "ex_chest_band_press": {
     "exerciseId": "ex_chest_band_press",
@@ -272,7 +276,8 @@
       "弹力带绕在肩上方摩擦颈部且推举轨迹向上跑偏",
       "回放时任由弹力带猛拽回去，丢失离心刺激"
     ],
-    "safetyTips": "训练前检查弹力带表面有无裂口老化，若固定在门扣或柱子上需先轻拉确认牢固不崩脱。"
+    "safetyTips": "训练前检查弹力带表面有无裂口老化，若固定在门扣或柱子上需先轻拉确认牢固不崩脱。",
+    "image": "data/tutorial-images/ex_chest_band_press.webp"
   },
   "ex_chest_band_fly": {
     "exerciseId": "ex_chest_band_fly",
@@ -288,7 +293,8 @@
       "弹力带阻力选得过重，导致弯肘推举或身体晃动借力",
       "打开还原过快导致肩关节向后猛扯"
     ],
-    "safetyTips": "选择轻中阻力弹力带完成 15–20 次高控制组，随时检查锚点牢度。"
+    "safetyTips": "选择轻中阻力弹力带完成 15–20 次高控制组，随时检查锚点牢度。",
+    "image": "data/tutorial-images/ex_chest_band_fly.webp"
   },
   "ex_back_lat_pulldown": {
     "exerciseId": "ex_back_lat_pulldown",
@@ -530,7 +536,8 @@
       "弹力带套在脚尖上容易突然滑脱弹伤脸部",
       "腰背弓起后仰借力"
     ],
-    "safetyTips": "务必将弹力带稳固套在双脚足弓凹陷处（穿运动鞋防滑效果更佳），切勿套在光脚脚尖。"
+    "safetyTips": "务必将弹力带稳固套在双脚足弓凹陷处（穿运动鞋防滑效果更佳），切勿套在光脚脚尖。",
+    "image": "data/tutorial-images/ex_back_band_row.webp"
   },
   "ex_back_band_pulldown": {
     "exerciseId": "ex_back_band_pulldown",
@@ -563,7 +570,8 @@
       "拼命仰头看前方并过度猛甩腰椎，引起下背刺痛",
       "动作节奏太快靠弹跳起落，失去控制"
     ],
-    "safetyTips": "腰椎间盘突出急性期或伸展痛者禁用；若下背易酸可改为双腿贴地仅抬上半身，或做鸟狗式替代。"
+    "safetyTips": "腰椎间盘突出急性期或伸展痛者禁用；若下背易酸可改为双腿贴地仅抬上半身，或做鸟狗式替代。",
+    "image": "data/tutorial-images/ex_back_superman.webp"
   },
   "ex_back_ytwl": {
     "exerciseId": "ex_back_ytwl",
@@ -580,7 +588,8 @@
       "为了抬更高过度反弓腰椎，腰酸而上背无感"
     ],
     "safetyTips": "徒手即可获得极强刺激，切勿盲目拿大哑铃做；特别适合久坐圆肩驼背人群作为日常激活训练。",
-    "videoKeyword": "俯卧YTWL 肩背激活 教学"
+    "videoKeyword": "俯卧YTWL 肩背激活 教学",
+    "image": "data/tutorial-images/ex_back_ytwl.webp"
   },
   "ex_shoulders_barbell_ohp": {
     "exerciseId": "ex_shoulders_barbell_ohp",
@@ -766,7 +775,8 @@
       "脚底踩带位置滑脱导致弹力带向上抽弹",
       "推到顶端时因为阻力最大而大幅仰腰借力"
     ],
-    "safetyTips": "务必将弹力带踩在运动鞋足弓正中，开始前检查弹力带无破损裂纹。"
+    "safetyTips": "务必将弹力带踩在运动鞋足弓正中，开始前检查弹力带无破损裂纹。",
+    "image": "data/tutorial-images/ex_shoulders_band_press.webp"
   },
   "ex_shoulders_band_lateral": {
     "exerciseId": "ex_shoulders_band_lateral",
@@ -782,7 +792,8 @@
       "弹力带过紧导致只能抬起一半且全程耸肩",
       "回放太快任弹力带把手臂猛拽下来"
     ],
-    "safetyTips": "选用最轻档阻力弹力带练习高控制 15–20 次，确保脚底踩稳防滑脱。"
+    "safetyTips": "选用最轻档阻力弹力带练习高控制 15–20 次，确保脚底踩稳防滑脱。",
+    "image": "data/tutorial-images/ex_shoulders_band_lateral.webp"
   },
   "ex_shoulders_band_facepull": {
     "exerciseId": "ex_shoulders_band_facepull",
@@ -798,7 +809,8 @@
       "锚点过低导致拉向胸口下腹变成划船",
       "锚点不牢或借身体后倒硬扯"
     ],
-    "safetyTips": "务必确认固定点牢固不会滑脱指向面部，特别适合放在任何上肢训练前热身 2 组。"
+    "safetyTips": "务必确认固定点牢固不会滑脱指向面部，特别适合放在任何上肢训练前热身 2 组。",
+    "image": "data/tutorial-images/ex_shoulders_band_facepull.webp"
   },
   "ex_shoulders_pike_pushup": {
     "exerciseId": "ex_shoulders_pike_pushup",
@@ -815,7 +827,8 @@
       "脚站太远臀部不够高，动作退化成普通俯卧撑"
     ],
     "safetyTips": "头部下方可铺软瑜伽垫防撞额头；腘绳肌偏紧者可微屈膝踮脚以保持背部挺直。",
-    "videoKeyword": "折刀俯卧撑 徒手练肩 教学"
+    "videoKeyword": "折刀俯卧撑 徒手练肩 教学",
+    "image": "data/tutorial-images/ex_shoulders_pike_pushup.webp"
   },
   "ex_biceps_barbell_curl": {
     "exerciseId": "ex_biceps_barbell_curl",
@@ -949,7 +962,8 @@
       "顶峰阻力变大后顺势耸肩或后仰借力",
       "双脚未踩稳在足弓正中导致滑脱"
     ],
-    "safetyTips": "穿运动鞋将弹力带踩实于足弓下方，调节双脚间距即可细微改变阻力大小。"
+    "safetyTips": "穿运动鞋将弹力带踩实于足弓下方，调节双脚间距即可细微改变阻力大小。",
+    "image": "data/tutorial-images/ex_biceps_band_curl.webp"
   },
   "ex_biceps_chinup": {
     "exerciseId": "ex_biceps_chinup",
@@ -1116,7 +1130,8 @@
       "下放太深且含胸耸肩，极易挤压拉伤肩关节前囊",
       "双肘向两侧外翻，肘关节承压不适"
     ],
-    "safetyTips": "肩前侧活动度差或曾有肩撞击史者控制下放幅度（屈肘不超过 90°），且务必确保长凳稳固靠墙不翻倒。"
+    "safetyTips": "肩前侧活动度差或曾有肩撞击史者控制下放幅度（屈肘不超过 90°），且务必确保长凳稳固靠墙不翻倒。",
+    "image": "data/tutorial-images/ex_triceps_bench_dip.webp"
   },
   "ex_forearms_barbell_wrist_curl": {
     "exerciseId": "ex_forearms_barbell_wrist_curl",
@@ -1215,7 +1230,8 @@
       "弹力带过紧导致借大臂和肩膀拉扯",
       "动作太快失去离心控制"
     ],
-    "safetyTips": "脚底踩牢弹力带防滑脱，屈腕与伸腕组数保持 1:1 平衡更护肘。"
+    "safetyTips": "脚底踩牢弹力带防滑脱，屈腕与伸腕组数保持 1:1 平衡更护肘。",
+    "image": "data/tutorial-images/ex_forearms_band_wrist.webp"
   },
   "ex_core_plank": {
     "exerciseId": "ex_core_plank",
@@ -1249,7 +1265,8 @@
       "撑地侧肩膀向上耸起压迫肩峰，或肘部离身体太远造成肩关节剪切力",
       "髋部下坠掉向垫面、身体向前扭转"
     ],
-    "safetyTips": "新手可屈膝以膝盖外侧支撑做「跪姿侧平板」轻松上手，逐步过渡到直腿版。"
+    "safetyTips": "新手可屈膝以膝盖外侧支撑做「跪姿侧平板」轻松上手，逐步过渡到直腿版。",
+    "image": "data/tutorial-images/ex_core_side_plank.webp"
   },
   "ex_core_crunch": {
     "exerciseId": "ex_core_crunch",
@@ -1282,7 +1299,8 @@
       "动作做得飞快像原地乱踢腿，核心根本没发力还把腰甩离地面",
       "手肘内扣死拉后脑勺，导致颈部僵硬酸痛"
     ],
-    "safetyTips": "若伸直腿放得过低时下背拱起离地，请把伸出腿的角度抬高至 45° 斜上方以保护腰椎。"
+    "safetyTips": "若伸直腿放得过低时下背拱起离地，请把伸出腿的角度抬高至 45° 斜上方以保护腰椎。",
+    "image": "data/tutorial-images/ex_core_bicycle_crunch.webp"
   },
   "ex_core_leg_raise": {
     "exerciseId": "ex_core_leg_raise",
@@ -1298,7 +1316,8 @@
       "双腿下放到底时下背部大幅反弓拱起，导致腰肌酸痛而非练腹",
       "靠大腿根部髂腰肌猛甩抬腿，速度过快失去控制"
     ],
-    "safetyTips": "核心力量初期可先从「屈膝仰卧抬腿」或「单腿交替下放」练起，待下背全程稳贴垫面后再做直腿双腿举腿。"
+    "safetyTips": "核心力量初期可先从「屈膝仰卧抬腿」或「单腿交替下放」练起，待下背全程稳贴垫面后再做直腿双腿举腿。",
+    "image": "data/tutorial-images/ex_core_leg_raise.webp"
   },
   "ex_core_russian_twist": {
     "exerciseId": "ex_core_russian_twist",
@@ -1332,7 +1351,8 @@
       "手腕撑得太靠前或核心松散塌腰"
     ],
     "safetyTips": "手腕不适者可双手扶在稳固踏步板/哑铃上做上斜登山跑，既降压又护腕。",
-    "videoKeyword": "登山跑 核心训练 正确姿势 教学"
+    "videoKeyword": "登山跑 核心训练 正确姿势 教学",
+    "image": "data/tutorial-images/ex_core_mountain_climber.webp"
   },
   "ex_core_dead_bug": {
     "exerciseId": "ex_core_dead_bug",
@@ -1432,7 +1452,8 @@
       "耸肩含胸或重心歪斜"
     ],
     "safetyTips": "零脊柱屈伸磨损，对腰椎极度友好且极大提升深蹲硬拉与球类挥拍的核心稳定性。",
-    "videoKeyword": "帕洛夫推举 弹力带抗旋转核心 教学"
+    "videoKeyword": "帕洛夫推举 弹力带抗旋转核心 教学",
+    "image": "data/tutorial-images/ex_core_pallof_press.webp"
   },
   "ex_core_band_woodchop": {
     "exerciseId": "ex_core_band_woodchop",
@@ -1448,7 +1469,8 @@
       "手臂弯肘乱拽、躯干完全没参与发力",
       "回放太猛被弹力带拽得失衡扭腰"
     ],
-    "safetyTips": "控制好单侧弹力适度，顺势配合后脚脚尖微转释放膝盖扭转压力。"
+    "safetyTips": "控制好单侧弹力适度，顺势配合后脚脚尖微转释放膝盖扭转压力。",
+    "image": "data/tutorial-images/ex_core_band_woodchop.webp"
   },
   "ex_glutes_barbell_hip_thrust": {
     "exerciseId": "ex_glutes_barbell_hip_thrust",
@@ -1548,7 +1570,8 @@
       "跨步时顺带用脚尖向外撇开（变成阔筋膜张肌代偿）",
       "上身左右剧烈摇晃或越走站得越直"
     ],
-    "safetyTips": "极其适合作为深蹲、硬拉及跑步前的臀中肌黄金激活热身动作，防止训练中膝盖内扣。"
+    "safetyTips": "极其适合作为深蹲、硬拉及跑步前的臀中肌黄金激活热身动作，防止训练中膝盖内扣。",
+    "image": "data/tutorial-images/ex_glutes_band_crab_walk.webp"
   },
   "ex_glutes_band_clamshell": {
     "exerciseId": "ex_glutes_band_clamshell",
@@ -1564,7 +1587,8 @@
       "为了把膝盖抬更高而把整个骨盆向后仰躺翻开，臀中肌完全摸鱼",
       "节奏太快靠弹力圈弹性乱弹"
     ],
-    "safetyTips": "对膝髋关节零冲击，是改善臀部凹陷、稳定膝关节的极佳居家孤立练习。"
+    "safetyTips": "对膝髋关节零冲击，是改善臀部凹陷、稳定膝关节的极佳居家孤立练习。",
+    "image": "data/tutorial-images/ex_glutes_band_clamshell.webp"
   },
   "ex_glutes_band_kickback": {
     "exerciseId": "ex_glutes_band_kickback",
@@ -1580,7 +1604,8 @@
       "每踢一次腰部就狠狠向前塌一次",
       "支撑腿完全锁死且身体歪向支撑侧"
     ],
-    "safetyTips": "亦可在瑜伽垫上采用「四足跪姿弹力带后踢」，手腕不适者可前臂撑地。"
+    "safetyTips": "亦可在瑜伽垫上采用「四足跪姿弹力带后踢」，手腕不适者可前臂撑地。",
+    "image": "data/tutorial-images/ex_glutes_band_kickback.webp"
   },
   "ex_glutes_bw_bridge": {
     "exerciseId": "ex_glutes_bw_bridge",
@@ -1613,7 +1638,8 @@
       "抬起时悬空一侧骨盆明显塌陷倾斜",
       "支撑腿小腿离臀过远导致腿后侧猛抽筋"
     ],
-    "safetyTips": "若腿后侧易抽筋，将支撑脚往臀部方向微移 3–5cm 并刻意强化顶峰主动夹臀意识。"
+    "safetyTips": "若腿后侧易抽筋，将支撑脚往臀部方向微移 3–5cm 并刻意强化顶峰主动夹臀意识。",
+    "image": "data/tutorial-images/ex_glutes_single_leg_bridge.webp"
   },
   "ex_quads_barbell_squat": {
     "exerciseId": "ex_quads_barbell_squat",
@@ -1782,7 +1808,8 @@
       "下蹲时双膝向内夹拢、脚跟离地踮脚蹲",
       "过度撅屁股塌腰或弯腰低头"
     ],
-    "safetyTips": "随时随地可做的基础下肢动作；新手若容易后仰摔倒，可在身后放一把椅子轻触即起练稳轨迹。"
+    "safetyTips": "随时随地可做的基础下肢动作；新手若容易后仰摔倒，可在身后放一把椅子轻触即起练稳轨迹。",
+    "image": "data/tutorial-images/ex_quads_bw_squat.webp"
   },
   "ex_quads_wall_sit": {
     "exerciseId": "ex_quads_wall_sit",
@@ -1798,7 +1825,8 @@
       "双脚站得离墙太近导致小腿过度前斜、膝盖压力剧增",
       "双手死按大腿借力，或蹲得比 90° 更低挤压膝关节"
     ],
-    "safetyTips": "若膝前侧在 90° 处有痛感，将身体沿墙微升至 110°–120° 无痛角度坚持同样极有效；穿防滑运动鞋防脚底打滑。"
+    "safetyTips": "若膝前侧在 90° 处有痛感，将身体沿墙微升至 110°–120° 无痛角度坚持同样极有效；穿防滑运动鞋防脚底打滑。",
+    "image": "data/tutorial-images/ex_quads_wall_sit.webp"
   },
   "ex_quads_bw_lunge": {
     "exerciseId": "ex_quads_bw_lunge",
@@ -1814,7 +1842,8 @@
       "重心前扑导致前脚跟翘起、膝盖猛撞向前",
       "身体左右歪倒、前膝向内扣"
     ],
-    "safetyTips": "节奏保持流畅稳定，若初期平衡不稳可单手轻扶椅背练习。"
+    "safetyTips": "节奏保持流畅稳定，若初期平衡不稳可单手轻扶椅背练习。",
+    "image": "data/tutorial-images/ex_quads_bw_lunge.webp"
   },
   "ex_quads_jump_squat": {
     "exerciseId": "ex_quads_jump_squat",
@@ -1830,7 +1859,8 @@
       "直腿僵硬落地发出巨响，冲击膝关节与脊柱",
       "起跳与落地瞬间双膝向内大幅夹扣"
     ],
-    "safetyTips": "大体重、膝踝旧伤者禁用（请改用标准徒手深蹲或壶铃摆荡）；务必穿缓震运动鞋在软垫/塑胶面练习。"
+    "safetyTips": "大体重、膝踝旧伤者禁用（请改用标准徒手深蹲或壶铃摆荡）；务必穿缓震运动鞋在软垫/塑胶面练习。",
+    "image": "data/tutorial-images/ex_quads_jump_squat.webp"
   },
   "ex_quads_band_squat": {
     "exerciseId": "ex_quads_band_squat",
@@ -1846,7 +1876,8 @@
       "弹力带挂在脖子后侧勒压颈椎（应稳压在双肩三角肌与斜方肌上，双手向前轻拉离开颈部）",
       "顶峰受阻后腰部弯折含胸"
     ],
-    "safetyTips": "穿运动鞋把弹力带踩实于足弓中部，双手始终抓稳胸前弹力带防止滑脱勒颈。"
+    "safetyTips": "穿运动鞋把弹力带踩实于足弓中部，双手始终抓稳胸前弹力带防止滑脱勒颈。",
+    "image": "data/tutorial-images/ex_quads_band_squat.webp"
   },
   "ex_hamstrings_rdl": {
     "exerciseId": "ex_hamstrings_rdl",
@@ -1947,7 +1978,8 @@
       "弹力带套在脚后跟太浅导致发力瞬间崩脱",
       "勾腿时撅屁股借下背代偿"
     ],
-    "safetyTips": "穿运动鞋将弹力带绕牢脚踝（或用专用踝带扣接）防滑脱，发力前轻试锚点牢固度。"
+    "safetyTips": "穿运动鞋将弹力带绕牢脚踝（或用专用踝带扣接）防滑脱，发力前轻试锚点牢固度。",
+    "image": "data/tutorial-images/ex_hamstrings_band_curl.webp"
   },
   "ex_hamstrings_band_goodmorning": {
     "exerciseId": "ex_hamstrings_band_goodmorning",
@@ -1963,7 +1995,8 @@
       "弹力带勒压颈椎导致低头弓背",
       "俯身太深超过腘绳肌柔韧度导致圆腰"
     ],
-    "safetyTips": "先用轻阻力弹力带练熟纯髋铰链与脊柱中立，切忌圆背强顶。"
+    "safetyTips": "先用轻阻力弹力带练熟纯髋铰链与脊柱中立，切忌圆背强顶。",
+    "image": "data/tutorial-images/ex_hamstrings_band_goodmorning.webp"
   },
   "ex_hamstrings_sliding_curl": {
     "exerciseId": "ex_hamstrings_sliding_curl",
@@ -2078,7 +2111,8 @@
       "弹力带套得太靠脚尖，勾脚或松劲时突然滑脱向脸部弹飞",
       "靠双手向后猛拉弹力带代替脚踝主动踩压"
     ],
-    "safetyTips": "务必将弹力带绕套在前脚掌宽处并微微向内卷裹防滑脱，穿运动鞋操作更安全。"
+    "safetyTips": "务必将弹力带绕套在前脚掌宽处并微微向内卷裹防滑脱，穿运动鞋操作更安全。",
+    "image": "data/tutorial-images/ex_calves_band_plantar.webp"
   },
   "ex_cardio_outdoor_run": {
     "exerciseId": "ex_cardio_outdoor_run",
