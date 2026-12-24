@@ -153,7 +153,8 @@
       "哑铃太重导致底端自动屈肘变成哑铃卧推",
       "顶峰两手完全垂直并拢停留过久，胸肌在顶端失去阻力张力"
     ],
-    "safetyTips": "哑铃飞鸟在底端力臂最长、肩关节负荷最大，务必选择轻中重量，严控离心速度。"
+    "safetyTips": "哑铃飞鸟在底端力臂最长、肩关节负荷最大，务必选择轻中重量，严控离心速度。",
+    "image": "data/tutorial-images/ex_chest_db_fly.webp"
   },
   "ex_chest_db_pullover": {
     "exerciseId": "ex_chest_db_pullover",
@@ -170,7 +171,8 @@
       "屈肘角度大幅变化，动作变成仰卧臂屈伸练三头",
       "在头顶正上方换手或握持不稳导致哑铃滑落风险"
     ],
-    "safetyTips": "务必确认哑铃锁扣紧固且双手虎口托牢哑铃片，肩关节柔韧性不足者切勿强行下放过深。"
+    "safetyTips": "务必确认哑铃锁扣紧固且双手虎口托牢哑铃片，肩关节柔韧性不足者切勿强行下放过深。",
+    "image": "data/tutorial-images/ex_chest_db_pullover.webp"
   },
   "ex_chest_pushup": {
     "exerciseId": "ex_chest_pushup",
@@ -440,7 +442,8 @@
       "握距宽到手臂呈极扁 V 字，反而缩短垂直拉程且增加肩峰夹挤风险",
       "身体前后摆动借力、耸肩含胸"
     ],
-    "safetyTips": "宽距引体对肩关节与背阔肌强度要求更高，建议先能标准完成 8–10 个普通正手引体后再加入训练。"
+    "safetyTips": "宽距引体对肩关节与背阔肌强度要求更高，建议先能标准完成 8–10 个普通正手引体后再加入训练。",
+    "image": "data/tutorial-images/ex_back_wide_pullup.webp"
   },
   "ex_back_inverted_row": {
     "exerciseId": "ex_back_inverted_row",
@@ -457,7 +460,8 @@
       "抬头用力前伸去碰横杆，颈部紧张酸痛"
     ],
     "safetyTips": "确认史密斯架挂钩已锁牢或户外低杠稳固不滑动；脚底踩防滑地面避免脚跟打滑。",
-    "videoKeyword": "澳式引体向上 低杠划船 教学"
+    "videoKeyword": "澳式引体向上 低杠划船 教学",
+    "image": "data/tutorial-images/ex_back_inverted_row.webp"
   },
   "ex_back_one_arm_db_row": {
     "exerciseId": "ex_back_one_arm_db_row",
@@ -491,7 +495,8 @@
       "后半程核心疲劳后不知不觉弯腰驼背",
       "双肩耸起、头抬得过高导致颈椎过度后伸"
     ],
-    "safetyTips": "居家哑铃训练时注意周围空间防磕碰，若腰部发酸可改做单臂扶凳划船或胸部贴斜凳划船。"
+    "safetyTips": "居家哑铃训练时注意周围空间防磕碰，若腰部发酸可改做单臂扶凳划船或胸部贴斜凳划船。",
+    "image": "data/tutorial-images/ex_back_bent_db_row.webp"
   },
   "ex_back_db_shrug": {
     "exerciseId": "ex_back_db_shrug",
@@ -508,7 +513,8 @@
       "伸头探颈去够肩膀，造成颈椎肌肉紧张僵硬",
       "弯肘借肱二头肌力量往上提哑铃"
     ],
-    "safetyTips": "如果握力先于斜方肌力竭可使用助力带；日常已有圆肩含胸或上斜方紧张者适量安排即可，不必过量。"
+    "safetyTips": "如果握力先于斜方肌力竭可使用助力带；日常已有圆肩含胸或上斜方紧张者适量安排即可，不必过量。",
+    "image": "data/tutorial-images/ex_back_db_shrug.webp"
   },
   "ex_back_band_row": {
     "exerciseId": "ex_back_band_row",
@@ -540,7 +546,8 @@
       "门扣未关严或固定不牢导致弹力带崩脱",
       "只用手臂弯肘硬扯，肩胛骨没有下沉"
     ],
-    "safetyTips": "使用门扣时确保门向相反方向开启且反锁，每次拉前先轻试拉力确认安全。"
+    "safetyTips": "使用门扣时确保门向相反方向开启且反锁，每次拉前先轻试拉力确认安全。",
+    "image": "data/tutorial-images/ex_back_band_pulldown.webp"
   },
   "ex_back_superman": {
     "exerciseId": "ex_back_superman",
@@ -689,7 +696,8 @@
       "使用过重哑铃导致旋转卡顿、肩关节嘎吱作响",
       "动作拆成僵硬的「先开再推」，失去连贯流畅度"
     ],
-    "safetyTips": "重量比常规哑铃坐姿推举轻 15%–25%，若旋转过程中肩峰有摩擦弹响请改为常规肩胛平面推举。"
+    "safetyTips": "重量比常规哑铃坐姿推举轻 15%–25%，若旋转过程中肩峰有摩擦弹响请改为常规肩胛平面推举。",
+    "image": "data/tutorial-images/ex_shoulders_arnold_press.webp"
   },
   "ex_shoulders_db_lateral_raise": {
     "exerciseId": "ex_shoulders_db_lateral_raise",
@@ -723,7 +731,8 @@
       "身体前后大幅晃动借腰部惯性甩起重量",
       "举得过高超过眼眉，前束张力减弱且肩袖受压"
     ],
-    "safetyTips": "由于卧推和过顶推举已大量刺激前束，本动作宜用轻重量适量补充，避免前束过度劳损。"
+    "safetyTips": "由于卧推和过顶推举已大量刺激前束，本动作宜用轻重量适量补充，避免前束过度劳损。",
+    "image": "data/tutorial-images/ex_shoulders_db_front_raise.webp"
   },
   "ex_shoulders_db_rear_fly": {
     "exerciseId": "ex_shoulders_db_rear_fly",
@@ -740,7 +749,8 @@
       "俯身角度太直，动作变成普通侧平举"
     ],
     "safetyTips": "若俯身时下背容易发酸，强烈建议趴在斜凳上做俯卧飞鸟，安全又专注。",
-    "videoKeyword": "哑铃俯身飞鸟 练肩后束 教学"
+    "videoKeyword": "哑铃俯身飞鸟 练肩后束 教学",
+    "image": "data/tutorial-images/ex_shoulders_db_rear_fly.webp"
   },
   "ex_shoulders_band_press": {
     "exerciseId": "ex_shoulders_band_press",
@@ -905,7 +915,8 @@
       "弯举时肘部大幅前移，变成普通坐姿弯举",
       "重量选得过大导致肩膀向前探离靠背，拉扯肩前侧"
     ],
-    "safetyTips": "处于极度拉伸位时关节杠杆较弱，务必比平时站姿弯举减轻 20%–30% 重量，防肩前侧二头肌长头肌腱拉伤。"
+    "safetyTips": "处于极度拉伸位时关节杠杆较弱，务必比平时站姿弯举减轻 20%–30% 重量，防肩前侧二头肌长头肌腱拉伤。",
+    "image": "data/tutorial-images/ex_biceps_incline_db_curl.webp"
   },
   "ex_biceps_concentration_curl": {
     "exerciseId": "ex_biceps_concentration_curl",
@@ -921,7 +932,8 @@
       "用膝盖往里顶或扭转肩膀协助把哑铃抬起来",
       "把肘尖直接硌在大腿骨头上引起不适（应抵在肘上方三头肌软组织处）"
     ],
-    "safetyTips": "选择能标准做满 12–15 次的轻中重量，两侧交替做满相同组数与次数。"
+    "safetyTips": "选择能标准做满 12–15 次的轻中重量，两侧交替做满相同组数与次数。",
+    "image": "data/tutorial-images/ex_biceps_concentration_curl.webp"
   },
   "ex_biceps_band_curl": {
     "exerciseId": "ex_biceps_band_curl",
@@ -953,7 +965,8 @@
       "蹬腿甩身借惯性上冲",
       "只下放一半就急着拉下一次，或底端完全耸肩松垮挂在关节上"
     ],
-    "safetyTips": "若反握时手腕或肘内侧有紧绷感，可改用对握（掌心相对）引体把手减轻前臂扭转压力。"
+    "safetyTips": "若反握时手腕或肘内侧有紧绷感，可改用对握（掌心相对）引体把手减轻前臂扭转压力。",
+    "image": "data/tutorial-images/ex_biceps_chinup.webp"
   },
   "ex_triceps_cable_pushdown": {
     "exerciseId": "ex_triceps_cable_pushdown",
@@ -1052,7 +1065,8 @@
       "拿太重哑铃导致大臂掉下来、靠前后疯狂甩动手臂借惯性",
       "伸肘未伸直就急着放下，错失唯一高阻力区间"
     ],
-    "safetyTips": "只需极轻重量即可获得强烈酸胀感，切勿追求大重量导致耸肩扭腰。"
+    "safetyTips": "只需极轻重量即可获得强烈酸胀感，切勿追求大重量导致耸肩扭腰。",
+    "image": "data/tutorial-images/ex_triceps_db_kickback.webp"
   },
   "ex_triceps_band_pushdown": {
     "exerciseId": "ex_triceps_band_pushdown",
@@ -1068,7 +1082,8 @@
       "双肘离开体侧前后晃动借肩背发力",
       "手腕折弯向下压，小臂先疲劳"
     ],
-    "safetyTips": "确认弹力带绕杠稳固不滑移，手腕全程保持平直中立。"
+    "safetyTips": "确认弹力带绕杠稳固不滑移，手腕全程保持平直中立。",
+    "image": "data/tutorial-images/ex_triceps_band_pushdown.webp"
   },
   "ex_triceps_diamond_pushup": {
     "exerciseId": "ex_triceps_diamond_pushup",
@@ -1149,7 +1164,8 @@
       "节奏太快像抖手腕一样缺乏全程张力控制",
       "重量太重导致根本无法达到顶峰屈腕角度"
     ],
-    "safetyTips": "建议屈腕与伸腕均衡安排，避免前臂前后侧肌力失衡引发腕肘不适。"
+    "safetyTips": "建议屈腕与伸腕均衡安排，避免前臂前后侧肌力失衡引发腕肘不适。",
+    "image": "data/tutorial-images/ex_forearms_db_wrist_curl.webp"
   },
   "ex_forearms_farmers_walk": {
     "exerciseId": "ex_forearms_farmers_walk",
@@ -1298,7 +1314,8 @@
       "严重弓背驼腰旋转，给腰椎间盘施加扭转剪切风险",
       "为了追求快频只摆手臂而肩膀几乎没动"
     ],
-    "safetyTips": "腰椎间盘突出史者慎做负重脊柱扭转，建议改用「弹力带抗旋转推举（帕洛夫推举）」更安全高效。"
+    "safetyTips": "腰椎间盘突出史者慎做负重脊柱扭转，建议改用「弹力带抗旋转推举（帕洛夫推举）」更安全高效。",
+    "image": "data/tutorial-images/ex_core_russian_twist.webp"
   },
   "ex_core_mountain_climber": {
     "exerciseId": "ex_core_mountain_climber",
@@ -1381,7 +1398,8 @@
       "只做小幅度屈膝抬到大腿水平，骨盆毫无卷动",
       "下放时双脚猛往后甩导致全身晃成钟摆"
     ],
-    "safetyTips": "健身房有罗马椅/靠背悬垂架时背靠垫板能彻底消除晃动，极其适合新手精准孤立下腹。"
+    "safetyTips": "健身房有罗马椅/靠背悬垂架时背靠垫板能彻底消除晃动，极其适合新手精准孤立下腹。",
+    "image": "data/tutorial-images/ex_core_hanging_knee_raise.webp"
   },
   "ex_core_cable_crunch": {
     "exerciseId": "ex_core_cable_crunch",
@@ -1496,7 +1514,8 @@
       "顶峰过度挺肚子顶腰椎，腰酸而臀部发力感弱",
       "放哑铃太靠肚子压迫内脏，或下放失控砸屁股"
     ],
-    "safetyTips": "大重量哑铃横放髋部时务必加折毛巾/软垫保护耻骨与髂骨，起身放铃先将哑铃滚落体侧再坐起。"
+    "safetyTips": "大重量哑铃横放髋部时务必加折毛巾/软垫保护耻骨与髂骨，起身放铃先将哑铃滚落体侧再坐起。",
+    "image": "data/tutorial-images/ex_glutes_db_hip_thrust.webp"
   },
   "ex_glutes_db_sumo_squat": {
     "exerciseId": "ex_glutes_db_sumo_squat",
@@ -1729,7 +1748,8 @@
       "两脚迈在同一直线上导致左右摇晃、前膝内扣",
       "后膝重重砸向硬地板，或上身大幅前趴驼背"
     ],
-    "safetyTips": "空间有限时可做「原地向后撤步箭步蹲」，对膝关节前侧冲击更小且更易控制平衡。"
+    "safetyTips": "空间有限时可做「原地向后撤步箭步蹲」，对膝关节前侧冲击更小且更易控制平衡。",
+    "image": "data/tutorial-images/ex_quads_db_lunge.webp"
   },
   "ex_quads_db_stepup": {
     "exerciseId": "ex_quads_db_stepup",
@@ -1745,7 +1765,8 @@
       "靠下方后脚用力猛蹬跳上台阶，上方腿几乎白练",
       "下降时自由落体砸地，白白丢掉离心刺激且震伤膝踝"
     ],
-    "safetyTips": "确认台阶或跳箱极其稳固防滑，台阶高度不宜超过膝盖高度以防下背代偿圆腰。"
+    "safetyTips": "确认台阶或跳箱极其稳固防滑，台阶高度不宜超过膝盖高度以防下背代偿圆腰。",
+    "image": "data/tutorial-images/ex_quads_db_stepup.webp"
   },
   "ex_quads_bw_squat": {
     "exerciseId": "ex_quads_bw_squat",
@@ -1892,7 +1913,8 @@
       "哑铃飘在身体前方半尺外，全部重量拉扯下背腰椎",
       "含胸驼背低头看脚，脊柱失去中立"
     ],
-    "safetyTips": "保持视线随躯干角度自然下移（下放时看斜前方 2 米地面），不要强行抬头看镜子折颈椎。"
+    "safetyTips": "保持视线随躯干角度自然下移（下放时看斜前方 2 米地面），不要强行抬头看镜子折颈椎。",
+    "image": "data/tutorial-images/ex_hamstrings_db_rdl.webp"
   },
   "ex_hamstrings_single_db_rdl": {
     "exerciseId": "ex_hamstrings_single_db_rdl",
@@ -1908,7 +1930,8 @@
       "俯身时悬空侧胯部向天花板翻开（开髋旋转），支撑侧臀腿张力散失",
       "平衡摇晃严重导致根本无法专注发力"
     ],
-    "safetyTips": "若单腿悬空太晃，果断改用「B-Stance 错脚支撑版（后脚脚尖轻点地面仅占 10% 体重）」或空手轻扶栏杆，发力感立增数倍！"
+    "safetyTips": "若单腿悬空太晃，果断改用「B-Stance 错脚支撑版（后脚脚尖轻点地面仅占 10% 体重）」或空手轻扶栏杆，发力感立增数倍！",
+    "image": "data/tutorial-images/ex_hamstrings_single_db_rdl.webp"
   },
   "ex_hamstrings_band_curl": {
     "exerciseId": "ex_hamstrings_band_curl",
@@ -2021,7 +2044,8 @@
       "扶墙手用力往上拉借手臂力量带起身体",
       "脚踝外翻歪斜踮脚"
     ],
-    "safetyTips": "台阶或杠铃片必须防滑稳固不翻翘，发力重心始终落在支撑脚大脚趾球正下方。"
+    "safetyTips": "台阶或杠铃片必须防滑稳固不翻翘，发力重心始终落在支撑脚大脚趾球正下方。",
+    "image": "data/tutorial-images/ex_calves_db_single.webp"
   },
   "ex_calves_bw_raise": {
     "exerciseId": "ex_calves_bw_raise",
