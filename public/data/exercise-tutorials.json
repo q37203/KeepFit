@@ -473,7 +473,8 @@
       "垂直往腋下硬提，导致二头肌与斜方肌上束代偿",
       "下背塌腰或圆背，支撑手耸肩缩脖"
     ],
-    "safetyTips": "双侧动作次数与重量保持一致，优先从较弱一侧开始练，可有效纠正左右背肌不对称。"
+    "safetyTips": "双侧动作次数与重量保持一致，优先从较弱一侧开始练，可有效纠正左右背肌不对称。",
+    "image": "data/tutorial-images/ex_back_one_arm_db_row.webp"
   },
   "ex_back_bent_db_row": {
     "exerciseId": "ex_back_bent_db_row",
@@ -637,7 +638,8 @@
       "重量太大导致身体向后倒躺借体重硬拉",
       "肘部高于手腕且内旋拉向胸口，失去肩外旋护肩收益"
     ],
-    "safetyTips": "切勿贪重，轻中重量配合清晰的外旋顶峰停顿效果远胜盲目大重量。"
+    "safetyTips": "切勿贪重，轻中重量配合清晰的外旋顶峰停顿效果远胜盲目大重量。",
+    "image": "data/tutorial-images/ex_shoulders_cable_facepull.webp"
   },
   "ex_shoulders_reverse_pec_deck": {
     "exerciseId": "ex_shoulders_reverse_pec_deck",
@@ -1032,7 +1034,8 @@
       "下背反弓挺肚子代偿肩部活动度不足",
       "双肘向两侧越张越宽，压迫肘关节"
     ],
-    "safetyTips": "务必检查组合哑铃螺母拧紧防铁片滑落！若双手托重铃肩部吃紧，可改做单臂哑铃颈后臂屈伸更灵活护肩。"
+    "safetyTips": "务必检查组合哑铃螺母拧紧防铁片滑落！若双手托重铃肩部吃紧，可改做单臂哑铃颈后臂屈伸更灵活护肩。",
+    "image": "data/tutorial-images/ex_triceps_db_overhead.webp"
   },
   "ex_triceps_db_kickback": {
     "exerciseId": "ex_triceps_db_kickback",
@@ -1080,7 +1083,8 @@
       "手撑得太靠前（靠近脸下方），导致肘关节剪切力过大",
       "下放时塌腰撅臀或双肘向正两侧猛撇"
     ],
-    "safetyTips": "难度显著高于标准俯卧撑，初期可从跪姿钻石俯卧撑开始循序渐进，保护肘腕关节。"
+    "safetyTips": "难度显著高于标准俯卧撑，初期可从跪姿钻石俯卧撑开始循序渐进，保护肘腕关节。",
+    "image": "data/tutorial-images/ex_triceps_diamond_pushup.webp"
   },
   "ex_triceps_bench_dip": {
     "exerciseId": "ex_triceps_bench_dip",
@@ -1160,7 +1164,8 @@
       "圆背含胸低头走路，重心前倒",
       "左右大幅晃肩像企鹅摇摆，或走完直接弯腰乱扔重哑铃"
     ],
-    "safetyTips": "提前清理行走通道障碍物；取放重哑铃务必屈膝挺背，单边持铃（行李箱行走）还能强化单侧核心抗侧屈。"
+    "safetyTips": "提前清理行走通道障碍物；取放重哑铃务必屈膝挺背，单边持铃（行李箱行走）还能强化单侧核心抗侧屈。",
+    "image": "data/tutorial-images/ex_forearms_farmers_walk.webp"
   },
   "ex_forearms_dead_hang": {
     "exerciseId": "ex_forearms_dead_hang",
@@ -1176,7 +1181,8 @@
       "刚上来就猛跳抓杠或单手猛荡，拉扯肩袖",
       "手滑时硬撑到突然脱手摔落"
     ],
-    "safetyTips": "单杠过高时下方放稳踏步箱上下；肩袖撕裂恢复期先采用主动微沉肩悬垂，不要完全松垮挂在韧带上。"
+    "safetyTips": "单杠过高时下方放稳踏步箱上下；肩袖撕裂恢复期先采用主动微沉肩悬垂，不要完全松垮挂在韧带上。",
+    "image": "data/tutorial-images/ex_forearms_dead_hang.webp"
   },
   "ex_forearms_band_wrist": {
     "exerciseId": "ex_forearms_band_wrist",
@@ -1209,7 +1215,8 @@
       "臀部高高撅起呈帐篷状，腹肌几乎处于摸鱼状态",
       "抬头看前方计时器或耸肩缩脖"
     ],
-    "safetyTips": "平板支撑看质量不看死撑几分钟，能标准保持 60 秒后应通过负重、单脚抬离或健腹轮进阶。"
+    "safetyTips": "平板支撑看质量不看死撑几分钟，能标准保持 60 秒后应通过负重、单脚抬离或健腹轮进阶。",
+    "image": "data/tutorial-images/ex_core_plank.webp"
   },
   "ex_core_side_plank": {
     "exerciseId": "ex_core_side_plank",
@@ -1241,7 +1248,8 @@
       "双手抱在脑后拼命往前掰脖子，颈椎酸痛而腹肌无感",
       "借助惯性猛甩起身，下背离地变成髂腰肌主导的传统仰卧起坐"
     ],
-    "safetyTips": "颈椎易酸者可将舌尖轻抵上颚、双手沿大腿前侧向上滑动摸膝盖，既护颈又能精准找到卷腹幅度。"
+    "safetyTips": "颈椎易酸者可将舌尖轻抵上颚、双手沿大腿前侧向上滑动摸膝盖，既护颈又能精准找到卷腹幅度。",
+    "image": "data/tutorial-images/ex_core_crunch.webp"
   },
   "ex_core_bicycle_crunch": {
     "exerciseId": "ex_core_bicycle_crunch",
@@ -1354,7 +1362,8 @@
       "借助身体前后大幅甩荡的惯性把腿甩上去",
       "握力提前力竭掉杠（可使用助力带或臂带悬垂架解决）"
     ],
-    "safetyTips": "握力跟不上时大胆使用助力带把精力留给腹肌；若直腿无法控制不晃，先退阶做悬垂屈膝提腿。"
+    "safetyTips": "握力跟不上时大胆使用助力带把精力留给腹肌；若直腿无法控制不晃，先退阶做悬垂屈膝提腿。",
+    "image": "data/tutorial-images/ex_core_hanging_leg_raise.webp"
   },
   "ex_core_hanging_knee_raise": {
     "exerciseId": "ex_core_hanging_knee_raise",
