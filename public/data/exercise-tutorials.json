@@ -32,7 +32,8 @@
       "落点太靠近腹部，导致肘关节过度后移、肩前侧拉扯不适",
       "手腕过度后仰折腕，重量压在腕掌韧带上"
     ],
-    "safetyTips": "上斜卧推重量通常比平板轻 15%–25%，避免盲目照搬平板重量；保持拳眼朝上、手腕中立位。"
+    "safetyTips": "上斜卧推重量通常比平板轻 15%–25%，避免盲目照搬平板重量；保持拳眼朝上、手腕中立位。",
+    "image": "data/tutorial-images/ex_chest_incline_barbell_bench.webp"
   },
   "ex_chest_decline_barbell_bench": {
     "exerciseId": "ex_chest_decline_barbell_bench",
@@ -48,7 +49,8 @@
       "出杠后重心偏头侧，杠铃轨迹朝脖子方向下放带来风险",
       "组间起身过猛导致体位性头晕"
     ],
-    "safetyTips": "高血压或头晕倾向者慎做下斜动作；由于出杠角度较别扭，大重量必须有人保护或改用史密斯机/哑铃。"
+    "safetyTips": "高血压或头晕倾向者慎做下斜动作；由于出杠角度较别扭，大重量必须有人保护或改用史密斯机/哑铃。",
+    "image": "data/tutorial-images/ex_chest_decline_barbell_bench.webp"
   },
   "ex_chest_machine_press": {
     "exerciseId": "ex_chest_machine_press",
@@ -65,7 +67,8 @@
       "推到顶峰时肘关节完全锁死且肩膀前伸离开靠垫",
       "回放太快让配重片猛烈撞击"
     ],
-    "safetyTips": "固定器械非常适合新手安全力竭，但仍需把起始行程插销调在舒适位置，避免在肩过度后伸位启动。"
+    "safetyTips": "固定器械非常适合新手安全力竭，但仍需把起始行程插销调在舒适位置，避免在肩过度后伸位启动。",
+    "image": "data/tutorial-images/ex_chest_machine_press.webp"
   },
   "ex_chest_pec_deck": {
     "exerciseId": "ex_chest_pec_deck",
@@ -82,7 +85,8 @@
       "打开幅度过大超过身体平面太多，拉伤肩袖与胸大肌止点",
       "肘部弯曲角度随动作大幅变化，把夹胸做成推胸"
     ],
-    "safetyTips": "属于单关节孤立动作，宜用中小重量高次数（12–15 次）追求泵感，切勿追求极限大重量伤肩。"
+    "safetyTips": "属于单关节孤立动作，宜用中小重量高次数（12–15 次）追求泵感，切勿追求极限大重量伤肩。",
+    "image": "data/tutorial-images/ex_chest_pec_deck.webp"
   },
   "ex_chest_cable_fly": {
     "exerciseId": "ex_chest_cable_fly",
@@ -364,7 +368,8 @@
       "使用超大直径杠铃片限制顶部行程，导致动作幅度缩水",
       "俯身角度越来越直、用腰猛甩重量"
     ],
-    "safetyTips": "优先选用 10kg 或 15kg 较小直径杠铃片以获得完整拉程；若腰部不适优先选带胸垫的 T 杠器械。"
+    "safetyTips": "优先选用 10kg 或 15kg 较小直径杠铃片以获得完整拉程；若腰部不适优先选带胸垫的 T 杠器械。",
+    "image": "data/tutorial-images/ex_back_tbar_row.webp"
   },
   "ex_back_straight_arm_pulldown": {
     "exerciseId": "ex_back_straight_arm_pulldown",
@@ -380,7 +385,8 @@
       "重量过重导致屈肘下压，变成三头肌绳索下压",
       "向下压时顺势含胸驼背或大幅压低上半身借力"
     ],
-    "safetyTips": "选用轻中重量找背阔肌孤立收缩感，极适合放在练背第一动作预激活或最后收尾。"
+    "safetyTips": "选用轻中重量找背阔肌孤立收缩感，极适合放在练背第一动作预激活或最后收尾。",
+    "image": "data/tutorial-images/ex_back_straight_arm_pulldown.webp"
   },
   "ex_back_deadlift": {
     "exerciseId": "ex_back_deadlift",
@@ -414,7 +420,8 @@
       "完全依赖膝盖向下猛蹬踏板借反弹拉起",
       "伸头踮下巴勉强过杆，背部反而含胸没夹紧"
     ],
-    "safetyTips": "上下器械时务必单脚先后慢上慢下，确认辅助踏板缓慢回位后再松脚，防止踏板高速弹起撞击。"
+    "safetyTips": "上下器械时务必单脚先后慢上慢下，确认辅助踏板缓慢回位后再松脚，防止踏板高速弹起撞击。",
+    "image": "data/tutorial-images/ex_back_assisted_pullup.webp"
   },
   "ex_back_pullup": {
     "exerciseId": "ex_back_pullup",
@@ -623,7 +630,8 @@
       "座椅调得过低导致起始位肩部被过度压低拉扯",
       "顶峰耸肩锁肘，或底端完全卸力砸配重片"
     ],
-    "safetyTips": "若器械提供对握把手，肩前侧易不适者优先选对握，能显著增大肩峰下空间。"
+    "safetyTips": "若器械提供对握把手，肩前侧易不适者优先选对握，能显著增大肩峰下空间。",
+    "image": "data/tutorial-images/ex_shoulders_machine_press.webp"
   },
   "ex_shoulders_cable_lateral": {
     "exerciseId": "ex_shoulders_cable_lateral",
@@ -639,7 +647,8 @@
       "抬得过高超过肩部水平，斜方肌上束接管发力",
       "借躯干向另一侧猛甩来带起过重配重"
     ],
-    "safetyTips": "单关节孤立小肌群动作，选用轻重量做 12–18 次，手腕保持自然平直不要翘腕。"
+    "safetyTips": "单关节孤立小肌群动作，选用轻重量做 12–18 次，手腕保持自然平直不要翘腕。",
+    "image": "data/tutorial-images/ex_shoulders_cable_lateral.webp"
   },
   "ex_shoulders_cable_facepull": {
     "exerciseId": "ex_shoulders_cable_facepull",
@@ -672,7 +681,8 @@
       "用力向后猛夹肩胛骨，把练后束做成练中背斜方肌",
       "耸肩贴耳、胸部离开靠垫向后仰借力"
     ],
-    "safetyTips": "后束力量较小，使用轻中重量高频控制，避免肘部完全锁死承受剪力。"
+    "safetyTips": "后束力量较小，使用轻中重量高频控制，避免肘部完全锁死承受剪力。",
+    "image": "data/tutorial-images/ex_shoulders_reverse_pec_deck.webp"
   },
   "ex_shoulders_db_seated_press": {
     "exerciseId": "ex_shoulders_db_seated_press",
@@ -862,7 +872,8 @@
       "底端猛然放到底完全锁死肘关节，给肱二头肌远端肌腱带来极大拉伤风险",
       "臀部翘离座椅向前耸肩借力"
     ],
-    "safetyTips": "牧师凳底端张力极大，切忌使用极限大重量猛砸底端，底端务必留 5°–10° 微屈并用慢离心控制。"
+    "safetyTips": "牧师凳底端张力极大，切忌使用极限大重量猛砸底端，底端务必留 5°–10° 微屈并用慢离心控制。",
+    "image": "data/tutorial-images/ex_biceps_preacher_curl.webp"
   },
   "ex_biceps_cable_curl": {
     "exerciseId": "ex_biceps_cable_curl",
@@ -878,7 +889,8 @@
       "弯举时身体后仰借体重把绳索往后扯",
       "双肘向后撤或大幅前移破坏孤立张力"
     ],
-    "safetyTips": "动作结束时控制放回配重片，勿直接松手让把手回弹。"
+    "safetyTips": "动作结束时控制放回配重片，勿直接松手让把手回弹。",
+    "image": "data/tutorial-images/ex_biceps_cable_curl.webp"
   },
   "ex_biceps_db_curl": {
     "exerciseId": "ex_biceps_db_curl",
@@ -1014,7 +1026,8 @@
       "双肘向两侧大幅外展，压力转移到肘关节内侧韧带",
       "核心松懈导致弓步时下背大幅反弓"
     ],
-    "safetyTips": "出位和收位时先转身面对器械把绳索拉到胸前再转体，切勿在过顶扭转姿强行拉出大重量伤肩。"
+    "safetyTips": "出位和收位时先转身面对器械把绳索拉到胸前再转体，切勿在过顶扭转姿强行拉出大重量伤肩。",
+    "image": "data/tutorial-images/ex_triceps_cable_overhead.webp"
   },
   "ex_triceps_skullcrusher": {
     "exerciseId": "ex_triceps_skullcrusher",
@@ -1030,7 +1043,8 @@
       "肘关节向两侧猛张，导致肘鹰嘴处酸痛不适",
       "下放失控速度过快，存在磕碰额头风险"
     ],
-    "safetyTips": "强烈推荐用 EZ 曲杆而非直杆护腕；肘关节有旧伤者务必先做 2 组轻重量绳索下压充分润滑肘部再练本动作。"
+    "safetyTips": "强烈推荐用 EZ 曲杆而非直杆护腕；肘关节有旧伤者务必先做 2 组轻重量绳索下压充分润滑肘部再练本动作。",
+    "image": "data/tutorial-images/ex_triceps_skullcrusher.webp"
   },
   "ex_triceps_close_bench": {
     "exerciseId": "ex_triceps_close_bench",
@@ -1046,7 +1060,8 @@
       "两手距离窄到并拢导致手腕严重尺偏疼痛、杠铃失衡",
       "下放时双肘依然外展 60°，变成普通卧推练胸"
     ],
-    "safetyTips": "大重量务必使用安全护杠，手腕保持中立拳眼朝天。"
+    "safetyTips": "大重量务必使用安全护杠，手腕保持中立拳眼朝天。",
+    "image": "data/tutorial-images/ex_triceps_close_bench.webp"
   },
   "ex_triceps_db_overhead": {
     "exerciseId": "ex_triceps_db_overhead",
@@ -1147,7 +1162,8 @@
       "重量过重导致前臂抬离大腿、动作幅度变得极小",
       "下放太猛拉伤腕屈肌腱"
     ],
-    "safetyTips": "手腕结构精细，一律用中小重量做 15–20 次高控制组，若有腕部刺痛立刻减重或改用哑铃单侧微调角度。"
+    "safetyTips": "手腕结构精细，一律用中小重量做 15–20 次高控制组，若有腕部刺痛立刻减重或改用哑铃单侧微调角度。",
+    "image": "data/tutorial-images/ex_forearms_barbell_wrist_curl.webp"
   },
   "ex_forearms_reverse_curl": {
     "exerciseId": "ex_forearms_reverse_curl",
@@ -1368,7 +1384,8 @@
       "手脚伸展时腰部拱起离地，彻底丧失深层核心稳定意义",
       "节奏太快、同侧手脚顺拐或屏住呼吸做"
     ],
-    "safetyTips": "极度护腰，几乎适合所有人群包括腰部易酸者；若伸直腿时下背易起浮，可先做「仅单脚屈膝点地」降阶版。"
+    "safetyTips": "极度护腰，几乎适合所有人群包括腰部易酸者；若伸直腿时下背易起浮，可先做「仅单脚屈膝点地」降阶版。",
+    "image": "data/tutorial-images/ex_core_dead_bug.webp"
   },
   "ex_core_ab_wheel": {
     "exerciseId": "ex_core_ab_wheel",
@@ -1435,7 +1452,8 @@
       "背部全程挺直只弯髋关节磕头，变成屈髋肌与背阔肌拉绳",
       "双手拉着麻绳来回上下移动借手臂力量，或重量太大把人直接往上吊起来"
     ],
-    "safetyTips": "双手牢牢「焊」在太阳穴旁不松动，膝下垫瑜伽垫保护髌骨；选用中等重量每组做 12–20 次感受腹肌抽筋般挤压。"
+    "safetyTips": "双手牢牢「焊」在太阳穴旁不松动，膝下垫瑜伽垫保护髌骨；选用中等重量每组做 12–20 次感受腹肌抽筋般挤压。",
+    "image": "data/tutorial-images/ex_core_cable_crunch.webp"
   },
   "ex_core_pallof_press": {
     "exerciseId": "ex_core_pallof_press",
@@ -1504,7 +1522,8 @@
       "重量过重导致身体大幅前后晃动猛冲借力",
       "回放太快让配重片咣当撞击"
     ],
-    "safetyTips": "中轻重量做 15–20 次高泵感组效果极佳，能有效强化臀中肌并改善深蹲时的膝内扣问题。"
+    "safetyTips": "中轻重量做 15–20 次高泵感组效果极佳，能有效强化臀中肌并改善深蹲时的膝内扣问题。",
+    "image": "data/tutorial-images/ex_glutes_hip_abduction.webp"
   },
   "ex_glutes_cable_kickback": {
     "exerciseId": "ex_glutes_cable_kickback",
@@ -1520,7 +1539,8 @@
       "踢得过高导致下背部反复反弓折腰，腰比屁股还酸",
       "骨盆向发力侧大幅翻开旋转借力"
     ],
-    "safetyTips": "支撑脚可站在一块 2–3cm 杠铃片上微垫高，避免摆动腿收回时脚尖蹭地，确保踝带绑紧在脚踝上方。"
+    "safetyTips": "支撑脚可站在一块 2–3cm 杠铃片上微垫高，避免摆动腿收回时脚尖蹭地，确保踝带绑紧在脚踝上方。",
+    "image": "data/tutorial-images/ex_glutes_cable_kickback.webp"
   },
   "ex_glutes_db_hip_thrust": {
     "exerciseId": "ex_glutes_db_hip_thrust",
@@ -1673,7 +1693,8 @@
       "下蹲到底时双肘下垂含胸圆背，导致杠铃滑脱前倾",
       "手腕柔韧性不足时硬用全掌死掰杠铃导致腕部剧痛（只需 2–3 根指尖轻扶稳住即可，重量在肩膀上）"
     ],
-    "safetyTips": "前蹲重量通常为颈后深蹲的 70%–80%；如清洁握手腕吃紧，改用交叉臂握法或挂两条助力带拉握即可完美解决。"
+    "safetyTips": "前蹲重量通常为颈后深蹲的 70%–80%；如清洁握手腕吃紧，改用交叉臂握法或挂两条助力带拉握即可完美解决。",
+    "image": "data/tutorial-images/ex_quads_front_squat.webp"
   },
   "ex_quads_leg_press": {
     "exerciseId": "ex_quads_leg_press",
@@ -1707,7 +1728,8 @@
       "脚踩得太靠下导致下蹲一半脚后跟就翘起，膝前侧剧烈受压",
       "顶峰膝关节锁死或下放过快借底端猛弹"
     ],
-    "safetyTips": "脚踝活动度受限时可将双脚稍微上移几厘米或穿带跟举重鞋，确保全脚掌死死踩实踏板。"
+    "safetyTips": "脚踝活动度受限时可将双脚稍微上移几厘米或穿带跟举重鞋，确保全脚掌死死踩实踏板。",
+    "image": "data/tutorial-images/ex_quads_hack_squat.webp"
   },
   "ex_quads_leg_extension": {
     "exerciseId": "ex_quads_leg_extension",
@@ -1723,7 +1745,8 @@
       "重量过重导致暴力猛踢甩起配重，瞬间冲击髌腱与前交叉韧带",
       "靠背太靠前或靠后导致膝盖与器械转轴错位摩擦疼痛"
     ],
-    "safetyTips": "选中小重量做 12–15 次慢速控制；膝前侧（髌骨软化）急性疼痛期可缩小伸膝顶部最后 15° 角度或暂停改用靠墙静蹲。"
+    "safetyTips": "选中小重量做 12–15 次慢速控制；膝前侧（髌骨软化）急性疼痛期可缩小伸膝顶部最后 15° 角度或暂停改用靠墙静蹲。",
+    "image": "data/tutorial-images/ex_quads_leg_extension.webp"
   },
   "ex_quads_goblet_squat": {
     "exerciseId": "ex_quads_goblet_squat",
@@ -1928,7 +1951,8 @@
       "大腿压垫没压紧导致发力时臀部离座滑动",
       "动作太快靠底端反弹借力"
     ],
-    "safetyTips": "务必先锁紧大腿上方压垫并调准滚筒起始高度，让膝盖在舒适拉伸位启动。"
+    "safetyTips": "务必先锁紧大腿上方压垫并调准滚筒起始高度，让膝盖在舒适拉伸位启动。",
+    "image": "data/tutorial-images/ex_hamstrings_seated_curl.webp"
   },
   "ex_hamstrings_db_rdl": {
     "exerciseId": "ex_hamstrings_db_rdl",
@@ -2012,7 +2036,8 @@
       "滑出或拉回瞬间腰部大幅反弓下塌",
       "前滑太快失控直接拍地上"
     ],
-    "safetyTips": "腘绳肌极易在这个动作抽筋，初期务必先做好热身、从每组 6–8 次起步，感受紧绷立刻停组拉伸。"
+    "safetyTips": "腘绳肌极易在这个动作抽筋，初期务必先做好热身、从每组 6–8 次起步，感受紧绷立刻停组拉伸。",
+    "image": "data/tutorial-images/ex_hamstrings_sliding_curl.webp"
   },
   "ex_calves_standing_machine": {
     "exerciseId": "ex_calves_standing_machine",
@@ -2045,7 +2070,8 @@
       "贪重只做极短半程上下抖动",
       "结束忘记挂回安全拨杆就松脚导致滚筒砸腿"
     ],
-    "safetyTips": "比目鱼肌以慢肌纤维为主，非常吃高次数（15–20 次）与底部慢停顿控制，务必确认安全杆挂实再起身。"
+    "safetyTips": "比目鱼肌以慢肌纤维为主，非常吃高次数（15–20 次）与底部慢停顿控制，务必确认安全杆挂实再起身。",
+    "image": "data/tutorial-images/ex_calves_seated_machine.webp"
   },
   "ex_calves_leg_press": {
     "exerciseId": "ex_calves_leg_press",
@@ -2061,7 +2087,8 @@
       "脚掌踩得太浅滑脱导致重踏板突然下坠砸伤膝踝",
       "膝盖完全伸直锁死承受巨大轴向压力"
     ],
-    "safetyTips": "安全第一：穿防滑鞋底将前脚掌（至少前三分之一脚掌）踩稳在踏板防滑纹上，切勿只搭脚趾尖且绝不锁膝！"
+    "safetyTips": "安全第一：穿防滑鞋底将前脚掌（至少前三分之一脚掌）踩稳在踏板防滑纹上，切勿只搭脚趾尖且绝不锁膝！",
+    "image": "data/tutorial-images/ex_calves_leg_press.webp"
   },
   "ex_calves_db_single": {
     "exerciseId": "ex_calves_db_single",
@@ -2129,7 +2156,8 @@
       "跑前零热身直接冲高速，或跑完立刻原地坐下不动",
       "低头看地、含胸耸肩、双手握拳过紧消耗多余体能"
     ],
-    "safetyTips": "选择缓震合脚的慢跑鞋，大体重或新手优先从「快走+慢跑交替」开始，遵循每周跑量增幅不超过 10% 原则。"
+    "safetyTips": "选择缓震合脚的慢跑鞋，大体重或新手优先从「快走+慢跑交替」开始，遵循每周跑量增幅不超过 10% 原则。",
+    "image": "data/tutorial-images/ex_cardio_outdoor_run.webp"
   },
   "ex_cardio_treadmill_run": {
     "exerciseId": "ex_cardio_treadmill_run",
@@ -2146,7 +2174,8 @@
       "速度调太快不得不紧抓扶手跑，破坏体态且极大虚高表显热量",
       "高速状态下突然按急停或直接跳到边条上导致失衡"
     ],
-    "safetyTips": "养成系安全夹习惯；下机前务必确认跑带已完全静止，初次使用先熟悉速度/坡度快捷键位置。"
+    "safetyTips": "养成系安全夹习惯；下机前务必确认跑带已完全静止，初次使用先熟悉速度/坡度快捷键位置。",
+    "image": "data/tutorial-images/ex_cardio_treadmill_run.webp"
   },
   "ex_cardio_brisk_walk": {
     "exerciseId": "ex_cardio_brisk_walk",
@@ -2163,7 +2192,8 @@
       "拖步蹭地、外八字或低头刷手机导致肩颈僵硬"
     ],
     "safetyTips": "极其适合大体重人群、关节恢复期及力量训练后的低压力燃脂，户外夜行注意穿着反光服饰与交通安全。",
-    "videoKeyword": "正确快走 健步走 燃脂教学"
+    "videoKeyword": "正确快走 健步走 燃脂教学",
+    "image": "data/tutorial-images/ex_cardio_brisk_walk.webp"
   },
   "ex_cardio_incline_walk": {
     "exerciseId": "ex_cardio_incline_walk",
@@ -2179,7 +2209,8 @@
       "双手紧抓前端扶手往后拉着走，热量消耗直接缩水近一半且姿势变形",
       "坡度太陡时弯腰撅屁股，导致下背部酸痛代偿"
     ],
-    "safetyTips": "小腿跟腱偏紧者起步坡度不要超过 8%，跑后务必充分拉伸小腿腓肠肌与比目鱼肌预防足底筋膜炎。"
+    "safetyTips": "小腿跟腱偏紧者起步坡度不要超过 8%，跑后务必充分拉伸小腿腓肠肌与比目鱼肌预防足底筋膜炎。",
+    "image": "data/tutorial-images/ex_cardio_incline_walk.webp"
   },
   "ex_cardio_spin_bike": {
     "exerciseId": "ex_cardio_spin_bike",
@@ -2196,7 +2227,8 @@
       "零阻力拼命快蹬导致踏板甩飞失控，极易拉伤膝盖",
       "站姿骑行时全身重量死压在手腕和车把上、耸肩弓背"
     ],
-    "safetyTips": "记住动感单车飞轮惯性大，想停下必须使用红色急停刹车按钮而非硬用脚顶住踏板；骑行中备好水与毛巾及时补液。"
+    "safetyTips": "记住动感单车飞轮惯性大，想停下必须使用红色急停刹车按钮而非硬用脚顶住踏板；骑行中备好水与毛巾及时补液。",
+    "image": "data/tutorial-images/ex_cardio_spin_bike.webp"
   },
   "ex_cardio_stationary_bike": {
     "exerciseId": "ex_cardio_stationary_bike",
@@ -2212,7 +2244,8 @@
       "阻力调太重硬憋着低踏频（<50 rpm）踩，大腿前侧和膝盖压力大",
       "一边玩手机一边极度弯腰驼背，颈椎与腰椎酸痛"
     ],
-    "safetyTips": "长时间坐骑若臀部不适可每 10 分钟短暂微起身减压，骑后拉伸股四头肌与髂腰肌。"
+    "safetyTips": "长时间坐骑若臀部不适可每 10 分钟短暂微起身减压，骑后拉伸股四头肌与髂腰肌。",
+    "image": "data/tutorial-images/ex_cardio_stationary_bike.webp"
   },
   "ex_cardio_outdoor_cycling": {
     "exerciseId": "ex_cardio_outdoor_cycling",
