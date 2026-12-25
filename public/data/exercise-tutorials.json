@@ -2261,7 +2261,8 @@
       "不戴头盔、骑行中单手玩手机或戴降噪耳机隔绝环境交通声",
       "一直用过重档位低踏频硬踩，极易引发髌骨软化疼痛"
     ],
-    "safetyTips": "严格遵守交通规则、夜骑必备前后高亮车灯；下坡提前点刹控速，切忌急捏前刹防翻车。"
+    "safetyTips": "严格遵守交通规则、夜骑必备前后高亮车灯；下坡提前点刹控速，切忌急捏前刹防翻车。",
+    "image": "data/tutorial-images/ex_cardio_outdoor_cycling.webp"
   },
   "ex_cardio_elliptical": {
     "exerciseId": "ex_cardio_elliptical",
@@ -2277,7 +2278,8 @@
       "全程踮着脚尖踩踏，导致小腿过早酸胀、脚掌发麻",
       "阻力调到 0 靠惯性空转快踩，或趴在扶手上偷懒"
     ],
-    "safetyTips": "几乎零关节冲击，是大体重或膝盖不适人群的绝佳有氧替代，下机前需等踏板完全停稳。"
+    "safetyTips": "几乎零关节冲击，是大体重或膝盖不适人群的绝佳有氧替代，下机前需等踏板完全停稳。",
+    "image": "data/tutorial-images/ex_cardio_elliptical.webp"
   },
   "ex_cardio_rowing": {
     "exerciseId": "ex_cardio_rowing",
@@ -2312,7 +2314,8 @@
       "双臂大开抡大风车甩绳，肩膀很快酸痛",
       "在坚硬水泥地光脚或穿硬底板鞋跳绳"
     ],
-    "safetyTips": "强烈建议在塑胶跑道、木地板或专业减震跳绳垫上穿缓震跑鞋跳绳；BMI 偏高或膝踝疼痛者暂缓选用。"
+    "safetyTips": "强烈建议在塑胶跑道、木地板或专业减震跳绳垫上穿缓震跑鞋跳绳；BMI 偏高或膝踝疼痛者暂缓选用。",
+    "image": "data/tutorial-images/ex_cardio_jump_rope.webp"
   },
   "ex_cardio_swimming": {
     "exerciseId": "ex_cardio_swimming",
@@ -2330,7 +2333,8 @@
       "蛙泳手脚同时乱划乱蹬，推进力互相抵消"
     ],
     "safetyTips": "切忌空腹或过饱下水、不要独自游野泳；若水中发生小腿抽筋保持冷静仰漂并缓慢勾脚尖伸直膝盖求助。",
-    "videoKeyword": "自由泳 蛙泳 换气划水 教学"
+    "videoKeyword": "自由泳 蛙泳 换气划水 教学",
+    "image": "data/tutorial-images/ex_cardio_swimming.webp"
   },
   "ex_cardio_stair_climb": {
     "exerciseId": "ex_cardio_stair_climb",
@@ -2347,7 +2351,8 @@
       "膝盖内扣迈步，或下楼猛跑下台阶震伤半月板与髌骨"
     ],
     "safetyTips": "膝关节已有疼痛或髌骨软化者慎做高强度爬楼；爬楼后重点拉伸臀肌、股四头肌与小腿。",
-    "videoKeyword": "楼梯机 爬楼梯 正确姿势 教学"
+    "videoKeyword": "楼梯机 爬楼梯 正确姿势 教学",
+    "image": "data/tutorial-images/ex_cardio_stair_climb.webp"
   },
   "ex_cardio_hiit": {
     "exerciseId": "ex_cardio_hiit",
@@ -2364,7 +2369,8 @@
       "疲劳后落地不屈膝缓冲、核心塌腰硬扛"
     ],
     "safetyTips": "每周安排 1–3 次即可，避免连续两天高强度 HIIT 导致过度疲劳；心血管基础病、严重超重或新手请从低冲击无跳跃 HIIT 起步。",
-    "videoKeyword": "HIIT 高强度间歇 燃脂跟练 教学"
+    "videoKeyword": "HIIT 高强度间歇 燃脂跟练 教学",
+    "image": "data/tutorial-images/ex_cardio_hiit.webp"
   },
   "ex_cardio_burpee": {
     "exerciseId": "ex_cardio_burpee",
@@ -2397,7 +2403,8 @@
       "落地双腿僵直用脚跟砸地，产生巨大地面反作用力",
       "举臂时用力耸肩缩脖、膝盖内扣落地"
     ],
-    "safetyTips": "膝踝不适或居家怕扰民时，可改为「无跳跃侧点步开合」动作，同样能有效拉升心率。"
+    "safetyTips": "膝踝不适或居家怕扰民时，可改为「无跳跃侧点步开合」动作，同样能有效拉升心率。",
+    "image": "data/tutorial-images/ex_cardio_jumping_jack.webp"
   },
   "ex_cardio_hiking": {
     "exerciseId": "ex_cardio_hiking",
@@ -2414,7 +2421,8 @@
       "穿平底滑面休闲鞋走湿滑碎石坡，且水分补给严重不足"
     ],
     "safetyTips": "提前查询天气与路线难度、结伴同行并带好防晒/急救用品，天黑前留足下撤安全时间。",
-    "videoKeyword": "户外徒步 爬山 正确发力 护膝教学"
+    "videoKeyword": "户外徒步 爬山 正确发力 护膝教学",
+    "image": "data/tutorial-images/ex_cardio_hiking.webp"
   },
   "ex_cardio_aerobics": {
     "exerciseId": "ex_cardio_aerobics",
