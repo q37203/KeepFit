@@ -1179,7 +1179,8 @@
       "手腕向下塌腕或大幅甩腰借力",
       "使用常规二头弯举重量硬拉，导致肘外侧网球肘样酸痛"
     ],
-    "safetyTips": "重量约为常规杠铃弯举的 50%–65%，若肘外侧不适可减少重量并改为锤式弯举过渡。"
+    "safetyTips": "重量约为常规杠铃弯举的 50%–65%，若肘外侧不适可减少重量并改为锤式弯举过渡。",
+    "image": "data/tutorial-images/ex_forearms_reverse_curl.webp"
   },
   "ex_forearms_db_wrist_curl": {
     "exerciseId": "ex_forearms_db_wrist_curl",
@@ -2439,7 +2440,8 @@
       "膝盖内扣硬拧转身，导致半月板扭伤"
     ],
     "safetyTips": "转向或侧移时注意前脚掌配合顺势转动，不要让脚死踩地面只硬拧膝盖；跟不上高冲击动作时随时降级为踏步版。",
-    "videoKeyword": "居家燃脂健身操 尊巴 有氧教学"
+    "videoKeyword": "居家燃脂健身操 尊巴 有氧教学",
+    "image": "data/tutorial-images/ex_cardio_aerobics.webp"
   },
   "ex_cardio_boxing": {
     "exerciseId": "ex_cardio_boxing",
@@ -2457,7 +2459,8 @@
       "打沙袋不缠护手绷带导致手腕折伤或指关节擦破"
     ],
     "safetyTips": "空击时出拳至 9 成伸直留微屈缓冲保护肘关节；击打沙袋务必佩戴 10–14oz 拳套加 3–5 米缠手带固定腕骨。",
-    "videoKeyword": "有氧拳击 基础直勾摆拳 教学"
+    "videoKeyword": "有氧拳击 基础直勾摆拳 教学",
+    "image": "data/tutorial-images/ex_cardio_boxing.webp"
   },
   "ex_cardio_battle_rope": {
     "exerciseId": "ex_cardio_battle_rope",
@@ -2473,7 +2476,8 @@
       "站得笔直且弯腰驼背甩绳，下背代偿发酸",
       "握绳过死、耸肩贴耳，10 秒就小臂和脖子僵硬"
     ],
-    "safetyTips": "新手选用较轻或较短战绳、从 15–20 秒/组起步；肩峰撞击未愈者减少大幅过顶同步砸绳动作。"
+    "safetyTips": "新手选用较轻或较短战绳、从 15–20 秒/组起步；肩峰撞击未愈者减少大幅过顶同步砸绳动作。",
+    "image": "data/tutorial-images/ex_cardio_battle_rope.webp"
   },
   "ex_cardio_yoga_flow": {
     "exerciseId": "ex_cardio_yoga_flow",
@@ -2490,7 +2494,8 @@
       "支撑体式（如下犬、平板）中肘膝超伸锁死、耸肩压腕"
     ],
     "safetyTips": "高血压或经期减少长时间倒立头低于心体式；手掌支撑时将五指张开、虎口压实垫面均匀分担腕部压力。",
-    "videoKeyword": "流瑜伽 普拉提 基础入门跟练 教学"
+    "videoKeyword": "流瑜伽 普拉提 基础入门跟练 教学",
+    "image": "data/tutorial-images/ex_cardio_yoga_flow.webp"
   },
   "ex_cardio_jogging_inplace": {
     "exerciseId": "ex_cardio_jogging_inplace",
@@ -2506,7 +2511,8 @@
       "为了抬高膝盖大幅向后仰身驼背",
       "脚后跟重重砸地震动膝盖与楼下地板"
     ],
-    "safetyTips": "切勿光脚在硬地板猛跑；若感到小腿前侧或膝盖发酸，立即降低抬膝高度改为原地轻松慢跑或踏步。"
+    "safetyTips": "切勿光脚在硬地板猛跑；若感到小腿前侧或膝盖发酸，立即降低抬膝高度改为原地轻松慢跑或踏步。",
+    "image": "data/tutorial-images/ex_cardio_jogging_inplace.webp"
   },
   "ex_cardio_sprint_interval": {
     "exerciseId": "ex_cardio_sprint_interval",
@@ -2522,7 +2528,8 @@
       "没热身直接全力冲刺，极易瞬间拉伤大腿后侧腘绳肌",
       "冲刺完立刻急刹车停步导致膝踝过载或头晕"
     ],
-    "safetyTips": "冲刺结束务必留 15–20 米自然减速缓冲带；每周最多安排 1–2 次，与大重量练腿日至少错开 48 小时。"
+    "safetyTips": "冲刺结束务必留 15–20 米自然减速缓冲带；每周最多安排 1–2 次，与大重量练腿日至少错开 48 小时。",
+    "image": "data/tutorial-images/ex_cardio_sprint_interval.webp"
   },
   "ex_sport_badminton": {
     "exerciseId": "ex_sport_badminton",
